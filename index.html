@@ -241,6 +241,44 @@ body {
   letter-spacing: 0.15em;
 }
 
+/* ============ Séparation par jour (mode « Par date ») ============ */
+.day-group {
+  margin-bottom: 40px;
+}
+
+.day-heading {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  padding-bottom: 6px;
+  margin-bottom: 4px;
+  border-bottom: 2px solid var(--rule);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+
+.day-name {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: clamp(20px, 5vw, 28px);
+  letter-spacing: -0.01em;
+  text-transform: none;
+  color: var(--ink);
+  font-variation-settings: "opsz" 48;
+}
+
+.day-count {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  white-space: nowrap;
+}
+
 /* ============ Card ============ */
 .card {
   border-bottom: 1px solid var(--rule);
@@ -538,7 +576,7 @@ function toggleSeen(key) {
   localStorage.setItem('radar-interpretation-seen', JSON.stringify([...state.seen]));
 }
 
-function formatWhen(iso) {
+function formatWhen(iso, short) {
   if (!iso) return '—';
   const d = new Date(iso);
   const days = ['DIMANCHE', 'LUNDI', 'MARDI', 'MERCREDI', 'JEUDI', 'VENDREDI', 'SAMEDI'];
@@ -548,6 +586,7 @@ function formatWhen(iso) {
   const month = months[d.getMonth()];
   const hh = String(d.getHours()).padStart(2, '0');
   const mm = String(d.getMinutes()).padStart(2, '0');
+  if (short === true) return `${day} · ${hh}h${mm}`;
   return `${day} ${date} ${month} · ${hh}h${mm}`;
 }
 
@@ -578,7 +617,7 @@ function escapeHtml(s) {
     .replaceAll('"', '&quot;');
 }
 
-function renderCard(p) {
+function renderCard(p, short) {
   const key = seenKey(p);
   const isSeen = state.seen.has(key);
   const matched = p.matched_actors || [];
@@ -591,7 +630,7 @@ function renderCard(p) {
   return `
     <article class="card ${isSeen ? 'seen' : ''}" data-key="${escapeHtml(key)}">
       <div class="card-header">
-        <span class="card-when">${formatWhen(p.start)}</span>
+        <span class="card-when">${formatWhen(p.start, short)}</span>
         <span class="card-channel">${escapeHtml(p.channel || '—')}</span>
       </div>
       <h2 class="card-title">${escapeHtml(p.title || 'Sans titre')}</h2>
@@ -623,8 +662,59 @@ function renderCard(p) {
   `;
 }
 
+// Journée TV : elle bascule à 2h du matin, comme dans Enquêtes
+// (un film à 0h30 reste rangé avec la soirée de la veille)
+const DAY_SWITCH_HOURS = 2;
+function tvDate(iso) {
+  return new Date(new Date(iso).getTime() - DAY_SWITCH_HOURS * 3600 * 1000);
+}
+
+function dayKey(iso) {
+  const d = tvDate(iso);
+  return `${d.getFullYear()}-${d.getMonth()}-${d.getDate()}`;
+}
+
+function formatDayHeading(iso) {
+  const d = tvDate(iso);
+  const days = ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'];
+  const months = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+  return `${days[d.getDay()]} ${d.getDate() === 1 ? "1er" : d.getDate()} ${months[d.getMonth()]}`;
+}
+
+function relativeDay(iso) {
+  const now = Date.now();
+  const key = dayKey(iso);
+  if (key === dayKey(now)) return "aujourd'hui";
+  if (key === dayKey(now + 24 * 3600 * 1000)) return 'demain';
+  return '';
+}
+
 function renderByDate(programmes) {
-  return programmes.map(renderCard).join('');
+  // Regroupe les séances par jour, dans l'ordre chronologique
+  const sorted = [...programmes].sort((a, b) => new Date(a.start) - new Date(b.start));
+  const groups = [];
+  for (const p of sorted) {
+    if (!p.start) continue;
+    const key = dayKey(p.start);
+    const last = groups[groups.length - 1];
+    if (last && last.key === key) last.items.push(p);
+    else groups.push({ key, start: p.start, items: [p] });
+  }
+  const undated = sorted.filter(p => !p.start);
+
+  return groups.map(g => {
+    const rel = relativeDay(g.start);
+    const count = `${g.items.length} ${g.items.length > 1 ? 'séances' : 'séance'}`;
+    return `
+      <section class="day-group">
+        <header class="day-heading">
+          <span class="day-name">${formatDayHeading(g.start)}</span>
+          <span class="day-count">${rel ? rel + ' · ' : ''}${count}</span>
+        </header>
+        ${g.items.map(p => renderCard(p, true)).join('')}
+      </section>
+    `;
+  }).join('') + undated.map(p => renderCard(p)).join('');
 }
 
 function renderByActor(programmes) {
