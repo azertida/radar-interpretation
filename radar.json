@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T10:41:01.279986+00:00",
-  "window_start": "2026-12-02",
-  "window_end": "2026-12-10",
+  "generated_at": "2026-12-04T05:59:03.653812+00:00",
+  "window_start": "2026-12-04",
+  "window_end": "2026-12-11",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 120,
   "watchlist": [
@@ -126,194 +126,8 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 40,
+  "count": 38,
   "programmes": [
-    {
-      "start": "2026-12-02T23:50:00+00:00",
-      "stop": "2026-12-03T00:20:00+00:00",
-      "channel": "VTM 3",
-      "title": "How I Met Your Mother",
-      "subtitle": "Slapsgiving 3: Slappointment in Slapmarra",
-      "directors": [
-        "Pamela Fryman",
-        "Michael J. Shea"
-      ],
-      "actors": [
-        "Josh Radnor",
-        "Jason Segel",
-        "Alyson Hannigan",
-        "Neil Patrick Harris",
-        "Cobie Smulders",
-        "Cristin Milioti"
-      ],
-      "matched_actors": [
-        "Cobie Smulders"
-      ],
-      "description": "Voordat hij Barney de laatste klap uitdeelt, legt Marshall uit hoe hij De Klap Van Een Miljoen Exploderende Zonnen onder de knie kreeg.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-03T02:00:00+00:00",
-      "stop": "2026-12-03T03:00:00+00:00",
-      "channel": "BBC Two",
-      "title": "The Witch Farm",
-      "subtitle": "Episode 3",
-      "directors": [
-        "Stacey Gregg"
-      ],
-      "actors": [
-        "Gabrielle Creevy",
-        "Michael Socha",
-        "Lewin Lloyd",
-        "Jeremy Swift",
-        "Edward Holcroft"
-      ],
-      "matched_actors": [
-        "Gabrielle Creevy",
-        "Jeremy Swift"
-      ],
-      "description": "Liz discovers a young man was murdered at Heol Fanog in 1898 and tries to uncover the truth. Bill agrees to paint Wyn's horse, but the commission goes horribly wrong.",
-      "category": "Mystery"
-    },
-    {
-      "start": "2026-12-03T02:14:00+00:00",
-      "stop": "2026-12-03T03:55:00+00:00",
-      "channel": "Action",
-      "title": "Une pierre dans la bouche",
-      "subtitle": "",
-      "directors": [
-        "Jean-Louis Leconte"
-      ],
-      "actors": [
-        "Michel Robin",
-        "Greta Rubens",
-        "Jeffrey Kime",
-        "Richard Anconina",
-        "Hugues Quester",
-        "Bruno Balp"
-      ],
-      "matched_actors": [
-        "Richard Anconina"
-      ],
-      "description": "Un gangster américain se réfugie dans une grande batisse bourgeoise du bord de mer et y découvre son unique locataire aveugle doué d'un \"instinct\" hors du commun. Un beau jour le neveu de ce fugitif débarque avec sa belle qui se rapproche du gangster. Jaloux de ce rival, le jeune neveu cherche à se venger.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-03T03:00:00+00:00",
-      "stop": "2026-12-03T04:00:00+00:00",
-      "channel": "BBC Two",
-      "title": "The Witch Farm",
-      "subtitle": "Episode 4",
-      "directors": [
-        "Stacey Gregg"
-      ],
-      "actors": [
-        "Gabrielle Creevy",
-        "Michael Socha",
-        "Lewin Lloyd",
-        "Jeremy Swift",
-        "Edward Holcroft"
-      ],
-      "matched_actors": [
-        "Gabrielle Creevy",
-        "Jeremy Swift"
-      ],
-      "description": "A vision of Madeleine prompts Liz to return to Brecon Museum. Paranormal investigator Eddie Burks visits, urging Bill to tell his family the truth about his past.",
-      "category": "Mystery"
-    },
-    {
-      "start": "2026-12-03T12:35:00+00:00",
-      "stop": "2026-12-03T14:15:00+00:00",
-      "channel": "Arte",
-      "title": "L'homme de l'ouest",
-      "subtitle": "",
-      "directors": [
-        "Anthony Mann"
-      ],
-      "actors": [
-        "Gary Cooper",
-        "Julie London",
-        "Lee J. Cobb",
-        "Arthur O'Connell",
-        "Jack Lord",
-        "John Dehner"
-      ],
-      "matched_actors": [
-        "Julie London"
-      ],
-      "description": "Après l'attaque du train dans lequel ils voyageaient, Link Jones, une chanteuse, et un commis voyageur tombent aux mains d'une bande de pillards qui les contraignent à participer à l'attaque de la banque d'une ville fantôme.",
-      "category": "Western"
-    },
-    {
-      "start": "2026-12-03T17:20:00+00:00",
-      "stop": "2026-12-03T17:50:00+00:00",
-      "channel": "VTM 3",
-      "title": "How I Met Your Mother",
-      "subtitle": "Unpause",
-      "directors": [
-        "Pamela Fryman",
-        "Michael J. Shea"
-      ],
-      "actors": [
-        "Josh Radnor",
-        "Jason Segel",
-        "Alyson Hannigan",
-        "Neil Patrick Harris",
-        "Cobie Smulders",
-        "Cristin Milioti"
-      ],
-      "matched_actors": [
-        "Cobie Smulders"
-      ],
-      "description": "De ruzie tussen Marshall en Lily over Marshalls acceptatie van het rechterschap wordt steeds erger. Marshall wil ervoor zorgen dat de ruzie nooit meer hervat wordt. Intussen proberen Robin en Ted te achterhalen waar Barney werkt.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-03T19:50:00+00:00",
-      "stop": "2026-12-03T21:27:00+00:00",
-      "channel": "Action",
-      "title": "La tranchée",
-      "subtitle": "",
-      "directors": [
-        "William Boyd"
-      ],
-      "actors": [
-        "Paul Nicholls",
-        "Daniel Craig",
-        "Julian Rhind-Tutt",
-        "Danny Dyer",
-        "James D'Arcy",
-        "Tam Williams"
-      ],
-      "matched_actors": [
-        "Daniel Craig"
-      ],
-      "description": "En juillet 1916, deux jours avant la meurtrière bataille de la Somme, une section de l'armée britannique se prépare au combat. Une trentaine de jeunes gens, tous mobilisés à peine sortis de l'adolescence, vont devoir vivre ces quarante-huit heures dans l'angoisse et la terreur d'une mort plus que certaine.",
-      "category": "Drama"
-    },
-    {
-      "start": "2026-12-03T20:15:00+00:00",
-      "stop": "2026-12-03T22:26:00+00:00",
-      "channel": "TF1",
-      "title": "Mon beau-père, mes parents et moi",
-      "subtitle": "",
-      "directors": [
-        "Jay Roach"
-      ],
-      "actors": [
-        "Ben Stiller",
-        "Robert De Niro",
-        "Dustin Hoffman",
-        "Barbra Streisand",
-        "Blythe Danner",
-        "Teri Polo"
-      ],
-      "matched_actors": [
-        "Barbra Streisand"
-      ],
-      "description": "Greg Focker est un brave infirmier qui accumule les déboires, les maladresses et les faux-pas. Soucieux de plaire à tout le monde et de faire oublier son nom grotesque, sa première entrevue avec ses futurs beaux-parents Jack et Dina Byrnes fut un concentré exemplaire de tout ce qu'il ne faut pas faire dans de telles circonstances. Entre-temps, les choses se sont arrangées, et Greg a même réussi à amadouer le terrifiant Jack et à intégrer son cercle de confiance. Pam et lui peuvent donc envisager le mariage, mais il reste à organiser une réunion entre les Byrnes et les Focker. Un paisible week-end en Floride dans la propriété de Bernie et Roz Focker - lui fervent libéral, elle sexologue militante - permettra enfin aux deux familles de lier connaissance. Un ultime examen de passage, qui ne devrait pas poser de problème...",
-      "category": "Comedy"
-    },
     {
       "start": "2026-12-04T17:35:00+00:00",
       "stop": "2026-12-04T18:10:00+00:00",
@@ -1042,6 +856,145 @@
       ],
       "description": "Marshall raakt van slag als hij ontdekt met wie Lily afsprak nadat ze het hotel was uitgestormd door hun grote ruzie. Robin maakt zich zorgen dat Barney zich net zo gedraagt als haar vader toen die met haar moeder ging trouwen.",
       "category": "Comedy"
+    },
+    {
+      "start": "2026-12-11T02:19:00+00:00",
+      "stop": "2026-12-11T04:00:00+00:00",
+      "channel": "Action",
+      "title": "Une pierre dans la bouche",
+      "subtitle": "",
+      "directors": [
+        "Jean-Louis Leconte"
+      ],
+      "actors": [
+        "Michel Robin",
+        "Greta Rubens",
+        "Jeffrey Kime",
+        "Richard Anconina",
+        "Hugues Quester",
+        "Bruno Balp"
+      ],
+      "matched_actors": [
+        "Richard Anconina"
+      ],
+      "description": "Un gangster américain se réfugie dans une grande batisse bourgeoise du bord de mer et y découvre son unique locataire aveugle doué d'un \"instinct\" hors du commun. Un beau jour le neveu de ce fugitif débarque avec sa belle qui se rapproche du gangster. Jaloux de ce rival, le jeune neveu cherche à se venger.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-11T07:31:00+00:00",
+      "stop": "2026-12-11T09:08:00+00:00",
+      "channel": "Action",
+      "title": "La tranchée",
+      "subtitle": "",
+      "directors": [
+        "William Boyd"
+      ],
+      "actors": [
+        "Paul Nicholls",
+        "Daniel Craig",
+        "Julian Rhind-Tutt",
+        "Danny Dyer",
+        "James D'Arcy",
+        "Tam Williams"
+      ],
+      "matched_actors": [
+        "Daniel Craig"
+      ],
+      "description": "En juillet 1916, deux jours avant la meurtrière bataille de la Somme, une section de l'armée britannique se prépare au combat. Une trentaine de jeunes gens, tous mobilisés à peine sortis de l'adolescence, vont devoir vivre ces quarante-huit heures dans l'angoisse et la terreur d'une mort plus que certaine.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-11T17:10:00+00:00",
+      "stop": "2026-12-11T17:40:00+00:00",
+      "channel": "VTM 3",
+      "title": "How I Met Your Mother",
+      "subtitle": "Garry Blauman",
+      "directors": [
+        "Pamela Fryman",
+        "Michael J. Shea"
+      ],
+      "actors": [
+        "Josh Radnor",
+        "Jason Segel",
+        "Alyson Hannigan",
+        "Neil Patrick Harris",
+        "Cobie Smulders",
+        "Wayne Brady"
+      ],
+      "matched_actors": [
+        "Cobie Smulders"
+      ],
+      "description": "Tijdens hun eerste date vertelt Ted De Moeder het verhaal van Gary Blauman. Gary was plotseling naar de bruiloft van Robin en Barney gekomen en gooide daar de tafelschikking totaal door de war.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-11T19:35:00+00:00",
+      "stop": "2026-12-11T21:30:00+00:00",
+      "channel": "VTM 3",
+      "title": "Tower Heist",
+      "subtitle": "",
+      "directors": [
+        "Brett Ratner"
+      ],
+      "actors": [
+        "Ben Stiller",
+        "Eddie Murphy",
+        "Casey Affleck",
+        "Alan Alda",
+        "Matthew Broderick",
+        "Stephen McKinley Henderson"
+      ],
+      "matched_actors": [
+        "Alan Alda"
+      ],
+      "description": "Wanneer enkele arbeiders ontdekken dat ze werden opgelicht door een man die hun financiële hulp had beloofd, zinnen ze op wraak. Ze willen zijn luxueuze flat beroven en twintig miljoen dollar stelen. Voor de uitvoering van het plan doen ze een beroep op het criminele meesterbrein Slide die net zijn gevangenisstraf heeft uitgezeten.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-11T19:55:00+00:00",
+      "stop": "2026-12-11T21:35:00+00:00",
+      "channel": "VRT 1",
+      "title": "Moonstruck",
+      "subtitle": "",
+      "directors": [
+        "Norman Jewison"
+      ],
+      "actors": [
+        "Cher",
+        "Nicolas Cage",
+        "Olympia Dukakis",
+        "Vincent Gardenia",
+        "Danny Aiello",
+        "Julie Bovasso"
+      ],
+      "matched_actors": [
+        "Cher"
+      ],
+      "description": "Loretta Castorini werkt als boekhouder in New York. Ze is al enkele jaren weduwe door een verkeersongeluk. Maar op een zekere dag besluit ze opnieuw te trouwen. Ze accepteert een huwelijksaanzoek van de lieve en verantwoordelijke Johnny, ook al is er weinig passie tussen de twee. Ze is tevreden met hoe alles verloopt, tot ze zijn broer ontmoet. Hij is het compleet tegenovergestelde van Johnny.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-11T20:05:00+00:00",
+      "stop": "2026-12-11T21:35:00+00:00",
+      "channel": "France 5",
+      "title": "125 rue Montmartre",
+      "subtitle": "",
+      "directors": [
+        "Gilles Grangier"
+      ],
+      "actors": [
+        "Alfred Adam",
+        "Lino Ventura",
+        "Jean Desailly",
+        "Dora Doll",
+        "Robert Hirsch",
+        "Christian Lude"
+      ],
+      "matched_actors": [
+        "Lino Ventura"
+      ],
+      "description": "Crieur de journaux dans la rue, Pascal sauve de la noyade un certain Didier, lequel s'est jeté dans la Seine par désespoir. Peu à peu, une singulière mais profonde amitié va naître entre les deux hommes. Très affable, Didier confie à Pascal son lourd secret : alors qu'il est héritier d'une grosse fortune, sa femme Catherine cherche à le rendre fou afin de le faire interner.",
+      "category": "Thriller"
     }
   ]
 }
