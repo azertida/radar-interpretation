@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T05:59:03.653812+00:00",
+  "generated_at": "2026-12-04T17:26:58.575985+00:00",
   "window_start": "2026-12-04",
   "window_end": "2026-12-11",
   "source": "Pickx via iptv-org/epg",
-  "watchlist_size": 120,
+  "watchlist_size": 121,
   "watchlist": [
     "Amy Adams",
     "Uzo Aduba",
@@ -32,6 +32,7 @@
     "Jessica Chastain",
     "Cher",
     "Jenna Coleman",
+    "Jodie Comer",
     "Daniel Craig",
     "Gabrielle Creevy",
     "Tony Curtis",
@@ -583,7 +584,7 @@
       "matched_actors": [
         "Alice Taglioni"
       ],
-      "description": "Luke, Joe et Louise cherchent Charlie dans le labyrinthe d'une mine d'or plus si abandonnée.",
+      "description": "Luke, Joe et Louise cherchent Charlie dans le labyrinthe d'une mine d'or plus si abandonnee.",
       "category": "Action"
     },
     {
@@ -603,7 +604,7 @@
       "matched_actors": [
         "Alice Taglioni"
       ],
-      "description": "Pour tirer Luke du coma, Louise plonge dans les rêves du cowboy et découvre l'origine de sa légende.",
+      "description": "Pour tirer Luke du coma, Louise plonge dans les reves du cowboy et decouvre l'origine de sa legende.",
       "category": "Action"
     },
     {
@@ -623,7 +624,7 @@
       "matched_actors": [
         "Alice Taglioni"
       ],
-      "description": "Luke, Louise et Joe trouvent enfin Charlie... à Marshal City, la ville dont on ne ressort jamais.",
+      "description": "Luke, Louise et Joe trouvent enfin Charlie... a Marshal City, la ville dont on ne ressort jamais.",
       "category": "Action"
     },
     {
