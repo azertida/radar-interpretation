@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:25:00.521480+00:00",
+  "generated_at": "2026-12-05T17:30:47.766212+00:00",
   "window_start": "2026-12-05",
   "window_end": "2026-12-12",
   "source": "Pickx via iptv-org/epg",
@@ -175,8 +175,8 @@
       "category": "Crime"
     },
     {
-      "start": "2026-12-05T19:00:00+00:00",
-      "stop": "2026-12-05T19:55:00+00:00",
+      "start": "2026-12-05T18:59:00+00:00",
+      "stop": "2026-12-05T19:54:00+00:00",
       "channel": "VRT Canvas",
       "title": "Vigil",
       "subtitle": "",
@@ -196,8 +196,8 @@
       "category": "Crime"
     },
     {
-      "start": "2026-12-05T19:55:00+00:00",
-      "stop": "2026-12-05T20:55:00+00:00",
+      "start": "2026-12-05T19:54:00+00:00",
+      "stop": "2026-12-05T20:54:00+00:00",
       "channel": "VRT Canvas",
       "title": "Vigil",
       "subtitle": "",
@@ -402,7 +402,7 @@
       "category": "Comedy"
     },
     {
-      "start": "2026-12-07T17:10:00+00:00",
+      "start": "2026-12-07T17:05:00+00:00",
       "stop": "2026-12-07T17:35:00+00:00",
       "channel": "VTM 3",
       "title": "How I Met Your Mother",
@@ -473,8 +473,8 @@
       "category": "Drama"
     },
     {
-      "start": "2026-12-08T17:10:00+00:00",
-      "stop": "2026-12-08T17:40:00+00:00",
+      "start": "2026-12-08T17:05:00+00:00",
+      "stop": "2026-12-08T17:35:00+00:00",
       "channel": "VTM 3",
       "title": "How I Met Your Mother",
       "subtitle": "Rally",
@@ -557,8 +557,8 @@
       "category": "Action"
     },
     {
-      "start": "2026-12-08T22:41:00+00:00",
-      "stop": "2026-12-09T00:49:00+00:00",
+      "start": "2026-12-08T22:43:00+00:00",
+      "stop": "2026-12-09T00:52:00+00:00",
       "channel": "TF1",
       "title": "Mon beau-père, mes parents et moi",
       "subtitle": "",
