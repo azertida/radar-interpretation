@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T17:26:58.575985+00:00",
-  "window_start": "2026-12-04",
-  "window_end": "2026-12-11",
+  "generated_at": "2026-12-05T14:25:00.521480+00:00",
+  "window_start": "2026-12-05",
+  "window_end": "2026-12-12",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -127,79 +127,8 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 38,
+  "count": 42,
   "programmes": [
-    {
-      "start": "2026-12-04T17:35:00+00:00",
-      "stop": "2026-12-04T18:10:00+00:00",
-      "channel": "VTM 3",
-      "title": "How I Met Your Mother",
-      "subtitle": "How your mother met me",
-      "directors": [
-        "Pamela Fryman",
-        "Rob Greenberg",
-        "Michael Shea",
-        "Michael J. Shea"
-      ],
-      "actors": [
-        "Josh Radnor",
-        "Jason Segel",
-        "Alyson Hannigan",
-        "Neil Patrick Harris",
-        "Cobie Smulders",
-        "Rachel Bilson"
-      ],
-      "matched_actors": [
-        "Cobie Smulders"
-      ],
-      "description": "Door middel van flashbacks zien we hoe 'De Moeder' Ted ontmoet heeft. Een paar keer lopen ze elkaar net mis en Ted ontmoet eerst haar huisgenote, Cindy. Ook zien ze elkaar een keer kort als Ted per ongeluk haar college binnenwandelt.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-04T19:35:00+00:00",
-      "stop": "2026-12-04T21:30:00+00:00",
-      "channel": "VTM 4",
-      "title": "Drop Dead Gorgeous",
-      "subtitle": "",
-      "directors": [
-        "Michael Patrick Jann"
-      ],
-      "actors": [
-        "Kirsten Dunst",
-        "Ellen Barkin",
-        "Kirstie Alley",
-        "Allison Janney",
-        "Denise Richards",
-        "Sam McMurray"
-      ],
-      "matched_actors": [
-        "Allison Janney"
-      ],
-      "description": "In een stadje in Minnesota is het weer tijd voor de jaarlijkse missverkiezing. Dit jaar zijn er twee grote kanshebsters: Rebecca Leeman en Amber Atkins. De Leemans zijn de rijkste familie in de buurt, dus doen ze er alles aan om de overwinning binnen te halen. Desondanks geeft Amber niet op. Maar wanneer de meisjes en hun families een beetje te ver gaan, zijn de gevolgen mogelijk fataal ... Dochter Amber wil carrière maken als tv-reporter en ziet deze miss-verkiezing als een opstapje. Haar moeder Annette ziet eruit als een ordinaire del, maar heeft een hart van goud.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-04T19:50:00+00:00",
-      "stop": "2026-12-04T21:40:00+00:00",
-      "channel": "Action",
-      "title": "Sauvage - Canicule 2",
-      "subtitle": "",
-      "directors": [
-        "Robert Connolly"
-      ],
-      "actors": [
-        "Eric Bana",
-        "Anna Torv",
-        "Deborra-Lee Furness",
-        "Robin McLeavy",
-        "Sisi Stringer"
-      ],
-      "matched_actors": [
-        "Anna Torv"
-      ],
-      "description": "En Australie, l'enquêteur Aaron Falk et sa coéquipière Carmen Cooper sont sur le point de faire tomber la société Bailey Tenants pour blanchiment d'argent. L'une des employées, Alice Russell, est l'informatrice qui doit leur fournir les dernières preuves décisives. Mais elle disparait mystérieusement lors d'une randonnée organisée par son entreprise.",
-      "category": "Crime"
-    },
     {
       "start": "2026-12-05T02:06:00+00:00",
       "stop": "2026-12-05T03:47:00+00:00",
@@ -996,6 +925,164 @@
       ],
       "description": "Crieur de journaux dans la rue, Pascal sauve de la noyade un certain Didier, lequel s'est jeté dans la Seine par désespoir. Peu à peu, une singulière mais profonde amitié va naître entre les deux hommes. Très affable, Didier confie à Pascal son lourd secret : alors qu'il est héritier d'une grosse fortune, sa femme Catherine cherche à le rendre fou afin de le faire interner.",
       "category": "Thriller"
+    },
+    {
+      "start": "2026-12-12T14:35:00+00:00",
+      "stop": "2026-12-12T16:25:00+00:00",
+      "channel": "BBC Two",
+      "title": "Tea with Mussolini",
+      "subtitle": "",
+      "directors": [
+        "Franco Zeffirelli"
+      ],
+      "actors": [
+        "Cher",
+        "Judi Dench",
+        "Joan Plowright",
+        "Maggie Smith",
+        "Lily Tomlin",
+        "Baird Wallace"
+      ],
+      "matched_actors": [
+        "Cher"
+      ],
+      "description": "Franco Zeffirelli's life-affirming tale of survival centres on a group of aristocratic British and American expatriates living in Florence at the outbreak of WWII.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-12T18:00:00+00:00",
+      "stop": "2026-12-12T19:50:00+00:00",
+      "channel": "Action",
+      "title": "Sauvage - Canicule 2",
+      "subtitle": "",
+      "directors": [
+        "Robert Connolly"
+      ],
+      "actors": [
+        "Eric Bana",
+        "Anna Torv",
+        "Deborra-Lee Furness",
+        "Robin McLeavy",
+        "Sisi Stringer"
+      ],
+      "matched_actors": [
+        "Anna Torv"
+      ],
+      "description": "En Australie, l'enquêteur Aaron Falk et sa coéquipière Carmen Cooper sont sur le point de faire tomber la société Bailey Tenants pour blanchiment d'argent. L'une des employées, Alice Russell, est l'informatrice qui doit leur fournir les dernières preuves décisives. Mais elle disparait mystérieusement lors d'une randonnée organisée par son entreprise.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-12T19:00:00+00:00",
+      "stop": "2026-12-12T20:00:00+00:00",
+      "channel": "VRT Canvas",
+      "title": "Vigil",
+      "subtitle": "",
+      "directors": [],
+      "actors": [
+        "Suranne Jones",
+        "Rose Leslie",
+        "Shaun Evans",
+        "Paterson Joseph",
+        "Adam James",
+        "Connor Swindells"
+      ],
+      "matched_actors": [
+        "Suranne Jones"
+      ],
+      "description": "Na een aanval op een piloot komt Amy onder steeds grotere druk te staan om haar onderzoek onder controle te krijgen. Ze probeert de verrader binnen de luchtmacht te ontmaskeren, terwijl Kirsten belangrijk bewijs ontdekt dat een van de militairen met de oorspronkelijke aanval verbindt.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-12T20:00:00+00:00",
+      "stop": "2026-12-12T21:00:00+00:00",
+      "channel": "VRT Canvas",
+      "title": "Vigil",
+      "subtitle": "",
+      "directors": [],
+      "actors": [
+        "Suranne Jones",
+        "Rose Leslie",
+        "Shaun Evans",
+        "Paterson Joseph",
+        "Adam James",
+        "Connor Swindells"
+      ],
+      "matched_actors": [
+        "Suranne Jones"
+      ],
+      "description": "Amy en Eliza worden gevangengenomen door de dissidentengroep die centraal staat in het onderzoek. Hun ontvoerders willen hun hulp om de luchtmachtbasis binnen te dringen. Terwijl Amy en Eliza een uitweg zoeken, is Kirsten bereid ver te gaan om Amy terug te vinden.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-12T20:50:00+00:00",
+      "stop": "2026-12-12T22:35:00+00:00",
+      "channel": "AB3",
+      "title": "21 Jump Street",
+      "subtitle": "",
+      "directors": [
+        "Phil Lord",
+        "Christopher Miller"
+      ],
+      "actors": [
+        "Jonah Hill",
+        "Channing Tatum",
+        "Brie Larson",
+        "Dave Franco",
+        "Rob Riggle",
+        "DeRay Davis"
+      ],
+      "matched_actors": [
+        "Brie Larson"
+      ],
+      "description": "La brigade de police installée au 21, Jump Street est constituée de jeunes inspecteurs au physique juvénile qui peuvent facilement infiltrer les milieux des jeunes à problèmes pour les besoins de leurs investigations. Deux policiers, Jenko et Schmidt, sont chargés de se rendre dans un établissement scolaire sous couverture, afin d'y démanteler un réseau de trafiquants de drogue. Mais leur nonchalance risque de compromettre leur mission, d'autant que Schmidt s'est lié d'amitié avec une étudiante qui s'avère être la petite amie du dealer de l'école. L'amitié entre les deux hommes, qui doivent passer pour frères, sera également mise à l'épreuve.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-12T21:50:00+00:00",
+      "stop": "2026-12-13T00:25:00+00:00",
+      "channel": "VTM 3",
+      "title": "Catch Me if You Can",
+      "subtitle": "",
+      "directors": [
+        "Steven Spielberg"
+      ],
+      "actors": [
+        "Leonardo DiCaprio",
+        "Tom Hanks",
+        "Christopher Walken",
+        "Martin Sheen",
+        "Nathalie Baye",
+        "Amy Adams"
+      ],
+      "matched_actors": [
+        "Nathalie Baye",
+        "Amy Adams"
+      ],
+      "description": "Wanneer zijn ouders uit elkaar gaan, moet hun zoon Frank beslissen bij wie hij gaat wonen. De jongen kan de keuze niet aan en gaat ervandoor. Hij staat er nu alleen voor en beseft dat hij het zonder diploma alleen maar met listigheid kan maken. Hij geeft zich uit als arts, hoogleraar, advocaat en piloot, maar is eigenlijk een meesteroplichter. Hij neemt voortdurend andere identiteiten aan.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-12T21:53:00+00:00",
+      "stop": "2026-12-12T23:45:00+00:00",
+      "channel": "Tipik",
+      "title": "Scandale",
+      "subtitle": "",
+      "directors": [
+        "Jay Roach"
+      ],
+      "actors": [
+        "Charlize Theron",
+        "Nicole Kidman",
+        "Margot Robbie",
+        "John Lithgow",
+        "Allison Janney",
+        "Malcolm McDowell"
+      ],
+      "matched_actors": [
+        "Allison Janney"
+      ],
+      "description": "Aux États-Unis, la chaîne de télévision Fox News constitue un puissant média conservateur. Plusieurs hommes y abusent de leur puissance pour obtenir des faveurs de jeunes femmes et répandre un discours misogyne. Trois femmes, qui en ont assez, vont faire équipe pour que la vérité éclate. L'occasion d'un scandale qui secouera la chaîne de fond en comble.",
+      "category": "Drama"
     }
   ]
 }
