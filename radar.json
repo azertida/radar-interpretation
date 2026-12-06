@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T17:30:47.766212+00:00",
+  "generated_at": "2026-12-06T14:27:19.961551+00:00",
   "window_start": "2026-12-05",
-  "window_end": "2026-12-12",
+  "window_end": "2026-12-13",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -127,95 +127,8 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 42,
+  "count": 43,
   "programmes": [
-    {
-      "start": "2026-12-05T02:06:00+00:00",
-      "stop": "2026-12-05T03:47:00+00:00",
-      "channel": "Action",
-      "title": "Une pierre dans la bouche",
-      "subtitle": "",
-      "directors": [
-        "Jean-Louis Leconte"
-      ],
-      "actors": [
-        "Michel Robin",
-        "Greta Rubens",
-        "Jeffrey Kime",
-        "Richard Anconina",
-        "Hugues Quester",
-        "Bruno Balp"
-      ],
-      "matched_actors": [
-        "Richard Anconina"
-      ],
-      "description": "Un gangster américain se réfugie dans une grande batisse bourgeoise du bord de mer et y découvre son unique locataire aveugle doué d'un \"instinct\" hors du commun. Un beau jour le neveu de ce fugitif débarque avec sa belle qui se rapproche du gangster. Jaloux de ce rival, le jeune neveu cherche à se venger.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-05T10:36:00+00:00",
-      "stop": "2026-12-05T12:26:00+00:00",
-      "channel": "Action",
-      "title": "Sauvage - Canicule 2",
-      "subtitle": "",
-      "directors": [
-        "Robert Connolly"
-      ],
-      "actors": [
-        "Eric Bana",
-        "Anna Torv",
-        "Deborra-Lee Furness",
-        "Robin McLeavy",
-        "Sisi Stringer"
-      ],
-      "matched_actors": [
-        "Anna Torv"
-      ],
-      "description": "En Australie, l'enquêteur Aaron Falk et sa coéquipière Carmen Cooper sont sur le point de faire tomber la société Bailey Tenants pour blanchiment d'argent. L'une des employées, Alice Russell, est l'informatrice qui doit leur fournir les dernières preuves décisives. Mais elle disparait mystérieusement lors d'une randonnée organisée par son entreprise.",
-      "category": "Crime"
-    },
-    {
-      "start": "2026-12-05T18:59:00+00:00",
-      "stop": "2026-12-05T19:54:00+00:00",
-      "channel": "VRT Canvas",
-      "title": "Vigil",
-      "subtitle": "",
-      "directors": [],
-      "actors": [
-        "Suranne Jones",
-        "Rose Leslie",
-        "Shaun Evans",
-        "Paterson Joseph",
-        "Adam James",
-        "Connor Swindells"
-      ],
-      "matched_actors": [
-        "Suranne Jones"
-      ],
-      "description": "Wanneer een test met een militair gevechtsdrone dodelijk afloopt, wordt DCI Amy Silva ingeschakeld om de zaak te onderzoeken. Zeven militairen komen om het leven, onder wie twee leden van een bevriende luchtmacht uit het Midden-Oosten. Terwijl de politieke druk toeneemt, twijfelt Amy aan de voor de hand liggende verklaring.",
-      "category": "Crime"
-    },
-    {
-      "start": "2026-12-05T19:54:00+00:00",
-      "stop": "2026-12-05T20:54:00+00:00",
-      "channel": "VRT Canvas",
-      "title": "Vigil",
-      "subtitle": "",
-      "directors": [],
-      "actors": [
-        "Suranne Jones",
-        "Rose Leslie",
-        "Shaun Evans",
-        "Paterson Joseph",
-        "Adam James",
-        "Connor Swindells"
-      ],
-      "matched_actors": [
-        "Suranne Jones"
-      ],
-      "description": "Na een levensgevaarlijke confrontatie volgt Amy een nieuwe aanwijzing naar een luchtmachtbasis in het Midden-Oosten. Daar ontdekt ze dat iemand op de basis mogelijk betrokken was bij de aanval. Kirsten zet ondertussen in Schotland de jacht op een gewapende verdachte voort.",
-      "category": "Crime"
-    },
     {
       "start": "2026-12-05T23:15:00+00:00",
       "stop": "2026-12-06T01:10:00+00:00",
@@ -1083,6 +996,120 @@
       ],
       "description": "Aux États-Unis, la chaîne de télévision Fox News constitue un puissant média conservateur. Plusieurs hommes y abusent de leur puissance pour obtenir des faveurs de jeunes femmes et répandre un discours misogyne. Trois femmes, qui en ont assez, vont faire équipe pour que la vérité éclate. L'occasion d'un scandale qui secouera la chaîne de fond en comble.",
       "category": "Drama"
+    },
+    {
+      "start": "2026-12-13T08:52:00+00:00",
+      "stop": "2026-12-13T10:42:00+00:00",
+      "channel": "Action",
+      "title": "Sauvage - Canicule 2",
+      "subtitle": "",
+      "directors": [
+        "Robert Connolly"
+      ],
+      "actors": [
+        "Eric Bana",
+        "Anna Torv",
+        "Deborra-Lee Furness",
+        "Robin McLeavy",
+        "Sisi Stringer"
+      ],
+      "matched_actors": [
+        "Anna Torv"
+      ],
+      "description": "En Australie, l'enquêteur Aaron Falk et sa coéquipière Carmen Cooper sont sur le point de faire tomber la société Bailey Tenants pour blanchiment d'argent. L'une des employées, Alice Russell, est l'informatrice qui doit leur fournir les dernières preuves décisives. Mais elle disparait mystérieusement lors d'une randonnée organisée par son entreprise.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-13T13:45:00+00:00",
+      "stop": "2026-12-13T15:45:00+00:00",
+      "channel": "VTM 3",
+      "title": "Tower Heist",
+      "subtitle": "",
+      "directors": [
+        "Brett Ratner"
+      ],
+      "actors": [
+        "Ben Stiller",
+        "Eddie Murphy",
+        "Casey Affleck",
+        "Alan Alda",
+        "Matthew Broderick",
+        "Stephen McKinley Henderson"
+      ],
+      "matched_actors": [
+        "Alan Alda"
+      ],
+      "description": "Wanneer enkele arbeiders ontdekken dat ze werden opgelicht door een man die hun financiële hulp had beloofd, zinnen ze op wraak. Ze willen zijn luxueuze flat beroven en twintig miljoen dollar stelen. Voor de uitvoering van het plan doen ze een beroep op het criminele meesterbrein Slide die net zijn gevangenisstraf heeft uitgezeten.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-13T19:20:00+00:00",
+      "stop": "2026-12-13T20:45:00+00:00",
+      "channel": "AB3",
+      "title": "Meilleures ennemies",
+      "subtitle": "",
+      "directors": [
+        "Gary Winick"
+      ],
+      "actors": [
+        "Kate Hudson",
+        "Anne Hathaway",
+        "Bryan Greenberg",
+        "Chris Pratt",
+        "Steve Howey",
+        "Michael Arden"
+      ],
+      "matched_actors": [
+        "Anne Hathaway"
+      ],
+      "description": "Amies et complices depuis toujours, Liv et Emma partagent aussi le même désir depuis leur plus tendre enfance : un mariage de rêve à l'Hôtel Plaza, qu'elles ont imaginé dans les moindres détails. Toutes deux fiancées, elles sont sur le point de réaliser leur rêve, mais suite à une erreur administrative, les deux mariages sont prévus le même jour. L'une des deux va devoir renoncer et céder sa place à son amie... Aujourd'hui, elles ont 26 ans et sont sur le point de réaliser ce rêve à quelques semaines d'intervalle : elles ne pouvaient espérer mieux. Mais c'est le drame quand, à la suite d'une erreur administrative, les deux cérémonies se retrouvent programmées le même jour. L'une des deux amies va devoir renoncer au mariage idéal...",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-13T20:15:00+00:00",
+      "stop": "2026-12-13T23:05:00+00:00",
+      "channel": "TF1",
+      "title": "Dune: Deuxième partie",
+      "subtitle": "",
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "actors": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Rebecca Ferguson",
+        "Javier Bardem",
+        "Josh Brolin",
+        "Austin Butler"
+      ],
+      "matched_actors": [
+        "Rebecca Ferguson"
+      ],
+      "description": "Paul Atréides se rallie à Chani et aux Fremen tout en préparant sa revanche contre ceux qui ont détruit sa famille. Alors qu'il doit faire un choix entre l'amour de sa vie et le destin de la galaxie, il devra néanmoins tout faire pour empêcher un terrible futur que lui seul peut prédire.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-13T20:45:00+00:00",
+      "stop": "2026-12-13T22:20:00+00:00",
+      "channel": "AB3",
+      "title": "Le coup du siècle",
+      "subtitle": "",
+      "directors": [
+        "Chris Addison"
+      ],
+      "actors": [
+        "Anne Hathaway",
+        "Rebel Wilson",
+        "Alex Sharp",
+        "Dean Norris",
+        "Timothy Simons",
+        "Ingrid Oliver"
+      ],
+      "matched_actors": [
+        "Anne Hathaway"
+      ],
+      "description": "Penny séduit les hommes et leur ment pour les voler. Un soir, elle rencontre Josephine, une jeune femme mince qui fait la même chose à beaucoup plus haut niveau. La seconde prend la première sous son aile pour l'aider à devenir une meilleure arnaqueuse. Elle lui apprendra à pleurer sur commande, à lancer des couteaux... d'une péripétie à l'autre, une authentique complicité se noue entre les deux femmes. Insatisfaite de sa rémunération, Lonnie commence à tenir tête à Joséphine, qui lui propose un pari. Laquelle arrivera à séduire et extorquer une large somme d'argent à un naïf jeune homme? Tous les coups sont permis.",
+      "category": "Comedy"
     }
   ]
 }
