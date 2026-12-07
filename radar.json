@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T17:28:26.860172+00:00",
-  "window_start": "2026-12-05",
-  "window_end": "2026-12-13",
+  "generated_at": "2026-12-07T17:03:32.559265+00:00",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-14",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -127,146 +127,8 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 43,
+  "count": 42,
   "programmes": [
-    {
-      "start": "2026-12-05T23:15:00+00:00",
-      "stop": "2026-12-06T01:10:00+00:00",
-      "channel": "France 3",
-      "title": "Le prince et la danseuse",
-      "subtitle": "",
-      "directors": [
-        "Laurence Olivier"
-      ],
-      "actors": [
-        "Laurence Olivier",
-        "Marilyn Monroe",
-        "Sybil Thorndike",
-        "Richard Wattis",
-        "Jeremy Spenser",
-        "Esmond Knight"
-      ],
-      "matched_actors": [
-        "Marilyn Monroe"
-      ],
-      "description": "Le prince Charles, Régent de Karpathie, petit royaume d'Europe Centrale, vient représenter son pays aux cérémonies du couronnement de George V, à Londres, en l'année 1912. Le prince assiste alors à la représentation d'une revue légère où il tombe sous le charme d'une jeune actrice américaine. Guindé et portant monocle, il semble pourtant se réveiller à la vie, au contact de cette délicieuse chorus girl...",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-05T23:50:00+00:00",
-      "stop": "2026-12-06T01:30:00+00:00",
-      "channel": "BBC One",
-      "title": "Office Christmas Party",
-      "subtitle": "",
-      "directors": [
-        "Will Speck",
-        "Josh Gordon"
-      ],
-      "actors": [
-        "Jason Bateman",
-        "Olivia Munn",
-        "T.J. Miller",
-        "Kate McKinnon",
-        "Jennifer Aniston",
-        "Jillian Bell"
-      ],
-      "matched_actors": [
-        "Kate McKinnon"
-      ],
-      "description": "A manager throws a wild Christmas party for his office, which he hopes will help land a client necessary to keep their business afloat.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-06T12:30:00+00:00",
-      "stop": "2026-12-06T14:15:00+00:00",
-      "channel": "Arte",
-      "title": "La cité disparue",
-      "subtitle": "",
-      "directors": [
-        "Henry Hathaway",
-        "Henry Harhaway"
-      ],
-      "actors": [
-        "John Wayne",
-        "Sophia Loren",
-        "Rossano Brazzi",
-        "Kurt Kasznar",
-        "Sonia Moser",
-        "Angela Portaluri"
-      ],
-      "matched_actors": [
-        "John Wayne"
-      ],
-      "description": "Parti de Tombouctou, Paul Bonnard est à la recherche d'un fabuleux trésor, enfoui dans une cité perdue du Sahara. Son père, avant lui, avait tenté de trouver l'antique cité d'Ophir, mais il n'en était jamais revenu. Bonnard, qui a besoin d'un guide, engage Joe January, un aventurier. Les deux hommes se mettent en route. Une jeune esclave, Dita, se joint à eux. L'aventure commence, mais pas forcément là où on l'attendait. Les deux aventuriers se disputent violemment au sujet de Dita. Bientôt, alors que la fameuse cité est retrouvée, Bonnard et January hommes se vouent une haine farouche...",
-      "category": "Adventure"
-    },
-    {
-      "start": "2026-12-06T14:40:00+00:00",
-      "stop": "2026-12-06T16:20:00+00:00",
-      "channel": "France 3",
-      "title": "Alex Hugo",
-      "subtitle": "Mémoire morte",
-      "directors": [
-        "Thierry Petit",
-        "Jean-Pierre Petit"
-      ],
-      "actors": [
-        "Samuel Le Bihan",
-        "Lionnel Astier",
-        "Caroline Baehr",
-        "Louise Szpindel",
-        "Mikaël Fitoussi",
-        "Marilyne Canto"
-      ],
-      "matched_actors": [
-        "Lionnel Astier"
-      ],
-      "description": "Suite à un accident de voiture, Alex a perdu la mémoire et ne se souvient plus des six derniers mois de sa vie. Un pistolet qui a visiblement servi est découvert à l'intérieur de son véhicule. Et dans la cuisine de son chalet, plusieurs bouteilles d'alcool vides sont retrouvées...",
-      "category": "Crime"
-    },
-    {
-      "start": "2026-12-06T18:13:00+00:00",
-      "stop": "2026-12-06T19:50:00+00:00",
-      "channel": "Action",
-      "title": "La tranchée",
-      "subtitle": "",
-      "directors": [
-        "William Boyd"
-      ],
-      "actors": [
-        "Paul Nicholls",
-        "Daniel Craig",
-        "Julian Rhind-Tutt",
-        "Danny Dyer",
-        "James D'Arcy",
-        "Tam Williams"
-      ],
-      "matched_actors": [
-        "Daniel Craig"
-      ],
-      "description": "En juillet 1916, deux jours avant la meurtrière bataille de la Somme, une section de l'armée britannique se prépare au combat. Une trentaine de jeunes gens, tous mobilisés à peine sortis de l'adolescence, vont devoir vivre ces quarante-huit heures dans l'angoisse et la terreur d'une mort plus que certaine.",
-      "category": "Drama"
-    },
-    {
-      "start": "2026-12-06T21:05:00+00:00",
-      "stop": "2026-12-06T21:35:00+00:00",
-      "channel": "VRT Canvas",
-      "title": "Film Club",
-      "subtitle": "Aflevering 2",
-      "directors": [
-        "Catherine Morshead"
-      ],
-      "actors": [
-        "Aimee Lou Wood",
-        "Nabhaan Rizwan",
-        "Suranne Jones"
-      ],
-      "matched_actors": [
-        "Suranne Jones"
-      ],
-      "description": "Noa gaat naar Bristol voor een kennismakingsdag op zijn nieuwe werk en vraagt zich af of hij er wel thuishoort. Evie haalt ondertussen alles uit de kast voor een bijzondere Film Club rond Noa's favoriete film. Wanneer zijn terugreis volledig in het honderd loopt, begint een race tegen de klok om de vertoning te halen.",
-      "category": "Drama"
-    },
     {
       "start": "2026-12-06T23:25:00+00:00",
       "stop": "2026-12-07T00:50:00+00:00",
@@ -1109,6 +971,122 @@
         "Anne Hathaway"
       ],
       "description": "Penny séduit les hommes et leur ment pour les voler. Un soir, elle rencontre Josephine, une jeune femme mince qui fait la même chose à beaucoup plus haut niveau. La seconde prend la première sous son aile pour l'aider à devenir une meilleure arnaqueuse. Elle lui apprendra à pleurer sur commande, à lancer des couteaux... d'une péripétie à l'autre, une authentique complicité se noue entre les deux femmes. Insatisfaite de sa rémunération, Lonnie commence à tenir tête à Joséphine, qui lui propose un pari. Laquelle arrivera à séduire et extorquer une large somme d'argent à un naïf jeune homme? Tous les coups sont permis.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-14T14:31:00+00:00",
+      "stop": "2026-12-14T16:21:00+00:00",
+      "channel": "Action",
+      "title": "Sauvage - Canicule 2",
+      "subtitle": "",
+      "directors": [
+        "Robert Connolly"
+      ],
+      "actors": [
+        "Eric Bana",
+        "Anna Torv",
+        "Deborra-Lee Furness",
+        "Robin McLeavy",
+        "Sisi Stringer"
+      ],
+      "matched_actors": [
+        "Anna Torv"
+      ],
+      "description": "En Australie, l'enquêteur Aaron Falk et sa coéquipière Carmen Cooper sont sur le point de faire tomber la société Bailey Tenants pour blanchiment d'argent. L'une des employées, Alice Russell, est l'informatrice qui doit leur fournir les dernières preuves décisives. Mais elle disparait mystérieusement lors d'une randonnée organisée par son entreprise.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-14T17:10:00+00:00",
+      "stop": "2026-12-14T17:40:00+00:00",
+      "channel": "VTM 3",
+      "title": "How I Met Your Mother",
+      "subtitle": "The End of the Aisle",
+      "directors": [
+        "Pamela Fryman",
+        "Michael J. Shea"
+      ],
+      "actors": [
+        "Josh Radnor",
+        "Jason Segel",
+        "Alyson Hannigan",
+        "Neil Patrick Harris",
+        "Cobie Smulders",
+        "Cristin Milioti"
+      ],
+      "matched_actors": [
+        "Cobie Smulders"
+      ],
+      "description": "Met slechts een halfuur voordat de bruiloft gaat beginnen, hebben zowel de bruid als de bruidegom een paniekaanval. Robin denkt dat het een slecht voorteken is dat ze het medaillon nooit heeft gevonden. Ted probeert haar te kalmeren.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-14T20:10:00+00:00",
+      "stop": "2026-12-14T22:45:00+00:00",
+      "channel": "France 3",
+      "title": "Mourir peut attendre",
+      "subtitle": "",
+      "directors": [
+        "Cary Fukunaga"
+      ],
+      "actors": [
+        "Daniel Craig",
+        "Léa Seydoux",
+        "Rami Malek",
+        "Lashana Lynch",
+        "Ralph Fiennes",
+        "Ben Whishaw"
+      ],
+      "matched_actors": [
+        "Daniel Craig",
+        "Léa Seydoux"
+      ],
+      "description": "La vie à la retraite de James Bond en Jamaïque est perturbée lorsqu'un vieil ami de la CIA demande son aide pour sauver un scientifique kidnappé. La mission étonnamment difficile le conduit à une confrontation avec un ennemi énigmatique mais il doit aussi affronter une nouvelle technologie dangereuse.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-14T21:43:00+00:00",
+      "stop": "2026-12-14T23:20:00+00:00",
+      "channel": "Action",
+      "title": "La tranchée",
+      "subtitle": "",
+      "directors": [
+        "William Boyd"
+      ],
+      "actors": [
+        "Paul Nicholls",
+        "Daniel Craig",
+        "Julian Rhind-Tutt",
+        "Danny Dyer",
+        "James D'Arcy",
+        "Tam Williams"
+      ],
+      "matched_actors": [
+        "Daniel Craig"
+      ],
+      "description": "En juillet 1916, deux jours avant la meurtrière bataille de la Somme, une section de l'armée britannique se prépare au combat. Une trentaine de jeunes gens, tous mobilisés à peine sortis de l'adolescence, vont devoir vivre ces quarante-huit heures dans l'angoisse et la terreur d'une mort plus que certaine.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-14T22:36:00+00:00",
+      "stop": "2026-12-15T00:20:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "Une pierre dans la bouche",
+      "subtitle": "",
+      "directors": [
+        "Jean-Louis Leconte"
+      ],
+      "actors": [
+        "Michel Robin",
+        "Greta Rubens",
+        "Jeffrey Kime",
+        "Richard Anconina",
+        "Hugues Quester",
+        "Bruno Balp"
+      ],
+      "matched_actors": [
+        "Richard Anconina"
+      ],
+      "description": "Un gangster américain se réfugie dans une grande batisse bourgeoise du bord de mer et y découvre son unique locataire aveugle doué d'un \"instinct\" hors du commun. Un beau jour le neveu de ce fugitif débarque avec sa belle qui se rapproche du gangster. Jaloux de ce rival, le jeune neveu cherche à se venger.",
       "category": "Comedy"
     }
   ]
