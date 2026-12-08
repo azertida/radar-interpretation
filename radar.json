@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T22:09:01.199120+00:00",
-  "window_start": "2026-12-06",
-  "window_end": "2026-12-14",
+  "generated_at": "2026-12-08T16:46:09.060719+00:00",
+  "window_start": "2026-12-08",
+  "window_end": "2026-12-15",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -127,103 +127,8 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 42,
+  "count": 41,
   "programmes": [
-    {
-      "start": "2026-12-06T23:25:00+00:00",
-      "stop": "2026-12-07T00:50:00+00:00",
-      "channel": "BBC One",
-      "title": "47 Meters Down",
-      "subtitle": "",
-      "directors": [
-        "Johannes Roberts",
-        "Sérgio Graciano"
-      ],
-      "actors": [
-        "Mandy Moore",
-        "Claire Holt",
-        "Matthew Modine",
-        "Yani Gellman",
-        "Santiago Segura",
-        "Chris J. Johnson"
-      ],
-      "matched_actors": [
-        "Mandy Moore"
-      ],
-      "description": "A fun Mexican vacation turns into a nightmare for two sisters, when they get trapped in a shark proof cage only to realise that they have less than an hour of oxygen left to get back to the surface with sharks circling around them.",
-      "category": "Horror"
-    },
-    {
-      "start": "2026-12-07T01:45:00+00:00",
-      "stop": "2026-12-07T03:26:00+00:00",
-      "channel": "Action",
-      "title": "Une pierre dans la bouche",
-      "subtitle": "",
-      "directors": [
-        "Jean-Louis Leconte"
-      ],
-      "actors": [
-        "Michel Robin",
-        "Greta Rubens",
-        "Jeffrey Kime",
-        "Richard Anconina",
-        "Hugues Quester",
-        "Bruno Balp"
-      ],
-      "matched_actors": [
-        "Richard Anconina"
-      ],
-      "description": "Un gangster américain se réfugie dans une grande batisse bourgeoise du bord de mer et y découvre son unique locataire aveugle doué d'un \"instinct\" hors du commun. Un beau jour le neveu de ce fugitif débarque avec sa belle qui se rapproche du gangster. Jaloux de ce rival, le jeune neveu cherche à se venger.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-07T17:05:00+00:00",
-      "stop": "2026-12-07T17:35:00+00:00",
-      "channel": "VTM 3",
-      "title": "How I Met Your Mother",
-      "subtitle": "Sunrise",
-      "directors": [
-        "Pamela Fryman",
-        "Michael J. Shea"
-      ],
-      "actors": [
-        "Josh Radnor",
-        "Jason Segel",
-        "Alyson Hannigan",
-        "Neil Patrick Harris",
-        "Cobie Smulders",
-        "Cristin Milioti"
-      ],
-      "matched_actors": [
-        "Cobie Smulders"
-      ],
-      "description": "Het is de avond van de bruiloft en Barney is verdwenen. Ted maakt een strandwandeling met Robin en bekent haar iets. Marshall ontdekt dat er zich een spook in z'n hotelkamer bevindt, de geest van Kapitein Deardruff.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-07T20:10:00+00:00",
-      "stop": "2026-12-07T22:35:00+00:00",
-      "channel": "France 3",
-      "title": "007 Spectre",
-      "subtitle": "",
-      "directors": [
-        "Sam Mendes"
-      ],
-      "actors": [
-        "Daniel Craig",
-        "Christoph Waltz",
-        "Léa Seydoux",
-        "Ralph Fiennes",
-        "Monica Bellucci",
-        "Ben Whishaw"
-      ],
-      "matched_actors": [
-        "Daniel Craig",
-        "Léa Seydoux"
-      ],
-      "description": "Un message cryptique venu tout droit de son passé pousse l'agent 007 à enquêter sur une sinistre organisation criminelle baptisée Spectre. Pendant ce temps, à Londres, le nouveau M doit affronter une tempête politique pour que le programme 00 soit maintenu. De Mexico à Rome, Bond poursuit sa mission et tente de localiser Madeleine Swann, la fille de Mr White, qui pourrait bien détenir le moyen de détruire Spectre. Il y découvre que ce groupe représente un grave danger pour le sort de l'humanité. Il s'alliera donc avec la fille d'un ancien membre qui avait quitté la confrérie en raison de ses pratiques abominables et tentera de la démanteler avant que leur plan pervers soit mis à exécution.",
-      "category": "Action"
-    },
     {
       "start": "2026-12-08T14:49:00+00:00",
       "stop": "2026-12-08T16:26:00+00:00",
@@ -332,8 +237,8 @@
       "category": "Action"
     },
     {
-      "start": "2026-12-08T22:43:00+00:00",
-      "stop": "2026-12-09T00:52:00+00:00",
+      "start": "2026-12-08T22:44:00+00:00",
+      "stop": "2026-12-09T00:54:00+00:00",
       "channel": "TF1",
       "title": "Mon beau-père, mes parents et moi",
       "subtitle": "",
@@ -422,8 +327,8 @@
       "category": "Crime"
     },
     {
-      "start": "2026-12-09T17:15:00+00:00",
-      "stop": "2026-12-09T17:45:00+00:00",
+      "start": "2026-12-09T17:10:00+00:00",
+      "stop": "2026-12-09T17:40:00+00:00",
       "channel": "VTM 3",
       "title": "How I Met Your Mother",
       "subtitle": "Vesuvius",
@@ -929,7 +834,7 @@
     },
     {
       "start": "2026-12-13T20:15:00+00:00",
-      "stop": "2026-12-13T23:05:00+00:00",
+      "stop": "2026-12-13T23:06:00+00:00",
       "channel": "TF1",
       "title": "Dune: Deuxième partie",
       "subtitle": "",
@@ -1088,6 +993,69 @@
       ],
       "description": "Un gangster américain se réfugie dans une grande batisse bourgeoise du bord de mer et y découvre son unique locataire aveugle doué d'un \"instinct\" hors du commun. Un beau jour le neveu de ce fugitif débarque avec sa belle qui se rapproche du gangster. Jaloux de ce rival, le jeune neveu cherche à se venger.",
       "category": "Comedy"
+    },
+    {
+      "start": "2026-12-15T17:10:00+00:00",
+      "stop": "2026-12-15T17:40:00+00:00",
+      "channel": "VTM 3",
+      "title": "How I Met Your Mother",
+      "subtitle": "Last Forever: Part One",
+      "directors": [
+        "Pamela Fryman"
+      ],
+      "actors": [
+        "Josh Radnor",
+        "Jason Segel",
+        "Alyson Hannigan",
+        "Neil Patrick Harris",
+        "Cobie Smulders",
+        "Cristin Milioti"
+      ],
+      "matched_actors": [
+        "Cobie Smulders"
+      ],
+      "description": "Na de bruiloft van Barney en Robin verzamelt Ted moed om \"de moeder\" te benaderen op het station. Drie jaar na de bruiloft vertellen Barney en Robin iets schokkends aan de groep.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-15T21:10:00+00:00",
+      "stop": "2026-12-15T21:50:00+00:00",
+      "channel": "RTL TVI",
+      "title": "Lucky Luke",
+      "subtitle": "Le complot",
+      "directors": [
+        "Benjamin Rocher"
+      ],
+      "actors": [
+        "Alban Lenoir",
+        "Billie Blain",
+        "Alice Taglioni"
+      ],
+      "matched_actors": [
+        "Alice Taglioni"
+      ],
+      "description": "Luke, Charlie et Louise s'infiltrent en famille dans une soirée pour déjouer l'attentat de Zee.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-15T21:50:00+00:00",
+      "stop": "2026-12-15T22:36:00+00:00",
+      "channel": "RTL TVI",
+      "title": "Lucky Luke",
+      "subtitle": "Retour aux origines",
+      "directors": [
+        "Benjamin Rocher"
+      ],
+      "actors": [
+        "Alban Lenoir",
+        "Billie Blain",
+        "Alice Taglioni"
+      ],
+      "matched_actors": [
+        "Alice Taglioni"
+      ],
+      "description": "Pour protéger Lincoln des griffes de Zee, Luke doit affronter le pire fantôme de son passé.",
+      "category": "Action"
     }
   ]
 }
