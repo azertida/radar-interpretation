@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T20:53:41.848312+00:00",
+  "generated_at": "2026-12-09T18:59:41.006448+00:00",
   "window_start": "2026-12-08",
-  "window_end": "2026-12-15",
+  "window_end": "2026-12-16",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -127,118 +127,11 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 41,
+  "count": 43,
   "programmes": [
     {
-      "start": "2026-12-08T14:49:00+00:00",
-      "stop": "2026-12-08T16:26:00+00:00",
-      "channel": "Action",
-      "title": "La tranchée",
-      "subtitle": "",
-      "directors": [
-        "William Boyd"
-      ],
-      "actors": [
-        "Paul Nicholls",
-        "Daniel Craig",
-        "Julian Rhind-Tutt",
-        "Danny Dyer",
-        "James D'Arcy",
-        "Tam Williams"
-      ],
-      "matched_actors": [
-        "Daniel Craig"
-      ],
-      "description": "En juillet 1916, deux jours avant la meurtrière bataille de la Somme, une section de l'armée britannique se prépare au combat. Une trentaine de jeunes gens, tous mobilisés à peine sortis de l'adolescence, vont devoir vivre ces quarante-huit heures dans l'angoisse et la terreur d'une mort plus que certaine.",
-      "category": "Drama"
-    },
-    {
-      "start": "2026-12-08T17:05:00+00:00",
-      "stop": "2026-12-08T17:35:00+00:00",
-      "channel": "VTM 3",
-      "title": "How I Met Your Mother",
-      "subtitle": "Rally",
-      "directors": [
-        "Pamela Fryman",
-        "Michael J. Shea"
-      ],
-      "actors": [
-        "Josh Radnor",
-        "Jason Segel",
-        "Alyson Hannigan",
-        "Neil Patrick Harris",
-        "Cobie Smulders",
-        "Spencer Ralston"
-      ],
-      "matched_actors": [
-        "Cobie Smulders"
-      ],
-      "description": "Als Barney op de ochtend van z'n bruiloft wakker wordt met de ergste kater van de wereld, moet de groep erachter zien te komen welke vergezochte ingrediënten er in Barney's magische mengsel (de 'Stinson Hangover Fixer Elixir') moeten.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-08T21:00:00+00:00",
-      "stop": "2026-12-08T21:45:00+00:00",
-      "channel": "RTL TVI",
-      "title": "Lucky Luke",
-      "subtitle": "La fièvre de l'or",
-      "directors": [
-        "Benjamin Rocher"
-      ],
-      "actors": [
-        "Alban Lenoir",
-        "Billie Blain",
-        "Alice Taglioni"
-      ],
-      "matched_actors": [
-        "Alice Taglioni"
-      ],
-      "description": "Luke, Joe et Louise cherchent Charlie dans le labyrinthe d'une mine d'or plus si abandonnee.",
-      "category": "Action"
-    },
-    {
-      "start": "2026-12-08T21:45:00+00:00",
-      "stop": "2026-12-08T22:25:00+00:00",
-      "channel": "RTL TVI",
-      "title": "Lucky Luke",
-      "subtitle": "Les origines",
-      "directors": [
-        "Benjamin Rocher"
-      ],
-      "actors": [
-        "Alban Lenoir",
-        "Billie Blain",
-        "Alice Taglioni"
-      ],
-      "matched_actors": [
-        "Alice Taglioni"
-      ],
-      "description": "Pour tirer Luke du coma, Louise plonge dans les reves du cowboy et decouvre l'origine de sa legende.",
-      "category": "Action"
-    },
-    {
-      "start": "2026-12-08T22:25:00+00:00",
-      "stop": "2026-12-08T23:10:00+00:00",
-      "channel": "RTL TVI",
-      "title": "Lucky Luke",
-      "subtitle": "Marshal City",
-      "directors": [
-        "Benjamin Rocher"
-      ],
-      "actors": [
-        "Alban Lenoir",
-        "Billie Blain",
-        "Alice Taglioni"
-      ],
-      "matched_actors": [
-        "Alice Taglioni"
-      ],
-      "description": "Luke, Louise et Joe trouvent enfin Charlie... a Marshal City, la ville dont on ne ressort jamais.",
-      "category": "Action"
-    },
-    {
       "start": "2026-12-08T22:44:00+00:00",
-      "stop": "2026-12-09T00:54:00+00:00",
+      "stop": "2026-12-09T00:53:00+00:00",
       "channel": "TF1",
       "title": "Mon beau-père, mes parents et moi",
       "subtitle": "",
@@ -352,7 +245,7 @@
     },
     {
       "start": "2026-12-09T19:50:00+00:00",
-      "stop": "2026-12-09T21:45:00+00:00",
+      "stop": "2026-12-09T21:46:00+00:00",
       "channel": "Tipik",
       "title": "Scandale",
       "subtitle": "",
@@ -445,7 +338,7 @@
     },
     {
       "start": "2026-12-10T17:15:00+00:00",
-      "stop": "2026-12-10T17:45:00+00:00",
+      "stop": "2026-12-10T17:40:00+00:00",
       "channel": "VTM 3",
       "title": "How I Met Your Mother",
       "subtitle": "Daisy",
@@ -742,7 +635,7 @@
       "category": "Crime"
     },
     {
-      "start": "2026-12-12T21:53:00+00:00",
+      "start": "2026-12-12T21:55:00+00:00",
       "stop": "2026-12-12T23:45:00+00:00",
       "channel": "Tipik",
       "title": "Scandale",
@@ -834,7 +727,7 @@
     },
     {
       "start": "2026-12-13T20:15:00+00:00",
-      "stop": "2026-12-13T23:06:00+00:00",
+      "stop": "2026-12-13T23:07:00+00:00",
       "channel": "TF1",
       "title": "Dune: Deuxième partie",
       "subtitle": "",
@@ -1056,6 +949,170 @@
       ],
       "description": "Pour protéger Lincoln des griffes de Zee, Luke doit affronter le pire fantôme de son passé.",
       "category": "Action"
+    },
+    {
+      "start": "2026-12-16T11:30:00+00:00",
+      "stop": "2026-12-16T13:07:00+00:00",
+      "channel": "Action",
+      "title": "La tranchée",
+      "subtitle": "",
+      "directors": [
+        "William Boyd"
+      ],
+      "actors": [
+        "Paul Nicholls",
+        "Daniel Craig",
+        "Julian Rhind-Tutt",
+        "Danny Dyer",
+        "James D'Arcy",
+        "Tam Williams"
+      ],
+      "matched_actors": [
+        "Daniel Craig"
+      ],
+      "description": "En juillet 1916, deux jours avant la meurtrière bataille de la Somme, une section de l'armée britannique se prépare au combat. Une trentaine de jeunes gens, tous mobilisés à peine sortis de l'adolescence, vont devoir vivre ces quarante-huit heures dans l'angoisse et la terreur d'une mort plus que certaine.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-16T17:15:00+00:00",
+      "stop": "2026-12-16T17:45:00+00:00",
+      "channel": "VTM 3",
+      "title": "How I Met Your Mother",
+      "subtitle": "Last Forever: Part Two",
+      "directors": [
+        "Pamela Fryman"
+      ],
+      "actors": [
+        "Josh Radnor",
+        "Jason Segel",
+        "Alyson Hannigan",
+        "Neil Patrick Harris",
+        "Cobie Smulders",
+        "Cristin Milioti"
+      ],
+      "matched_actors": [
+        "Cobie Smulders"
+      ],
+      "description": "Met het verstrijken van de jaren zorgen veranderingen ervoor dat de groep elkaar uit het oog verliest, maar ze komen een laatste keer samen voor Teds bruiloft. Ondertussen zorgt een grote gebeurtenis ervoor dat Barney eindelijk verandert.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-16T19:35:00+00:00",
+      "stop": "2026-12-16T21:45:00+00:00",
+      "channel": "VTM 3",
+      "title": "Truth",
+      "subtitle": "",
+      "directors": [
+        "James Vanderbilt"
+      ],
+      "actors": [
+        "Robert Redford",
+        "Cate Blanchett",
+        "Topher Grace",
+        "Elisabeth Moss",
+        "Dennis Quaid",
+        "Bruce Greenwood"
+      ],
+      "matched_actors": [
+        "Robert Redford"
+      ],
+      "description": "De journalisten Mary Mapes en Dan Rather werken voor de nieuwszender CBS News, waar ze met hun kritische reportages een breed publiek bereiken. Wanneer ze in 2004 onthullen dat de Amerikaanse president George W. Bush in 1968 geweigerd zou hebben om als soldaat naar Vietnam te vertrekken, zorgt het nieuws voor furore. Maar de reportage zal de doodsteek betekenen voor hun carrière.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-16T19:36:00+00:00",
+      "stop": "2026-12-16T22:29:00+00:00",
+      "channel": "La Trois",
+      "title": "Le jour le plus long",
+      "subtitle": "",
+      "directors": [
+        "Andrew Marton",
+        "Ken Annakin",
+        "Gerd Oswald",
+        "Darryl F. Zanuck",
+        "Bernhard Wicki"
+      ],
+      "actors": [
+        "Henry Fonda",
+        "John Wayne",
+        "Robert Mitchum",
+        "Robert Ryan",
+        "Arletty",
+        "Jean-Louis Barrault"
+      ],
+      "matched_actors": [
+        "John Wayne"
+      ],
+      "description": "1944. Les Alliés se préparent pour la grande offensive prévue pour le 6 juin, en Normandie. L'atterrissage des troupes aéroportées et le débarquement sur les cinq plages désignées s'annoncent difficile, le temps est mauvais et il faut semer la confusion chez l'ennemi allemand. De leur côté, les Allemands ne s'attendent guère à cette attaque, et la plus grande tranquillité règne dans leur camp. Il faut créer des diversions pour semer la confusion chez l'ennemi. Pendant ce temps, la plus grande tranquillité règne dans le camp allemand. Le maréchal Rommel est même reparti en Allemagne. Puis soudain, la radio laisse tomber la seconde partie du vers de Verlaine qui annonce le début de l'opération.",
+      "category": "War"
+    },
+    {
+      "start": "2026-12-16T20:35:00+00:00",
+      "stop": "2026-12-16T22:18:00+00:00",
+      "channel": "RTL TVI",
+      "title": "Dikkenek",
+      "subtitle": "",
+      "directors": [
+        "Olivier Van Hoofstadt"
+      ],
+      "actors": [
+        "Marion Cotillard",
+        "Dominique Pinon",
+        "Jean-Luc Couchard",
+        "Jérémie Renier",
+        "Catherine Jacob",
+        "Mélanie Laurent"
+      ],
+      "matched_actors": [
+        "Mélanie Laurent"
+      ],
+      "description": "J.C. et Stef sont amis depuis l'enfance. J.C. est un pur \"dikkenek\", un vantard donneur de leçons et tombeur de femmes, Stef est tout le contraire. Il attend le grand amour mais ne prend pas d'initiatives pour le trouver. J.C. va prendre les choses en mains. De son côté, Claudy, directeur des abattoirs d'Anderlecht et photographe de charme amateur, jette son dévolu sur Natacha, une jeune et belle étudiante... Entre ces deux points, JC et Stef vont croiser : Claudy, le directeur des abattoirs d'Anderlecht et photographe amateur (de chair fraîche), Greg, un bébé-manager vissé à son portable, Natacha, une nymphette désœuvrée, Fabienne, une pauvre petite fille de riches, Nadine, une institutrice qui préfère la schnouf aux tables de multiplication, ainsi que Laurence, une commissaire de police fâchée avec les conjugaisons, qui ponctue ses phrases à coups de gros calibre.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-16T21:51:00+00:00",
+      "stop": "2026-12-16T23:41:00+00:00",
+      "channel": "Action",
+      "title": "Sauvage - Canicule 2",
+      "subtitle": "",
+      "directors": [
+        "Robert Connolly"
+      ],
+      "actors": [
+        "Eric Bana",
+        "Anna Torv",
+        "Deborra-Lee Furness",
+        "Robin McLeavy",
+        "Sisi Stringer"
+      ],
+      "matched_actors": [
+        "Anna Torv"
+      ],
+      "description": "En Australie, l'enquêteur Aaron Falk et sa coéquipière Carmen Cooper sont sur le point de faire tomber la société Bailey Tenants pour blanchiment d'argent. L'une des employées, Alice Russell, est l'informatrice qui doit leur fournir les dernières preuves décisives. Mais elle disparait mystérieusement lors d'une randonnée organisée par son entreprise.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-16T22:40:00+00:00",
+      "stop": "2026-12-17T00:20:00+00:00",
+      "channel": "BBC One",
+      "title": "The Duchess",
+      "subtitle": "",
+      "directors": [
+        "Saul Dibb"
+      ],
+      "actors": [
+        "Keira Knightley",
+        "Ralph Fiennes",
+        "Hayley Atwell",
+        "Dominic Cooper",
+        "Charlotte Rampling",
+        "Aidan McArdle"
+      ],
+      "matched_actors": [
+        "Hayley Atwell"
+      ],
+      "description": "A chronicle of the life of 18th century aristocrat Georgiana, Duchess of Devonshire, who was reviled for her extravagant political and personal life. Beloved for her trend-setting fashion designs as well as her political activism, Georgiana's fire and wit make her a beloved figure everywhere but her own home, where her cold and distant husband's control over her is stifling, soon sending her into the arms of a another man -- an act that soon forces her to learn about the brutal difference in the rights afforded to 18th century men and women.",
+      "category": "Biography"
     }
   ]
 }
