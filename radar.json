@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T23:42:55.090369+00:00",
-  "window_start": "2026-12-08",
-  "window_end": "2026-12-16",
+  "generated_at": "2026-12-10T20:55:32.845938+00:00",
+  "window_start": "2026-12-10",
+  "window_end": "2026-12-17",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -127,192 +127,8 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 43,
+  "count": 39,
   "programmes": [
-    {
-      "start": "2026-12-08T22:44:00+00:00",
-      "stop": "2026-12-09T00:53:00+00:00",
-      "channel": "TF1",
-      "title": "Mon beau-père, mes parents et moi",
-      "subtitle": "",
-      "directors": [
-        "Jay Roach"
-      ],
-      "actors": [
-        "Ben Stiller",
-        "Robert De Niro",
-        "Dustin Hoffman",
-        "Barbra Streisand",
-        "Blythe Danner",
-        "Teri Polo"
-      ],
-      "matched_actors": [
-        "Barbra Streisand"
-      ],
-      "description": "Greg Focker est un brave infirmier qui accumule les déboires, les maladresses et les faux-pas. Soucieux de plaire à tout le monde et de faire oublier son nom grotesque, sa première entrevue avec ses futurs beaux-parents Jack et Dina Byrnes fut un concentré exemplaire de tout ce qu'il ne faut pas faire dans de telles circonstances. Entre-temps, les choses se sont arrangées, et Greg a même réussi à amadouer le terrifiant Jack et à intégrer son cercle de confiance. Pam et lui peuvent donc envisager le mariage, mais il reste à organiser une réunion entre les Byrnes et les Focker. Un paisible week-end en Floride dans la propriété de Bernie et Roz Focker - lui fervent libéral, elle sexologue militante - permettra enfin aux deux familles de lier connaissance. Un ultime examen de passage, qui ne devrait pas poser de problème...",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-09T01:52:00+00:00",
-      "stop": "2026-12-09T03:33:00+00:00",
-      "channel": "Action",
-      "title": "Une pierre dans la bouche",
-      "subtitle": "",
-      "directors": [
-        "Jean-Louis Leconte"
-      ],
-      "actors": [
-        "Michel Robin",
-        "Greta Rubens",
-        "Jeffrey Kime",
-        "Richard Anconina",
-        "Hugues Quester",
-        "Bruno Balp"
-      ],
-      "matched_actors": [
-        "Richard Anconina"
-      ],
-      "description": "Un gangster américain se réfugie dans une grande batisse bourgeoise du bord de mer et y découvre son unique locataire aveugle doué d'un \"instinct\" hors du commun. Un beau jour le neveu de ce fugitif débarque avec sa belle qui se rapproche du gangster. Jaloux de ce rival, le jeune neveu cherche à se venger.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-09T12:35:00+00:00",
-      "stop": "2026-12-09T14:05:00+00:00",
-      "channel": "Arte",
-      "title": "Compartiment tueurs",
-      "subtitle": "",
-      "directors": [
-        "Costa-Gavras"
-      ],
-      "actors": [
-        "Catherine Allegret",
-        "Jacques Perrin",
-        "Jean-Louis Trintignant",
-        "Simone Signoret",
-        "Yves Montand"
-      ],
-      "matched_actors": [
-        "Jacques Perrin"
-      ],
-      "description": "Une représentante en parfumerie est étranglée dans un train de nuit entre Paris et Marseille. Suite à ce meurtre, les autres occupants du wagon sont assassinés les uns après les autres. La police enquête, mais le tueur est plus rapide. Alors qu'ils s'emploient à retrouver les autres occupants du même compartiment, pour les auditionner, ceux-là sont assassinés tour à tour. Le commissaire Tarquin (Pierre Mondy) somme les inspecteurs de mettre fin rapidement à cette vague de crimes.  Détail étrange : le tueur est plus rapide que la police pour retrouver ses potentielles victimes, les cinq occupants survivants du compartiment. Qui est l'assassin ?  (Adaptation du livre de Sébastien Japrisot, publié en 1962.)",
-      "category": "Thriller"
-    },
-    {
-      "start": "2026-12-09T13:06:00+00:00",
-      "stop": "2026-12-09T14:56:00+00:00",
-      "channel": "Action",
-      "title": "Sauvage - Canicule 2",
-      "subtitle": "",
-      "directors": [
-        "Robert Connolly"
-      ],
-      "actors": [
-        "Eric Bana",
-        "Anna Torv",
-        "Deborra-Lee Furness",
-        "Robin McLeavy",
-        "Sisi Stringer"
-      ],
-      "matched_actors": [
-        "Anna Torv"
-      ],
-      "description": "En Australie, l'enquêteur Aaron Falk et sa coéquipière Carmen Cooper sont sur le point de faire tomber la société Bailey Tenants pour blanchiment d'argent. L'une des employées, Alice Russell, est l'informatrice qui doit leur fournir les dernières preuves décisives. Mais elle disparait mystérieusement lors d'une randonnée organisée par son entreprise.",
-      "category": "Crime"
-    },
-    {
-      "start": "2026-12-09T17:10:00+00:00",
-      "stop": "2026-12-09T17:40:00+00:00",
-      "channel": "VTM 3",
-      "title": "How I Met Your Mother",
-      "subtitle": "Vesuvius",
-      "directors": [
-        "Pamela Fryman",
-        "Michael J. Shea"
-      ],
-      "actors": [
-        "Josh Radnor",
-        "Jason Segel",
-        "Alyson Hannigan",
-        "Neil Patrick Harris",
-        "Cobie Smulders",
-        "Chris Kattan"
-      ],
-      "matched_actors": [
-        "Cobie Smulders"
-      ],
-      "description": "Het is de ochtend van de bruiloft en Ted probeert Barney te helpen om zich te kleden voor de belangrijkste dag van zijn leven. Ondertussen is Lily boos op Robin omdat zij niet door lijkt te hebben hoe belangrijk deze dag is.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-09T19:50:00+00:00",
-      "stop": "2026-12-09T21:46:00+00:00",
-      "channel": "Tipik",
-      "title": "Scandale",
-      "subtitle": "",
-      "directors": [
-        "Jay Roach"
-      ],
-      "actors": [
-        "Charlize Theron",
-        "Nicole Kidman",
-        "Margot Robbie",
-        "John Lithgow",
-        "Allison Janney",
-        "Malcolm McDowell"
-      ],
-      "matched_actors": [
-        "Allison Janney"
-      ],
-      "description": "Aux États-Unis, la chaîne de télévision Fox News constitue un puissant média conservateur. Plusieurs hommes y abusent de leur puissance pour obtenir des faveurs de jeunes femmes et répandre un discours misogyne. Trois femmes, qui en ont assez, vont faire équipe pour que la vérité éclate. L'occasion d'un scandale qui secouera la chaîne de fond en comble.",
-      "category": "Drama"
-    },
-    {
-      "start": "2026-12-09T19:55:00+00:00",
-      "stop": "2026-12-09T21:45:00+00:00",
-      "channel": "Arte",
-      "title": "Le goût des autres",
-      "subtitle": "",
-      "directors": [
-        "Agnès Jaoui"
-      ],
-      "actors": [
-        "Anne Alvaro",
-        "Jean-Pierre Bacri",
-        "Agnès Jaoui",
-        "Gérard Lanvin",
-        "Christiane Millet",
-        "Wladimir Yordanoff"
-      ],
-      "matched_actors": [
-        "Jean-Pierre Bacri"
-      ],
-      "description": "Chef d'entreprise peu cultivé, Jean-Jacques Castella se rend à contre-coeur au théâtre avec sa femme. Sur scène, il découvre Clara, sa nouvelle prof d'anglais, dans l'un des premiers rôles. Il a un véritable coup de foudre pour elle comme pour le texte. Il y retourne dès le lendemain et tente d'intégrer le groupe d'amis de Clara, mais son manque de culture artistique finit par le couvrir de ridicule. On ne bouscule pas ainsi les cadres de références et les barrières culturelles sans faire d'histoires.",
-      "category": "Drama"
-    },
-    {
-      "start": "2026-12-09T23:00:00+00:00",
-      "stop": "2026-12-09T23:30:00+00:00",
-      "channel": "VTM 3",
-      "title": "How I Met Your Mother",
-      "subtitle": "Vesuvius",
-      "directors": [
-        "Pamela Fryman",
-        "Michael J. Shea"
-      ],
-      "actors": [
-        "Josh Radnor",
-        "Jason Segel",
-        "Alyson Hannigan",
-        "Neil Patrick Harris",
-        "Cobie Smulders",
-        "Chris Kattan"
-      ],
-      "matched_actors": [
-        "Cobie Smulders"
-      ],
-      "description": "Het is de ochtend van de bruiloft en Ted probeert Barney te helpen om zich te kleden voor de belangrijkste dag van zijn leven. Ondertussen is Lily boos op Robin omdat zij niet door lijkt te hebben hoe belangrijk deze dag is.",
-      "category": "Comedy"
-    },
     {
       "start": "2026-12-10T00:00:00+00:00",
       "stop": "2026-12-10T01:35:00+00:00",
@@ -431,8 +247,8 @@
       "category": "Comedy"
     },
     {
-      "start": "2026-12-11T19:35:00+00:00",
-      "stop": "2026-12-11T21:30:00+00:00",
+      "start": "2026-12-11T19:40:00+00:00",
+      "stop": "2026-12-11T21:40:00+00:00",
       "channel": "VTM 3",
       "title": "Tower Heist",
       "subtitle": "",
@@ -726,8 +542,8 @@
       "category": "Comedy"
     },
     {
-      "start": "2026-12-13T20:15:00+00:00",
-      "stop": "2026-12-13T23:07:00+00:00",
+      "start": "2026-12-13T20:13:00+00:00",
+      "stop": "2026-12-13T23:06:00+00:00",
       "channel": "TF1",
       "title": "Dune: Deuxième partie",
       "subtitle": "",
@@ -927,7 +743,7 @@
       "matched_actors": [
         "Alice Taglioni"
       ],
-      "description": "Luke, Charlie et Louise s'infiltrent en famille dans une soirée pour déjouer l'attentat de Zee.",
+      "description": "Luke, Charlie et Louise s'infiltrent en famille dans une soiree pour dejouer l'attentat de Zee",
       "category": "Action"
     },
     {
@@ -947,8 +763,33 @@
       "matched_actors": [
         "Alice Taglioni"
       ],
-      "description": "Pour protéger Lincoln des griffes de Zee, Luke doit affronter le pire fantôme de son passé.",
+      "description": "Pour proteger Lincoln des griffes de Zee, Luke doit affronter le pire fantome de son passe.",
       "category": "Action"
+    },
+    {
+      "start": "2026-12-15T23:25:00+00:00",
+      "stop": "2026-12-16T01:06:00+00:00",
+      "channel": "RAI Due",
+      "title": "Gifted - Il dono del talento",
+      "subtitle": "",
+      "directors": [
+        "Marc Webb",
+        "Karen Lunder",
+        "Andy Cohen"
+      ],
+      "actors": [
+        "Chris Evans",
+        "Mckenna Grace",
+        "Lindsay Duncan",
+        "Octavia Spencer",
+        "Jenny Slate",
+        "Glenn Plummer"
+      ],
+      "matched_actors": [
+        "Octavia Spencer"
+      ],
+      "description": "Frank, single incallito, fa davvero del suo meglio per crescere la sua nipotina Mary, 7 anni, in un villaggio rurale della Florida. Quando a scuola scoprono che la bambina è un genio della matematica, il padre della bambina, da sempre assente nella sua vita, si rifà vivo, e tra i due uomini scoppia la lotta per la custodia della piccola.",
+      "category": "Drama"
     },
     {
       "start": "2026-12-16T11:30:00+00:00",
@@ -1113,6 +954,74 @@
       ],
       "description": "A chronicle of the life of 18th century aristocrat Georgiana, Duchess of Devonshire, who was reviled for her extravagant political and personal life. Beloved for her trend-setting fashion designs as well as her political activism, Georgiana's fire and wit make her a beloved figure everywhere but her own home, where her cold and distant husband's control over her is stifling, soon sending her into the arms of a another man -- an act that soon forces her to learn about the brutal difference in the rights afforded to 18th century men and women.",
       "category": "Biography"
+    },
+    {
+      "start": "2026-12-17T12:35:00+00:00",
+      "stop": "2026-12-17T14:20:00+00:00",
+      "channel": "Arte",
+      "title": "La cité disparue",
+      "subtitle": "",
+      "directors": [
+        "Henry Hathaway",
+        "Henry Harhaway"
+      ],
+      "actors": [
+        "John Wayne",
+        "Sophia Loren",
+        "Rossano Brazzi",
+        "Kurt Kasznar",
+        "Sonia Moser",
+        "Angela Portaluri"
+      ],
+      "matched_actors": [
+        "John Wayne"
+      ],
+      "description": "Parti de Tombouctou, Paul Bonnard est à la recherche d'un fabuleux trésor, enfoui dans une cité perdue du Sahara. Son père, avant lui, avait tenté de trouver l'antique cité d'Ophir, mais il n'en était jamais revenu. Bonnard, qui a besoin d'un guide, engage Joe January, un aventurier. Les deux hommes se mettent en route. Une jeune esclave, Dita, se joint à eux. L'aventure commence, mais pas forcément là où on l'attendait. Les deux aventuriers se disputent violemment au sujet de Dita. Bientôt, alors que la fameuse cité est retrouvée, Bonnard et January hommes se vouent une haine farouche...",
+      "category": "Adventure"
+    },
+    {
+      "start": "2026-12-17T19:35:00+00:00",
+      "stop": "2026-12-17T21:45:00+00:00",
+      "channel": "VTM 4",
+      "title": "Star Trek Beyond",
+      "subtitle": "",
+      "directors": [
+        "Justin Lin"
+      ],
+      "actors": [
+        "Chris Pine",
+        "Zachary Quinto",
+        "Anton Yelchin",
+        "John Cho",
+        "Simon Pegg",
+        "Karl Urban"
+      ],
+      "matched_actors": [
+        "Karl Urban"
+      ],
+      "description": "Captain Kirk en zijn dierbare bemanning zijn vertrokken voor een nieuwe ruimtemissie die meerdere jaren in beslag zal nemen. Maar niet alle buitenaardse levensvormen die het pad van de Enterprise kruisen, zijn even vredelievend. Na een aanval van de vijandige alien Krall moeten Kirk en de zijnen een noodlanding maken op een onbekende planeet. Ook daar loert het gevaar ...",
+      "category": "Sci-Fi"
+    },
+    {
+      "start": "2026-12-17T21:30:00+00:00",
+      "stop": "2026-12-17T23:02:00+00:00",
+      "channel": "La Trois",
+      "title": "Toutes pour une",
+      "subtitle": "",
+      "directors": [
+        "Houda Benyamina"
+      ],
+      "actors": [
+        "Oulaya Amamra",
+        "Sabrina Ouazani",
+        "Déborah Lukumuena",
+        "Daphné Patakia"
+      ],
+      "matched_actors": [
+        "Sabrina Ouazani"
+      ],
+      "description": "France, 1625. Des femmes ! Les mousquetaires étaient des femmes ! Avec leurs fausses barbes, leurs bandages et leurs pantalons sous leurs tenues, ce sont bel et bien des femmes. Sara, une jeune fille en fuite, démasque la véritable nature des trois mousquetaires, protecteurs de la reine de France. Elle décide de rejoindre ces femmes puissantes et leur projet dangereux : se déguiser en hommes pour vivre libres, même au péril de leur vie.",
+      "category": "Adventure"
     }
   ]
 }
