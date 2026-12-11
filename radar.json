@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T20:55:32.845938+00:00",
-  "window_start": "2026-12-10",
+  "generated_at": "2026-12-11T02:01:09.754186+00:00",
+  "window_start": "2026-12-11",
   "window_end": "2026-12-17",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
@@ -127,55 +127,8 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 39,
+  "count": 37,
   "programmes": [
-    {
-      "start": "2026-12-10T00:00:00+00:00",
-      "stop": "2026-12-10T01:35:00+00:00",
-      "channel": "BBC One",
-      "title": "Booksmart",
-      "subtitle": "",
-      "directors": [
-        "Olivia Wilde"
-      ],
-      "actors": [
-        "Kaitlyn Dever",
-        "Beanie Feldstein",
-        "Jessica Williams",
-        "Jason Sudeikis",
-        "Lisa Kudrow",
-        "Will Forte"
-      ],
-      "matched_actors": [
-        "Jason Sudeikis"
-      ],
-      "description": "On the eve of their graduation, high school overachievers Amy and Molly realise that they've missed out on their teenage years and set out to cram four years of fun into one night. As the adventure grows more and more chaotic, the best friends begin to discover that their book smarts may not have prepared them for this.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-10T17:15:00+00:00",
-      "stop": "2026-12-10T17:40:00+00:00",
-      "channel": "VTM 3",
-      "title": "How I Met Your Mother",
-      "subtitle": "Daisy",
-      "directors": [
-        "Pamela Fryman",
-        "Michael J. Shea"
-      ],
-      "actors": [
-        "Josh Radnor",
-        "Jason Segel",
-        "Alyson Hannigan",
-        "Neil Patrick Harris",
-        "Cobie Smulders",
-        "Chris Elliott"
-      ],
-      "matched_actors": [
-        "Cobie Smulders"
-      ],
-      "description": "Marshall raakt van slag als hij ontdekt met wie Lily afsprak nadat ze het hotel was uitgestormd door hun grote ruzie. Robin maakt zich zorgen dat Barney zich net zo gedraagt als haar vader toen die met haar moeder ging trouwen.",
-      "category": "Comedy"
-    },
     {
       "start": "2026-12-11T02:19:00+00:00",
       "stop": "2026-12-11T04:00:00+00:00",
