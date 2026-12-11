@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T02:01:09.754186+00:00",
+  "generated_at": "2026-12-11T22:00:05.342400+00:00",
   "window_start": "2026-12-11",
-  "window_end": "2026-12-17",
+  "window_end": "2026-12-18",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -127,7 +127,7 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 37,
+  "count": 41,
   "programmes": [
     {
       "start": "2026-12-11T02:19:00+00:00",
@@ -381,7 +381,7 @@
     },
     {
       "start": "2026-12-12T21:50:00+00:00",
-      "stop": "2026-12-13T00:25:00+00:00",
+      "stop": "2026-12-13T00:30:00+00:00",
       "channel": "VTM 3",
       "title": "Catch Me if You Can",
       "subtitle": "",
@@ -405,7 +405,7 @@
     },
     {
       "start": "2026-12-12T21:55:00+00:00",
-      "stop": "2026-12-12T23:45:00+00:00",
+      "stop": "2026-12-12T23:50:00+00:00",
       "channel": "Tipik",
       "title": "Scandale",
       "subtitle": "",
@@ -450,7 +450,7 @@
     },
     {
       "start": "2026-12-13T13:45:00+00:00",
-      "stop": "2026-12-13T15:45:00+00:00",
+      "stop": "2026-12-13T15:40:00+00:00",
       "channel": "VTM 3",
       "title": "Tower Heist",
       "subtitle": "",
@@ -905,7 +905,7 @@
       "matched_actors": [
         "Hayley Atwell"
       ],
-      "description": "A chronicle of the life of 18th century aristocrat Georgiana, Duchess of Devonshire, who was reviled for her extravagant political and personal life. Beloved for her trend-setting fashion designs as well as her political activism, Georgiana's fire and wit make her a beloved figure everywhere but her own home, where her cold and distant husband's control over her is stifling, soon sending her into the arms of a another man -- an act that soon forces her to learn about the brutal difference in the rights afforded to 18th century men and women.",
+      "description": "18th-century drama based on the tumultuous life of the Duchess of Devonshire, a bright, popular aristocrat who is trapped in a failed marriage and has to face personal conflicts. Beloved for her trend-setting fashion designs as well as her political activism, Georgiana's fire and wit make her a beloved figure everywhere but her own home, where her cold and distant husband's control over her is stifling, soon sending her into the arms of a another man -- an act that soon forces her to learn about the brutal difference in the rights afforded to 18th century men and women.",
       "category": "Biography"
     },
     {
@@ -975,6 +975,102 @@
       ],
       "description": "France, 1625. Des femmes ! Les mousquetaires étaient des femmes ! Avec leurs fausses barbes, leurs bandages et leurs pantalons sous leurs tenues, ce sont bel et bien des femmes. Sara, une jeune fille en fuite, démasque la véritable nature des trois mousquetaires, protecteurs de la reine de France. Elle décide de rejoindre ces femmes puissantes et leur projet dangereux : se déguiser en hommes pour vivre libres, même au péril de leur vie.",
       "category": "Adventure"
+    },
+    {
+      "start": "2026-12-18T11:13:00+00:00",
+      "stop": "2026-12-18T14:05:00+00:00",
+      "channel": "La Trois",
+      "title": "Le jour le plus long",
+      "subtitle": "",
+      "directors": [
+        "Andrew Marton",
+        "Ken Annakin",
+        "Gerd Oswald",
+        "Darryl F. Zanuck",
+        "Bernhard Wicki"
+      ],
+      "actors": [
+        "Henry Fonda",
+        "John Wayne",
+        "Robert Mitchum",
+        "Robert Ryan",
+        "Arletty",
+        "Jean-Louis Barrault"
+      ],
+      "matched_actors": [
+        "John Wayne"
+      ],
+      "description": "1944. Les Alliés se préparent pour la grande offensive prévue pour le 6 juin, en Normandie. L'atterrissage des troupes aéroportées et le débarquement sur les cinq plages désignées s'annoncent difficile, le temps est mauvais et il faut semer la confusion chez l'ennemi allemand. De leur côté, les Allemands ne s'attendent guère à cette attaque, et la plus grande tranquillité règne dans leur camp. Il faut créer des diversions pour semer la confusion chez l'ennemi. Pendant ce temps, la plus grande tranquillité règne dans le camp allemand. Le maréchal Rommel est même reparti en Allemagne. Puis soudain, la radio laisse tomber la seconde partie du vers de Verlaine qui annonce le début de l'opération.",
+      "category": "War"
+    },
+    {
+      "start": "2026-12-18T19:50:00+00:00",
+      "stop": "2026-12-18T22:24:00+00:00",
+      "channel": "Action",
+      "title": "Millenium - Les hommes qui n'aimaient pas les femmes",
+      "subtitle": "",
+      "directors": [
+        "David Fincher"
+      ],
+      "actors": [
+        "Daniel Craig",
+        "Rooney Mara",
+        "Christopher Plummer",
+        "Stellan Skarsgård",
+        "Steven Berkoff",
+        "Robin Wright"
+      ],
+      "matched_actors": [
+        "Daniel Craig"
+      ],
+      "description": "Mikael Blomkvist, un journaliste suédois, et la mystérieuse Lisbeth Salander, une jeune génie de l'informatique, enquêtent sur une disparition ayant eu lieu 40 ans plus tôt, à la demande d'un riche industriel. En recherchant Harriet, la petite fille de l'ancien entrepreneur Henrik Vanger, les deux enquêteurs vont mettre à jour les secrets de cette puissante famille. Les recherches prennent une tournure inattendue... Lisbeth Salander, jeune femme rebelle mais enquêtrice exceptionnelle, est chargée de se renseigner sur Blomkvist, ce qui va finalement la conduire à travailler avec lui. Entre la jeune femme perturbée qui se méfie de tout le monde et le journaliste tenace, un lien de confiance fragile va se nouer tandis qu'ils suivent la piste de plusieurs meurtres. Ils se retrouvent bientôt plongés au cœur des secrets et des haines familiales, des scandales financiers et des crimes les plus barbares...fr",
+      "category": "Thriller"
+    },
+    {
+      "start": "2026-12-18T21:45:00+00:00",
+      "stop": "2026-12-18T23:55:00+00:00",
+      "channel": "VTM 4",
+      "title": "Kursk",
+      "subtitle": "",
+      "directors": [
+        "Thomas Vinterberg"
+      ],
+      "actors": [
+        "Matthias Schoenaerts",
+        "Léa Seydoux",
+        "Colin Firth",
+        "Max von Sydow",
+        "Steven Waddington",
+        "Peter Simonischek"
+      ],
+      "matched_actors": [
+        "Léa Seydoux"
+      ],
+      "description": "Een groep Russische mariniers vertrekt met de onderzeeër 'Kursk' op missie in de Barentszzee. Nadat een oververhitte bom aan boord ontploft en de Kursk zinkt, is het nog slechts een kwestie van tijd vooraleer de bemanning een gewisse dood tegemoet treedt. De Russen zetten een reddingsactie op touw, maar de middelen zijn ontoereikend.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-18T22:50:00+00:00",
+      "stop": "2026-12-19T00:40:00+00:00",
+      "channel": "VTM 2",
+      "title": "Gasoline Alley",
+      "subtitle": "",
+      "directors": [
+        "Edward Drake"
+      ],
+      "actors": [
+        "Bruce Willis",
+        "Devon Sawa",
+        "Luke Wilson",
+        "Kat Foster",
+        "Kenny Wormald",
+        "Rick Salomon"
+      ],
+      "matched_actors": [
+        "Luke Wilson"
+      ],
+      "description": "Wanneer een aantal vrouwen dood wordt aangetroffen, beginnen de rechercheurs Freeman en Vargas een onderzoek. Al gauw valt de verdenking op Jimmy, een tattoo-artiest die op de fatale avond gezien is met één van de slachtoffers. Jimmy moet zich dan noodgedwongen in de onderwereld van Los Angeles begeven om zijn onschuld te bewijzen.",
+      "category": "Action"
     }
   ]
 }
