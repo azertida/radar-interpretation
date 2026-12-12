@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T01:55:19.019656+00:00",
+  "generated_at": "2026-12-12T20:46:11.636322+00:00",
   "window_start": "2026-12-12",
-  "window_end": "2026-12-18",
+  "window_end": "2026-12-19",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -127,7 +127,7 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 35,
+  "count": 42,
   "programmes": [
     {
       "start": "2026-12-12T14:35:00+00:00",
@@ -175,8 +175,8 @@
       "category": "Crime"
     },
     {
-      "start": "2026-12-12T19:00:00+00:00",
-      "stop": "2026-12-12T20:00:00+00:00",
+      "start": "2026-12-12T18:59:00+00:00",
+      "stop": "2026-12-12T19:57:00+00:00",
       "channel": "VRT Canvas",
       "title": "Vigil",
       "subtitle": "",
@@ -196,8 +196,8 @@
       "category": "Crime"
     },
     {
-      "start": "2026-12-12T20:00:00+00:00",
-      "stop": "2026-12-12T21:00:00+00:00",
+      "start": "2026-12-12T19:57:00+00:00",
+      "stop": "2026-12-12T20:57:00+00:00",
       "channel": "VRT Canvas",
       "title": "Vigil",
       "subtitle": "",
@@ -217,8 +217,8 @@
       "category": "Crime"
     },
     {
-      "start": "2026-12-12T20:50:00+00:00",
-      "stop": "2026-12-12T22:35:00+00:00",
+      "start": "2026-12-12T20:59:00+00:00",
+      "stop": "2026-12-12T22:47:00+00:00",
       "channel": "AB3",
       "title": "21 Jump Street",
       "subtitle": "",
@@ -817,8 +817,8 @@
       "category": "Sci-Fi"
     },
     {
-      "start": "2026-12-17T21:30:00+00:00",
-      "stop": "2026-12-17T23:02:00+00:00",
+      "start": "2026-12-17T21:32:00+00:00",
+      "stop": "2026-12-17T23:05:00+00:00",
       "channel": "La Trois",
       "title": "Toutes pour une",
       "subtitle": "",
@@ -931,6 +931,164 @@
         "Luke Wilson"
       ],
       "description": "Wanneer een aantal vrouwen dood wordt aangetroffen, beginnen de rechercheurs Freeman en Vargas een onderzoek. Al gauw valt de verdenking op Jimmy, een tattoo-artiest die op de fatale avond gezien is met één van de slachtoffers. Jimmy moet zich dan noodgedwongen in de onderwereld van Los Angeles begeven om zijn onschuld te bewijzen.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-19T09:41:00+00:00",
+      "stop": "2026-12-19T12:15:00+00:00",
+      "channel": "Action",
+      "title": "Millenium - Les hommes qui n'aimaient pas les femmes",
+      "subtitle": "",
+      "directors": [
+        "David Fincher"
+      ],
+      "actors": [
+        "Daniel Craig",
+        "Rooney Mara",
+        "Christopher Plummer",
+        "Stellan Skarsgård",
+        "Steven Berkoff",
+        "Robin Wright"
+      ],
+      "matched_actors": [
+        "Daniel Craig"
+      ],
+      "description": "Mikael Blomkvist, un journaliste suédois, et la mystérieuse Lisbeth Salander, une jeune génie de l'informatique, enquêtent sur une disparition ayant eu lieu 40 ans plus tôt, à la demande d'un riche industriel. En recherchant Harriet, la petite fille de l'ancien entrepreneur Henrik Vanger, les deux enquêteurs vont mettre à jour les secrets de cette puissante famille. Les recherches prennent une tournure inattendue... Lisbeth Salander, jeune femme rebelle mais enquêtrice exceptionnelle, est chargée de se renseigner sur Blomkvist, ce qui va finalement la conduire à travailler avec lui. Entre la jeune femme perturbée qui se méfie de tout le monde et le journaliste tenace, un lien de confiance fragile va se nouer tandis qu'ils suivent la piste de plusieurs meurtres. Ils se retrouvent bientôt plongés au cœur des secrets et des haines familiales, des scandales financiers et des crimes les plus barbares...fr",
+      "category": "Thriller"
+    },
+    {
+      "start": "2026-12-19T12:30:00+00:00",
+      "stop": "2026-12-19T14:45:00+00:00",
+      "channel": "Arte",
+      "title": "Le goût des autres",
+      "subtitle": "",
+      "directors": [
+        "Agnès Jaoui"
+      ],
+      "actors": [
+        "Anne Alvaro",
+        "Jean-Pierre Bacri",
+        "Agnès Jaoui",
+        "Gérard Lanvin",
+        "Christiane Millet",
+        "Wladimir Yordanoff"
+      ],
+      "matched_actors": [
+        "Jean-Pierre Bacri"
+      ],
+      "description": "Chef d'entreprise peu cultivé, Jean-Jacques Castella se rend à contre-coeur au théâtre avec sa femme. Sur scène, il découvre Clara, sa nouvelle prof d'anglais, dans l'un des premiers rôles. Il a un véritable coup de foudre pour elle comme pour le texte. Il y retourne dès le lendemain et tente d'intégrer le groupe d'amis de Clara, mais son manque de culture artistique finit par le couvrir de ridicule. On ne bouscule pas ainsi les cadres de références et les barrières culturelles sans faire d'histoires.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-19T14:05:00+00:00",
+      "stop": "2026-12-19T15:45:00+00:00",
+      "channel": "BBC Two",
+      "title": "She Wore a Yellow Ribbon",
+      "subtitle": "",
+      "directors": [
+        "John Ford"
+      ],
+      "actors": [
+        "John Wayne",
+        "Joanne Dru",
+        "John Agar",
+        "Ben Johnson",
+        "Harry Carey Jr.",
+        "Victor McLaglen"
+      ],
+      "matched_actors": [
+        "John Wayne"
+      ],
+      "description": "In the second installment of John Ford's cavalry trilogy, an aging captain about to retire is given one last mission: check the growing alliance of belligerent Native American tribes, while squiring his commanding officer's headstrong wife and flirtatious niece to a rendezvous with an eastbound stagecoach. She's taken to wearing a yellow ribbon in her hair, a sign that she has a beau in the Cavalry, but refuses to say for whom she is wearing it.",
+      "category": "Western"
+    },
+    {
+      "start": "2026-12-19T19:00:00+00:00",
+      "stop": "2026-12-19T20:00:00+00:00",
+      "channel": "VRT Canvas",
+      "title": "Vigil",
+      "subtitle": "",
+      "directors": [],
+      "actors": [
+        "Suranne Jones",
+        "Rose Leslie",
+        "Shaun Evans",
+        "Paterson Joseph",
+        "Adam James",
+        "Connor Swindells"
+      ],
+      "matched_actors": [
+        "Suranne Jones"
+      ],
+      "description": "Na een gewelddadige reddingsoperatie begint Amy alles wat ze over de zaak denkt te weten in twijfel te trekken. Kirsten smeekt haar naar huis te komen, maar Amy kan haar vermoedens niet loslaten. Ondanks zware druk van hogerhand blijft ze in Wudyan om de waarheid te achterhalen.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-19T19:20:00+00:00",
+      "stop": "2026-12-19T21:35:00+00:00",
+      "channel": "AB3",
+      "title": "Seul sur Mars",
+      "subtitle": "",
+      "directors": [
+        "Ridley Scott"
+      ],
+      "actors": [
+        "Matt Damon",
+        "Jessica Chastain",
+        "Kristen Wiig",
+        "Kate Mara",
+        "Jeff Daniels",
+        "Michael Peña"
+      ],
+      "matched_actors": [
+        "Jessica Chastain",
+        "Kristen Wiig"
+      ],
+      "description": "Une mission sur Mars tourne à la catastrophe lorsqu'à la suite d'un violent orage, l'astronaute Mark Watney, présumé mort, est abandonné sur la planète rouge. Dans cet environnement hostile, Mark ne peut compter que sur son bon sens et son ingéniosité pour survivre. Pendant ce temps, sur Terre, la NASA et toute une équipe de scientifiques internationaux travaillent sans relâche pour lui porter secours... Cependant, l'homme blessé reprend ses esprits quelques heures plus tard et parvient à regagner difficilement les installations sécurisées. Mal en point, Watney réalise maintenant qu'il est seul, qu'il ne peut pour le moment contacter la Terre et qu'il devra puiser dans toutes ses ressources pour tenter de demeurer en vie.",
+      "category": "Sci-Fi"
+    },
+    {
+      "start": "2026-12-19T20:00:00+00:00",
+      "stop": "2026-12-19T21:00:00+00:00",
+      "channel": "VRT Canvas",
+      "title": "Vigil",
+      "subtitle": "",
+      "directors": [],
+      "actors": [
+        "Suranne Jones",
+        "Rose Leslie",
+        "Shaun Evans",
+        "Paterson Joseph",
+        "Adam James",
+        "Connor Swindells"
+      ],
+      "matched_actors": [
+        "Suranne Jones"
+      ],
+      "description": "Wanneer Amy ontdekt hoe omvangrijk de samenzwering werkelijk is, moet ze beslissen hoever ze bereid is te gaan om de verantwoordelijken te ontmaskeren. Kirsten brengt zichzelf ondertussen opnieuw in gevaar, terwijl de tijd begint te dringen om een internationale crisis te voorkomen.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-19T21:50:00+00:00",
+      "stop": "2026-12-19T23:50:00+00:00",
+      "channel": "VTM 4",
+      "title": "Spartan",
+      "subtitle": "",
+      "directors": [
+        "David Mamet"
+      ],
+      "actors": [
+        "Derek Luke",
+        "Val Kilmer",
+        "William H. Macy",
+        "Ed O'Neill",
+        "Kristen Bell",
+        "Johnny Messner"
+      ],
+      "matched_actors": [
+        "Val Kilmer"
+      ],
+      "description": "De geheim agent Robert Scott (Val Kilmer) en zijn collega Curtis (Derek Luke) krijgen de opdracht om de dochter van de president te bevrijden. Tijdens het onderzoek wordt duidelijk dat de ontvoering slechts deel is van een groter complot, met aanwijzingen die naar het Witte Huis zelf leiden.",
       "category": "Action"
     }
   ]
