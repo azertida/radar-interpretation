@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T22:00:05.342400+00:00",
-  "window_start": "2026-12-11",
+  "generated_at": "2026-12-12T01:55:19.019656+00:00",
+  "window_start": "2026-12-12",
   "window_end": "2026-12-18",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
@@ -127,147 +127,8 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 41,
+  "count": 35,
   "programmes": [
-    {
-      "start": "2026-12-11T02:19:00+00:00",
-      "stop": "2026-12-11T04:00:00+00:00",
-      "channel": "Action",
-      "title": "Une pierre dans la bouche",
-      "subtitle": "",
-      "directors": [
-        "Jean-Louis Leconte"
-      ],
-      "actors": [
-        "Michel Robin",
-        "Greta Rubens",
-        "Jeffrey Kime",
-        "Richard Anconina",
-        "Hugues Quester",
-        "Bruno Balp"
-      ],
-      "matched_actors": [
-        "Richard Anconina"
-      ],
-      "description": "Un gangster américain se réfugie dans une grande batisse bourgeoise du bord de mer et y découvre son unique locataire aveugle doué d'un \"instinct\" hors du commun. Un beau jour le neveu de ce fugitif débarque avec sa belle qui se rapproche du gangster. Jaloux de ce rival, le jeune neveu cherche à se venger.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-11T07:31:00+00:00",
-      "stop": "2026-12-11T09:08:00+00:00",
-      "channel": "Action",
-      "title": "La tranchée",
-      "subtitle": "",
-      "directors": [
-        "William Boyd"
-      ],
-      "actors": [
-        "Paul Nicholls",
-        "Daniel Craig",
-        "Julian Rhind-Tutt",
-        "Danny Dyer",
-        "James D'Arcy",
-        "Tam Williams"
-      ],
-      "matched_actors": [
-        "Daniel Craig"
-      ],
-      "description": "En juillet 1916, deux jours avant la meurtrière bataille de la Somme, une section de l'armée britannique se prépare au combat. Une trentaine de jeunes gens, tous mobilisés à peine sortis de l'adolescence, vont devoir vivre ces quarante-huit heures dans l'angoisse et la terreur d'une mort plus que certaine.",
-      "category": "Drama"
-    },
-    {
-      "start": "2026-12-11T17:10:00+00:00",
-      "stop": "2026-12-11T17:40:00+00:00",
-      "channel": "VTM 3",
-      "title": "How I Met Your Mother",
-      "subtitle": "Garry Blauman",
-      "directors": [
-        "Pamela Fryman",
-        "Michael J. Shea"
-      ],
-      "actors": [
-        "Josh Radnor",
-        "Jason Segel",
-        "Alyson Hannigan",
-        "Neil Patrick Harris",
-        "Cobie Smulders",
-        "Wayne Brady"
-      ],
-      "matched_actors": [
-        "Cobie Smulders"
-      ],
-      "description": "Tijdens hun eerste date vertelt Ted De Moeder het verhaal van Gary Blauman. Gary was plotseling naar de bruiloft van Robin en Barney gekomen en gooide daar de tafelschikking totaal door de war.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-11T19:40:00+00:00",
-      "stop": "2026-12-11T21:40:00+00:00",
-      "channel": "VTM 3",
-      "title": "Tower Heist",
-      "subtitle": "",
-      "directors": [
-        "Brett Ratner"
-      ],
-      "actors": [
-        "Ben Stiller",
-        "Eddie Murphy",
-        "Casey Affleck",
-        "Alan Alda",
-        "Matthew Broderick",
-        "Stephen McKinley Henderson"
-      ],
-      "matched_actors": [
-        "Alan Alda"
-      ],
-      "description": "Wanneer enkele arbeiders ontdekken dat ze werden opgelicht door een man die hun financiële hulp had beloofd, zinnen ze op wraak. Ze willen zijn luxueuze flat beroven en twintig miljoen dollar stelen. Voor de uitvoering van het plan doen ze een beroep op het criminele meesterbrein Slide die net zijn gevangenisstraf heeft uitgezeten.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-11T19:55:00+00:00",
-      "stop": "2026-12-11T21:35:00+00:00",
-      "channel": "VRT 1",
-      "title": "Moonstruck",
-      "subtitle": "",
-      "directors": [
-        "Norman Jewison"
-      ],
-      "actors": [
-        "Cher",
-        "Nicolas Cage",
-        "Olympia Dukakis",
-        "Vincent Gardenia",
-        "Danny Aiello",
-        "Julie Bovasso"
-      ],
-      "matched_actors": [
-        "Cher"
-      ],
-      "description": "Loretta Castorini werkt als boekhouder in New York. Ze is al enkele jaren weduwe door een verkeersongeluk. Maar op een zekere dag besluit ze opnieuw te trouwen. Ze accepteert een huwelijksaanzoek van de lieve en verantwoordelijke Johnny, ook al is er weinig passie tussen de twee. Ze is tevreden met hoe alles verloopt, tot ze zijn broer ontmoet. Hij is het compleet tegenovergestelde van Johnny.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-11T20:05:00+00:00",
-      "stop": "2026-12-11T21:35:00+00:00",
-      "channel": "France 5",
-      "title": "125 rue Montmartre",
-      "subtitle": "",
-      "directors": [
-        "Gilles Grangier"
-      ],
-      "actors": [
-        "Alfred Adam",
-        "Lino Ventura",
-        "Jean Desailly",
-        "Dora Doll",
-        "Robert Hirsch",
-        "Christian Lude"
-      ],
-      "matched_actors": [
-        "Lino Ventura"
-      ],
-      "description": "Crieur de journaux dans la rue, Pascal sauve de la noyade un certain Didier, lequel s'est jeté dans la Seine par désespoir. Peu à peu, une singulière mais profonde amitié va naître entre les deux hommes. Très affable, Didier confie à Pascal son lourd secret : alors qu'il est héritier d'une grosse fortune, sa femme Catherine cherche à le rendre fou afin de le faire interner.",
-      "category": "Thriller"
-    },
     {
       "start": "2026-12-12T14:35:00+00:00",
       "stop": "2026-12-12T16:25:00+00:00",
