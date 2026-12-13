@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T00:34:48.330102+00:00",
+  "generated_at": "2026-12-13T19:58:05.511643+00:00",
   "window_start": "2026-12-12",
-  "window_end": "2026-12-19",
+  "window_end": "2026-12-20",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -127,7 +127,7 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 36,
+  "count": 40,
   "programmes": [
     {
       "start": "2026-12-12T21:50:00+00:00",
@@ -956,6 +956,93 @@
       ],
       "description": "De geheim agent Robert Scott (Val Kilmer) en zijn collega Curtis (Derek Luke) krijgen de opdracht om de dochter van de president te bevrijden. Tijdens het onderzoek wordt duidelijk dat de ontvoering slechts deel is van een groter complot, met aanwijzingen die naar het Witte Huis zelf leiden.",
       "category": "Action"
+    },
+    {
+      "start": "2026-12-20T03:58:00+00:00",
+      "stop": "2026-12-20T04:05:00+00:00",
+      "channel": "Action",
+      "title": "Crimes en série",
+      "subtitle": "Histoires d'amour",
+      "directors": [
+        "Patrick Dewolf"
+      ],
+      "actors": [
+        "Pascal Légitimus",
+        "Yvon Back",
+        "Clémence Boué",
+        "Christian Hecq",
+        "Pascale Arbillot",
+        "Jean-Pierre Cassel"
+      ],
+      "matched_actors": [
+        "Jean-Pierre Cassel"
+      ],
+      "description": "Une ancienne connaissance du lieutenant Pierre Denard semble s'être suicidée. Denard ne croit pas à cette hypothèse...",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-20T20:00:00+00:00",
+      "stop": "2026-12-20T21:35:00+00:00",
+      "channel": "France 4",
+      "title": "Le muguet de Noël",
+      "subtitle": "",
+      "directors": [],
+      "actors": [
+        "Lionnel Astier",
+        "Frédéric Bouraly",
+        "Jean-Luc Porraz",
+        "Alexie Ribes"
+      ],
+      "matched_actors": [
+        "Lionnel Astier"
+      ],
+      "description": ".",
+      "category": "Theatre"
+    },
+    {
+      "start": "2026-12-20T21:30:00+00:00",
+      "stop": "2026-12-20T23:10:00+00:00",
+      "channel": "La Une",
+      "title": "Bêtes de flic - épisode pilote",
+      "subtitle": "",
+      "directors": [
+        "Slimane-Baptiste Berhoun"
+      ],
+      "actors": [
+        "Fred Testot",
+        "Ophélia Kolb",
+        "Bénicia Makengele",
+        "David Salles",
+        "Jonathan Lambert"
+      ],
+      "matched_actors": [
+        "Ophélia Kolb"
+      ],
+      "description": "Jean-François Ricci, alias \"Jeff\", capitaine de police chevronné à la BAC, a tout donné à son métier, au détriment de sa famille. Sa femme a demandé le divorce, et sa fille adolescente refuse de lui parler après des années d'absences et de moments gâchés. Au moment de l'anniversaire de sa fille, Jeff choisit une nouvelle fois le travail. Une intervention contre des trafiquants tourne mal. Lors d'une course-poursuite, il se retrouve dans un zoo, où il est grièvement blessé par balle dans l'enclos des gorilles. Laissé pour mort, il a l'impression d'entendre les animaux l'encourager à tenir bon, avant de sombrer dans le coma. À son réveil, Jeff découvre un don extraordinaire : il peut vraiment comprendre et échanger avec les animaux. Ce pouvoir, qu'il garde secret de peur d'être pris pour un fou, bouleverse sa vie. Désormais, Jeff n'est plus un simple policier : il devient l'oreille de la nature. Grâce à ses nouveaux alliés à plumes, poils et écailles, il résout des enquêtes complexes et se réinvente...",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-20T23:00:00+00:00",
+      "stop": "2026-12-21T00:50:00+00:00",
+      "channel": "BBC One",
+      "title": "The Idea of You",
+      "subtitle": "",
+      "directors": [
+        "Michael Showalter"
+      ],
+      "actors": [
+        "Anne Hathaway",
+        "Nicholas Galitzine",
+        "Ella Rubin",
+        "Annie Mumolo",
+        "Reid Scott",
+        "Perry Mattfeld"
+      ],
+      "matched_actors": [
+        "Anne Hathaway"
+      ],
+      "description": "While chaperoning her teenage daughter's trip to Coachella, Solène, a 40-year-old single mother, begins an unexpected romance with 24-year-old Hayes Campbell, the lead singer of August Moon, the hottest boy band on the planet. As they begin a whirlwind romance, it isn't long before Hayes' superstar status poses unavoidable challenges to their relationship, and Solène soon discovers that life in the glare of his spotlight might be more than she bargained for.",
+      "category": "Romance"
     }
   ]
 }
