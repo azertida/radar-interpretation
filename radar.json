@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T19:58:05.511643+00:00",
-  "window_start": "2026-12-12",
+  "generated_at": "2026-12-14T00:09:29.683573+00:00",
+  "window_start": "2026-12-14",
   "window_end": "2026-12-20",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
@@ -127,146 +127,8 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 40,
+  "count": 34,
   "programmes": [
-    {
-      "start": "2026-12-12T21:50:00+00:00",
-      "stop": "2026-12-13T00:30:00+00:00",
-      "channel": "VTM 3",
-      "title": "Catch Me if You Can",
-      "subtitle": "",
-      "directors": [
-        "Steven Spielberg"
-      ],
-      "actors": [
-        "Leonardo DiCaprio",
-        "Tom Hanks",
-        "Christopher Walken",
-        "Martin Sheen",
-        "Nathalie Baye",
-        "Amy Adams"
-      ],
-      "matched_actors": [
-        "Nathalie Baye",
-        "Amy Adams"
-      ],
-      "description": "Wanneer zijn ouders uit elkaar gaan, moet hun zoon Frank beslissen bij wie hij gaat wonen. De jongen kan de keuze niet aan en gaat ervandoor. Hij staat er nu alleen voor en beseft dat hij het zonder diploma alleen maar met listigheid kan maken. Hij geeft zich uit als arts, hoogleraar, advocaat en piloot, maar is eigenlijk een meesteroplichter. Hij neemt voortdurend andere identiteiten aan.",
-      "category": "Crime"
-    },
-    {
-      "start": "2026-12-13T08:52:00+00:00",
-      "stop": "2026-12-13T10:42:00+00:00",
-      "channel": "Action",
-      "title": "Sauvage - Canicule 2",
-      "subtitle": "",
-      "directors": [
-        "Robert Connolly"
-      ],
-      "actors": [
-        "Eric Bana",
-        "Anna Torv",
-        "Deborra-Lee Furness",
-        "Robin McLeavy",
-        "Sisi Stringer"
-      ],
-      "matched_actors": [
-        "Anna Torv"
-      ],
-      "description": "En Australie, l'enquêteur Aaron Falk et sa coéquipière Carmen Cooper sont sur le point de faire tomber la société Bailey Tenants pour blanchiment d'argent. L'une des employées, Alice Russell, est l'informatrice qui doit leur fournir les dernières preuves décisives. Mais elle disparait mystérieusement lors d'une randonnée organisée par son entreprise.",
-      "category": "Crime"
-    },
-    {
-      "start": "2026-12-13T13:45:00+00:00",
-      "stop": "2026-12-13T15:40:00+00:00",
-      "channel": "VTM 3",
-      "title": "Tower Heist",
-      "subtitle": "",
-      "directors": [
-        "Brett Ratner"
-      ],
-      "actors": [
-        "Ben Stiller",
-        "Eddie Murphy",
-        "Casey Affleck",
-        "Alan Alda",
-        "Matthew Broderick",
-        "Stephen McKinley Henderson"
-      ],
-      "matched_actors": [
-        "Alan Alda"
-      ],
-      "description": "Wanneer enkele arbeiders ontdekken dat ze werden opgelicht door een man die hun financiële hulp had beloofd, zinnen ze op wraak. Ze willen zijn luxueuze flat beroven en twintig miljoen dollar stelen. Voor de uitvoering van het plan doen ze een beroep op het criminele meesterbrein Slide die net zijn gevangenisstraf heeft uitgezeten.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-13T19:20:00+00:00",
-      "stop": "2026-12-13T20:45:00+00:00",
-      "channel": "AB3",
-      "title": "Meilleures ennemies",
-      "subtitle": "",
-      "directors": [
-        "Gary Winick"
-      ],
-      "actors": [
-        "Kate Hudson",
-        "Anne Hathaway",
-        "Bryan Greenberg",
-        "Chris Pratt",
-        "Steve Howey",
-        "Michael Arden"
-      ],
-      "matched_actors": [
-        "Anne Hathaway"
-      ],
-      "description": "Amies et complices depuis toujours, Liv et Emma partagent aussi le même désir depuis leur plus tendre enfance : un mariage de rêve à l'Hôtel Plaza, qu'elles ont imaginé dans les moindres détails. Toutes deux fiancées, elles sont sur le point de réaliser leur rêve, mais suite à une erreur administrative, les deux mariages sont prévus le même jour. L'une des deux va devoir renoncer et céder sa place à son amie... Aujourd'hui, elles ont 26 ans et sont sur le point de réaliser ce rêve à quelques semaines d'intervalle : elles ne pouvaient espérer mieux. Mais c'est le drame quand, à la suite d'une erreur administrative, les deux cérémonies se retrouvent programmées le même jour. L'une des deux amies va devoir renoncer au mariage idéal...",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-13T20:13:00+00:00",
-      "stop": "2026-12-13T23:06:00+00:00",
-      "channel": "TF1",
-      "title": "Dune: Deuxième partie",
-      "subtitle": "",
-      "directors": [
-        "Denis Villeneuve"
-      ],
-      "actors": [
-        "Timothée Chalamet",
-        "Zendaya",
-        "Rebecca Ferguson",
-        "Javier Bardem",
-        "Josh Brolin",
-        "Austin Butler"
-      ],
-      "matched_actors": [
-        "Rebecca Ferguson"
-      ],
-      "description": "Paul Atréides se rallie à Chani et aux Fremen tout en préparant sa revanche contre ceux qui ont détruit sa famille. Alors qu'il doit faire un choix entre l'amour de sa vie et le destin de la galaxie, il devra néanmoins tout faire pour empêcher un terrible futur que lui seul peut prédire.",
-      "category": "Action"
-    },
-    {
-      "start": "2026-12-13T20:45:00+00:00",
-      "stop": "2026-12-13T22:20:00+00:00",
-      "channel": "AB3",
-      "title": "Le coup du siècle",
-      "subtitle": "",
-      "directors": [
-        "Chris Addison"
-      ],
-      "actors": [
-        "Anne Hathaway",
-        "Rebel Wilson",
-        "Alex Sharp",
-        "Dean Norris",
-        "Timothy Simons",
-        "Ingrid Oliver"
-      ],
-      "matched_actors": [
-        "Anne Hathaway"
-      ],
-      "description": "Penny séduit les hommes et leur ment pour les voler. Un soir, elle rencontre Josephine, une jeune femme mince qui fait la même chose à beaucoup plus haut niveau. La seconde prend la première sous son aile pour l'aider à devenir une meilleure arnaqueuse. Elle lui apprendra à pleurer sur commande, à lancer des couteaux... d'une péripétie à l'autre, une authentique complicité se noue entre les deux femmes. Insatisfaite de sa rémunération, Lonnie commence à tenir tête à Joséphine, qui lui propose un pari. Laquelle arrivera à séduire et extorquer une large somme d'argent à un naïf jeune homme? Tous les coups sont permis.",
-      "category": "Comedy"
-    },
     {
       "start": "2026-12-14T14:31:00+00:00",
       "stop": "2026-12-14T16:21:00+00:00",
