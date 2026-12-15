@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T22:43:56.454123+00:00",
+  "generated_at": "2026-12-15T05:41:40.452625+00:00",
   "window_start": "2026-12-14",
-  "window_end": "2026-12-21",
+  "window_end": "2026-12-22",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -129,99 +129,6 @@
   ],
   "count": 38,
   "programmes": [
-    {
-      "start": "2026-12-14T14:31:00+00:00",
-      "stop": "2026-12-14T16:21:00+00:00",
-      "channel": "Action",
-      "title": "Sauvage - Canicule 2",
-      "subtitle": "",
-      "directors": [
-        "Robert Connolly"
-      ],
-      "actors": [
-        "Eric Bana",
-        "Anna Torv",
-        "Deborra-Lee Furness",
-        "Robin McLeavy",
-        "Sisi Stringer"
-      ],
-      "matched_actors": [
-        "Anna Torv"
-      ],
-      "description": "En Australie, l'enquêteur Aaron Falk et sa coéquipière Carmen Cooper sont sur le point de faire tomber la société Bailey Tenants pour blanchiment d'argent. L'une des employées, Alice Russell, est l'informatrice qui doit leur fournir les dernières preuves décisives. Mais elle disparait mystérieusement lors d'une randonnée organisée par son entreprise.",
-      "category": "Crime"
-    },
-    {
-      "start": "2026-12-14T17:10:00+00:00",
-      "stop": "2026-12-14T17:40:00+00:00",
-      "channel": "VTM 3",
-      "title": "How I Met Your Mother",
-      "subtitle": "The End of the Aisle",
-      "directors": [
-        "Pamela Fryman",
-        "Michael J. Shea"
-      ],
-      "actors": [
-        "Josh Radnor",
-        "Jason Segel",
-        "Alyson Hannigan",
-        "Neil Patrick Harris",
-        "Cobie Smulders",
-        "Cristin Milioti"
-      ],
-      "matched_actors": [
-        "Cobie Smulders"
-      ],
-      "description": "Met slechts een halfuur voordat de bruiloft gaat beginnen, hebben zowel de bruid als de bruidegom een paniekaanval. Robin denkt dat het een slecht voorteken is dat ze het medaillon nooit heeft gevonden. Ted probeert haar te kalmeren.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-14T20:10:00+00:00",
-      "stop": "2026-12-14T22:45:00+00:00",
-      "channel": "France 3",
-      "title": "Mourir peut attendre",
-      "subtitle": "",
-      "directors": [
-        "Cary Fukunaga"
-      ],
-      "actors": [
-        "Daniel Craig",
-        "Léa Seydoux",
-        "Rami Malek",
-        "Lashana Lynch",
-        "Ralph Fiennes",
-        "Ben Whishaw"
-      ],
-      "matched_actors": [
-        "Daniel Craig",
-        "Léa Seydoux"
-      ],
-      "description": "La vie à la retraite de James Bond en Jamaïque est perturbée lorsqu'un vieil ami de la CIA demande son aide pour sauver un scientifique kidnappé. La mission étonnamment difficile le conduit à une confrontation avec un ennemi énigmatique mais il doit aussi affronter une nouvelle technologie dangereuse.",
-      "category": "Action"
-    },
-    {
-      "start": "2026-12-14T21:43:00+00:00",
-      "stop": "2026-12-14T23:20:00+00:00",
-      "channel": "Action",
-      "title": "La tranchée",
-      "subtitle": "",
-      "directors": [
-        "William Boyd"
-      ],
-      "actors": [
-        "Paul Nicholls",
-        "Daniel Craig",
-        "Julian Rhind-Tutt",
-        "Danny Dyer",
-        "James D'Arcy",
-        "Tam Williams"
-      ],
-      "matched_actors": [
-        "Daniel Craig"
-      ],
-      "description": "En juillet 1916, deux jours avant la meurtrière bataille de la Somme, une section de l'armée britannique se prépare au combat. Une trentaine de jeunes gens, tous mobilisés à peine sortis de l'adolescence, vont devoir vivre ces quarante-huit heures dans l'angoisse et la terreur d'une mort plus que certaine.",
-      "category": "Drama"
-    },
     {
       "start": "2026-12-14T22:36:00+00:00",
       "stop": "2026-12-15T00:20:00+00:00",
@@ -403,8 +310,8 @@
       "category": "Drama"
     },
     {
-      "start": "2026-12-16T19:36:00+00:00",
-      "stop": "2026-12-16T22:29:00+00:00",
+      "start": "2026-12-16T19:40:00+00:00",
+      "stop": "2026-12-16T22:36:00+00:00",
       "channel": "La Trois",
       "title": "Le jour le plus long",
       "subtitle": "",
@@ -562,7 +469,7 @@
       "matched_actors": [
         "Sabrina Ouazani"
       ],
-      "description": "France, 1625. Des femmes ! Les mousquetaires étaient des femmes ! Avec leurs fausses barbes, leurs bandages et leurs pantalons sous leurs tenues, ce sont bel et bien des femmes. Sara, une jeune fille en fuite, démasque la véritable nature des trois mousquetaires, protecteurs de la reine de France. Elle décide de rejoindre ces femmes puissantes et leur projet dangereux : se déguiser en hommes pour vivre libres, même au péril de leur vie.",
+      "description": "Quand Sara, jeune fille en fuite, découvre que les Trois Mousquetaires qui protègent la Reine de France sont en réalité des femmes, elle décide de partir avec elles et de suivre leur exemple : se transformer pour être libre, se transformer pour être soi...",
       "category": "Adventure"
     },
     {
@@ -903,7 +810,7 @@
       "matched_actors": [
         "Anne Hathaway"
       ],
-      "description": "While chaperoning her teenage daughter's trip to Coachella, Solène, a 40-year-old single mother, begins an unexpected romance with 24-year-old Hayes Campbell, the lead singer of August Moon, the hottest boy band on the planet. As they begin a whirlwind romance, it isn't long before Hayes' superstar status poses unavoidable challenges to their relationship, and Solène soon discovers that life in the glare of his spotlight might be more than she bargained for.",
+      "description": "When Solene is asked to chaperone her daughter Izzy to the Coachella festival, little does she expect to fall for a member of a famous boy band 16 years her junior. As they begin a whirlwind romance, it isn't long before Hayes' superstar status poses unavoidable challenges to their relationship, and Solène soon discovers that life in the glare of his spotlight might be more than she bargained for.",
       "category": "Romance"
     },
     {
@@ -998,6 +905,100 @@
       ],
       "description": "Après un meurtre, le shériff John Grant arrête Joe Burdette et l'enferme dans une cellule en attendant l'arrivée du prévôt des États-Unis. La prison est gardée par ses deux adjoints, Dude, un alcoolique et Stumpy, un vieillard estropié. Mais dehors, Nathan Burdette, son frère, et sa bande se réunissent et attendent patiemment le moment favorable pour attaquer la prison et libérer Joe...",
       "category": "Western"
+    },
+    {
+      "start": "2026-12-22T04:00:00+00:00",
+      "stop": "2026-12-22T04:05:00+00:00",
+      "channel": "Action",
+      "title": "Crimes en série",
+      "subtitle": "Histoires d'amour",
+      "directors": [
+        "Patrick Dewolf"
+      ],
+      "actors": [
+        "Pascal Légitimus",
+        "Yvon Back",
+        "Clémence Boué",
+        "Christian Hecq",
+        "Pascale Arbillot",
+        "Jean-Pierre Cassel"
+      ],
+      "matched_actors": [
+        "Jean-Pierre Cassel"
+      ],
+      "description": "Une ancienne connaissance du lieutenant Pierre Denard semble s'être suicidée. Denard ne croit pas à cette hypothèse...",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-22T12:52:00+00:00",
+      "stop": "2026-12-22T14:30:00+00:00",
+      "channel": "France 2",
+      "title": "Quantum of Solace",
+      "subtitle": "",
+      "directors": [
+        "Marc Forster"
+      ],
+      "actors": [
+        "Daniel Craig",
+        "Olga Kurylenko",
+        "Mathieu Amalric",
+        "Judi Dench",
+        "Jeffrey Wright",
+        "Giancarlo Giannini"
+      ],
+      "matched_actors": [
+        "Daniel Craig"
+      ],
+      "description": "L'agent secret 007 recherche toujours les responsables de l'organisation qui ont forcé Vesper à le trahir. James Bond rencontre Camille, une jeune femme intrigante elle aussi en quête de vengeance. Celle-ci le lance sur les traces de l'impitoyable Dominic Greene, un homme d'affaires sans scrupules qui serait l'un des piliers de la mystérieuse organisation. 007 découvre que Greene prépare un coup d'état en Bolivie. Utilisant ses associés dans l'organisation et manipulant ses puissant contacts dans la CIA et au gouvernement britannique, Greene promet de renverser le gouvernement d'un pays d'Amérique latine, cédant son contrôle au général en échange d'un lot de terre qui semble anodin.Sur un terrain miné par la trahison, le meurtre et la déception, Bond s'allie avec de vieux amis dans sa quête de vérité. À mesure qu'il se rapproche de l'homme responsable de la trahison de Vesper, 007 doit rester un pas en avant de la CIA, de terroristes et même de M pour déjouer les sinistres projets de Greene et de l'organisation.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-22T23:00:00+00:00",
+      "stop": "2026-12-23T02:10:00+00:00",
+      "channel": "BBC Two",
+      "title": "The Godfather: Part II",
+      "subtitle": "",
+      "directors": [
+        "Francis Ford Coppola"
+      ],
+      "actors": [
+        "Al Pacino",
+        "Robert De Niro",
+        "Robert Duvall",
+        "Diane Keaton",
+        "Talia Shire",
+        "John Cazale"
+      ],
+      "matched_actors": [
+        "Diane Keaton"
+      ],
+      "description": "Oscar-winning sequel about the dealings of a New York Mafia family. The early life of Vito Corleone after his emigration from Sicily to the United States is contrasted with his son's swift and bloody rise to the position of Mafia don. Reassembling many of the talents who helped make The Godfather, Coppola has produced a movie of staggering magnitude and vision, and undeniably the best sequel ever made. Robert De Niro won an Oscar; the film received six Academy Awards, including Best Picture of 1974.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-22T23:25:00+00:00",
+      "stop": "2026-12-23T01:06:00+00:00",
+      "channel": "RAI Due",
+      "title": "Gifted - Il dono del talento",
+      "subtitle": "",
+      "directors": [
+        "Marc Webb",
+        "Karen Lunder",
+        "Andy Cohen"
+      ],
+      "actors": [
+        "Chris Evans",
+        "Mckenna Grace",
+        "Lindsay Duncan",
+        "Octavia Spencer",
+        "Jenny Slate",
+        "Glenn Plummer"
+      ],
+      "matched_actors": [
+        "Octavia Spencer"
+      ],
+      "description": "Frank, single incallito, fa davvero del suo meglio per crescere la sua nipotina Mary, 7 anni, in un villaggio rurale della Florida. Quando a scuola scoprono che la bambina è un genio della matematica, il padre della bambina, da sempre assente nella sua vita, si rifà vivo, e tra i due uomini scoppia la lotta per la custodia della piccola.",
+      "category": "Drama"
     }
   ]
 }
