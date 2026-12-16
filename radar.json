@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T03:57:31.470230+00:00",
+  "generated_at": "2026-12-16T16:00:07.372815+00:00",
   "window_start": "2026-12-15",
-  "window_end": "2026-12-22",
+  "window_end": "2026-12-23",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -127,7 +127,7 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 35,
+  "count": 43,
   "programmes": [
     {
       "start": "2026-12-15T23:30:00+00:00",
@@ -344,7 +344,7 @@
     },
     {
       "start": "2026-12-17T19:35:00+00:00",
-      "stop": "2026-12-17T21:45:00+00:00",
+      "stop": "2026-12-17T21:50:00+00:00",
       "channel": "VTM 4",
       "title": "Star Trek Beyond",
       "subtitle": "",
@@ -890,7 +890,7 @@
       "category": "Crime"
     },
     {
-      "start": "2026-12-22T23:25:00+00:00",
+      "start": "2026-12-22T23:35:00+00:00",
       "stop": "2026-12-23T01:06:00+00:00",
       "channel": "RAI Due",
       "title": "Gifted - Il dono del talento",
@@ -915,29 +915,199 @@
       "category": "Drama"
     },
     {
-      "start": "2026-12-22T23:35:00+00:00",
-      "stop": "2026-12-23T01:06:00+00:00",
-      "channel": "RAI Due",
-      "title": "Gifted - Il dono del talento",
+      "start": "2026-12-23T12:35:00+00:00",
+      "stop": "2026-12-23T14:50:00+00:00",
+      "channel": "Arte",
+      "title": "Rio Bravo",
       "subtitle": "",
       "directors": [
-        "Marc Webb",
-        "Karen Lunder",
-        "Andy Cohen"
+        "Howard Hawks"
       ],
       "actors": [
-        "Chris Evans",
-        "Mckenna Grace",
-        "Lindsay Duncan",
-        "Octavia Spencer",
-        "Jenny Slate",
-        "Glenn Plummer"
+        "John Wayne",
+        "Dean Martin",
+        "Ricky Nelson",
+        "Angie Dickinson",
+        "Walter Brennan",
+        "Ward Bond"
       ],
       "matched_actors": [
-        "Octavia Spencer"
+        "John Wayne"
       ],
-      "description": "Frank, single incallito, fa davvero del suo meglio per crescere la sua nipotina Mary, 7 anni, in un villaggio rurale della Florida. Quando a scuola scoprono che la bambina è un genio della matematica, il padre della bambina, da sempre assente nella sua vita, si rifà vivo, e tra i due uomini scoppia la lotta per la custodia della piccola.",
+      "description": "Après un meurtre, le shériff John Grant arrête Joe Burdette et l'enferme dans une cellule en attendant l'arrivée du prévôt des États-Unis. La prison est gardée par ses deux adjoints, Dude, un alcoolique et Stumpy, un vieillard estropié. Mais dehors, Nathan Burdette, son frère, et sa bande se réunissent et attendent patiemment le moment favorable pour attaquer la prison et libérer Joe...",
+      "category": "Western"
+    },
+    {
+      "start": "2026-12-23T12:51:00+00:00",
+      "stop": "2026-12-23T15:25:00+00:00",
+      "channel": "France 2",
+      "title": "Skyfall",
+      "subtitle": "",
+      "directors": [
+        "Sam Mendes"
+      ],
+      "actors": [
+        "Daniel Craig",
+        "Javier Bardem",
+        "Judi Dench",
+        "Naomie Harris",
+        "Ralph Fiennes",
+        "Albert Finney"
+      ],
+      "matched_actors": [
+        "Daniel Craig"
+      ],
+      "description": "Le siège du MI6 est victime d'un attentat. M doit relocaliser l'Agence, mais son passé revient brusquement la hanter et son autorité est remise en cause. M n'a plus qu'un seul allié : l'agent 007, même si les récents événements ont ébranlé sa confiance et semé le doute dans son esprit. Le temps presse et le MI6 est en danger : Bond doit identifier la menace et la détruire, quel qu'en soit le coût. Une fois sa remise en forme terminée, il traque à travers le monde le criminel connu sous le nom de Silva et l'empêche d'éliminer M, à la tête des l'agence d'espionnage britanniques. Le tortionnaire éprouve beaucoup de rancoeur envers cette dernière qui l'a, un jour, alors qu'il était agent pour l'organisation anglaise, livré à l'ennemi pour sauver d'autres personnes importantes.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T19:36:00+00:00",
+      "stop": "2026-12-23T21:19:00+00:00",
+      "channel": "La Trois",
+      "title": "L'arbre de Noël",
+      "subtitle": "",
+      "directors": [
+        "Terence Young"
+      ],
+      "actors": [
+        "William Holden",
+        "Virna Lisi",
+        "Brook Fuller",
+        "Bourvil",
+        "Madeleine Damien",
+        "Frederick Ledebur"
+      ],
+      "matched_actors": [
+        "Virna Lisi"
+      ],
+      "description": "Comme chaque année, depuis qu'il a perdu sa mère, Pascal revient à Paris pour passer les vacances avec son père Laurent. Ils partent en Corse, et au cours d'une promenade en mer, un avion explose au dessus de leur embarcation et une bombe retenue par un parachute tombe lentement dans l'eau. Laurent qui était en plongée n'a rien vu. Il décide de ramener Pascal à Paris pour lui faire subir des examens médicaux qui s'avèrent négatifs. Quelques jours plus tard, Pascal revient d'une promenade avec une marque bleuâtre à la tempe.",
       "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T20:10:00+00:00",
+      "stop": "2026-12-23T20:40:00+00:00",
+      "channel": "France 2",
+      "title": "Lucky Luke",
+      "subtitle": "Le solitaire",
+      "directors": [
+        "Benjamin Rocher"
+      ],
+      "actors": [
+        "Alban Lenoir",
+        "Billie Blain",
+        "Alice Taglioni"
+      ],
+      "matched_actors": [
+        "Alice Taglioni"
+      ],
+      "description": "Lucky Luke fait la rencontre de Louise, jeune fille intrepide qui l'accuse d'avoir enleve sa mere.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T20:40:00+00:00",
+      "stop": "2026-12-23T21:15:00+00:00",
+      "channel": "France 2",
+      "title": "Lucky Luke",
+      "subtitle": "Sur les traces de Charlie",
+      "directors": [
+        "Benjamin Rocher"
+      ],
+      "actors": [
+        "Alban Lenoir",
+        "Billie Blain",
+        "Alice Taglioni"
+      ],
+      "matched_actors": [
+        "Alice Taglioni"
+      ],
+      "description": "Afin d'acceder a un temoin, Luke et Louise se tournent vers un allie inattendu : Billy the Kid.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T21:15:00+00:00",
+      "stop": "2026-12-23T21:50:00+00:00",
+      "channel": "France 2",
+      "title": "Lucky Luke",
+      "subtitle": "L'amnésique",
+      "directors": [
+        "Benjamin Rocher"
+      ],
+      "actors": [
+        "Alban Lenoir",
+        "Billie Blain",
+        "Alice Taglioni"
+      ],
+      "matched_actors": [
+        "Alice Taglioni"
+      ],
+      "description": "Luke et Louise trouvent enfin la derniere personne a avoir vu Charlie vivante : Joe Dalton.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T21:50:00+00:00",
+      "stop": "2026-12-23T22:30:00+00:00",
+      "channel": "France 2",
+      "title": "Lucky Luke",
+      "subtitle": "La fièvre de l'or",
+      "directors": [
+        "Benjamin Rocher"
+      ],
+      "actors": [
+        "Alban Lenoir",
+        "Billie Blain",
+        "Alice Taglioni"
+      ],
+      "matched_actors": [
+        "Alice Taglioni"
+      ],
+      "description": "Luke, Joe et Louise cherchent Charlie dans le labyrinthe d'une mine d'or plus si abandonnee.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T21:55:00+00:00",
+      "stop": "2026-12-23T22:55:00+00:00",
+      "channel": "Arte",
+      "title": "Blake Edwards et Julie Andrews, une vie en cinémascope",
+      "subtitle": "",
+      "directors": [
+        "Danny Gold"
+      ],
+      "actors": [
+        "Blake Edwards",
+        "Julie Andrews",
+        "Jennifer Edwards",
+        "Geoffrey Edwards",
+        "Bo Derek",
+        "Lesley Ann Warren"
+      ],
+      "matched_actors": [
+        "Julie Andrews"
+      ],
+      "description": "Entre mélodie du bonheur et affres créatrices, Julie Andrews (alias Mary Poppins), qui fut sa compagne pendant quarante ans, évoque sa vie avec le cinéaste Blake Edwards et se replonge dans sa filmographie éclectique.",
+      "category": "Culture"
+    },
+    {
+      "start": "2026-12-23T23:30:00+00:00",
+      "stop": "2026-12-24T02:00:00+00:00",
+      "channel": "BBC Two",
+      "title": "The Godfather, Part III",
+      "subtitle": "",
+      "directors": [
+        "Francis Ford Coppola"
+      ],
+      "actors": [
+        "Al Pacino",
+        "Diane Keaton",
+        "Talia Shire",
+        "Andy Garcia",
+        "Eli Wallach",
+        "Joe Mantegna"
+      ],
+      "matched_actors": [
+        "Diane Keaton"
+      ],
+      "description": "Michael Corleone worries about his empire and his offspring in the third installment of this powerful drama.",
+      "category": "Crime"
     }
   ]
 }
