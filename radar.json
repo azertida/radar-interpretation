@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:22:19.322312+00:00",
+  "generated_at": "2026-12-18T15:21:48.928625+00:00",
   "window_start": "2026-12-18",
   "window_end": "2026-12-25",
   "source": "Pickx via iptv-org/epg",
@@ -989,7 +989,7 @@
     },
     {
       "start": "2026-12-24T14:23:00+00:00",
-      "stop": "2026-12-24T16:21:00+00:00",
+      "stop": "2026-12-24T16:22:00+00:00",
       "channel": "TF1",
       "title": "Spider-Man 2",
       "subtitle": "",
