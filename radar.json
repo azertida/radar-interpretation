@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T15:23:27.625576+00:00",
-  "window_start": "2026-12-16",
-  "window_end": "2026-12-24",
+  "generated_at": "2026-12-18T11:22:19.322312+00:00",
+  "window_start": "2026-12-18",
+  "window_end": "2026-12-25",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -127,99 +127,8 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 45,
+  "count": 44,
   "programmes": [
-    {
-      "start": "2026-12-16T22:40:00+00:00",
-      "stop": "2026-12-17T00:20:00+00:00",
-      "channel": "BBC One",
-      "title": "The Duchess",
-      "subtitle": "",
-      "directors": [
-        "Saul Dibb"
-      ],
-      "actors": [
-        "Keira Knightley",
-        "Ralph Fiennes",
-        "Hayley Atwell",
-        "Dominic Cooper",
-        "Charlotte Rampling",
-        "Aidan McArdle"
-      ],
-      "matched_actors": [
-        "Hayley Atwell"
-      ],
-      "description": "18th-century drama based on the tumultuous life of the Duchess of Devonshire, a bright, popular aristocrat who is trapped in a failed marriage and has to face personal conflicts. Beloved for her trend-setting fashion designs as well as her political activism, Georgiana's fire and wit make her a beloved figure everywhere but her own home, where her cold and distant husband's control over her is stifling, soon sending her into the arms of a another man -- an act that soon forces her to learn about the brutal difference in the rights afforded to 18th century men and women.",
-      "category": "Biography"
-    },
-    {
-      "start": "2026-12-17T12:35:00+00:00",
-      "stop": "2026-12-17T14:25:00+00:00",
-      "channel": "Arte",
-      "title": "La cité disparue",
-      "subtitle": "",
-      "directors": [
-        "Henry Hathaway",
-        "Henry Harhaway"
-      ],
-      "actors": [
-        "John Wayne",
-        "Sophia Loren",
-        "Rossano Brazzi",
-        "Kurt Kasznar",
-        "Sonia Moser",
-        "Angela Portaluri"
-      ],
-      "matched_actors": [
-        "John Wayne"
-      ],
-      "description": "Parti de Tombouctou, Paul Bonnard est à la recherche d'un fabuleux trésor, enfoui dans une cité perdue du Sahara. Son père, avant lui, avait tenté de trouver l'antique cité d'Ophir, mais il n'en était jamais revenu. Bonnard, qui a besoin d'un guide, engage Joe January, un aventurier. Les deux hommes se mettent en route. Une jeune esclave, Dita, se joint à eux. L'aventure commence, mais pas forcément là où on l'attendait. Les deux aventuriers se disputent violemment au sujet de Dita. Bientôt, alors que la fameuse cité est retrouvée, Bonnard et January hommes se vouent une haine farouche...",
-      "category": "Adventure"
-    },
-    {
-      "start": "2026-12-17T19:35:00+00:00",
-      "stop": "2026-12-17T21:50:00+00:00",
-      "channel": "VTM 4",
-      "title": "Star Trek Beyond",
-      "subtitle": "",
-      "directors": [
-        "Justin Lin"
-      ],
-      "actors": [
-        "Chris Pine",
-        "Zachary Quinto",
-        "Anton Yelchin",
-        "John Cho",
-        "Simon Pegg",
-        "Karl Urban"
-      ],
-      "matched_actors": [
-        "Karl Urban"
-      ],
-      "description": "Captain Kirk en zijn dierbare bemanning zijn vertrokken voor een nieuwe ruimtemissie die meerdere jaren in beslag zal nemen. Maar niet alle buitenaardse levensvormen die het pad van de Enterprise kruisen, zijn even vredelievend. Na een aanval van de vijandige alien Krall moeten Kirk en de zijnen een noodlanding maken op een onbekende planeet. Ook daar loert het gevaar ...",
-      "category": "Sci-Fi"
-    },
-    {
-      "start": "2026-12-17T21:40:00+00:00",
-      "stop": "2026-12-17T23:13:00+00:00",
-      "channel": "La Trois",
-      "title": "Toutes pour une",
-      "subtitle": "",
-      "directors": [
-        "Houda Benyamina"
-      ],
-      "actors": [
-        "Oulaya Amamra",
-        "Sabrina Ouazani",
-        "Déborah Lukumuena",
-        "Daphné Patakia"
-      ],
-      "matched_actors": [
-        "Sabrina Ouazani"
-      ],
-      "description": "Quand Sara, jeune fille en fuite, découvre que les Trois Mousquetaires qui protègent la Reine de France sont en réalité des femmes, elle décide de partir avec elles et de suivre leur exemple : se transformer pour être libre, se transformer pour être soi...",
-      "category": "Adventure"
-    },
     {
       "start": "2026-12-18T11:15:00+00:00",
       "stop": "2026-12-18T14:06:00+00:00",
@@ -452,8 +361,8 @@
       "category": "Crime"
     },
     {
-      "start": "2026-12-19T21:50:00+00:00",
-      "stop": "2026-12-19T23:50:00+00:00",
+      "start": "2026-12-19T21:55:00+00:00",
+      "stop": "2026-12-19T23:55:00+00:00",
       "channel": "VTM 4",
       "title": "Spartan",
       "subtitle": "",
@@ -517,8 +426,8 @@
       "category": "Theatre"
     },
     {
-      "start": "2026-12-20T21:29:00+00:00",
-      "stop": "2026-12-20T23:09:00+00:00",
+      "start": "2026-12-20T21:31:00+00:00",
+      "stop": "2026-12-20T23:12:00+00:00",
       "channel": "La Une",
       "title": "Bêtes de flic - épisode pilote",
       "subtitle": "",
@@ -988,6 +897,27 @@
       "category": "Crime"
     },
     {
+      "start": "2026-12-24T05:15:00+00:00",
+      "stop": "2026-12-24T06:05:00+00:00",
+      "channel": "RAI Due",
+      "title": "La grande vallata",
+      "subtitle": "Il buon ladrone",
+      "directors": [],
+      "actors": [
+        "Richard Long",
+        "Peter Breck",
+        "Lee Majors",
+        "Russell Johnson",
+        "Charles Grodin",
+        "Flip Mark"
+      ],
+      "matched_actors": [
+        "Charles Grodin"
+      ],
+      "description": "Nick e Heath riportano in città due fuorilegge che hanno ferito Jarrod durante una rapina, ma i loro concittadini, invece di condannarli, li considerano come benefattori. Episodio 76",
+      "category": "Western"
+    },
+    {
       "start": "2026-12-24T08:50:00+00:00",
       "stop": "2026-12-24T11:55:00+00:00",
       "channel": "BBC Two",
@@ -1148,6 +1078,49 @@
       ],
       "description": "Alex Hugo découvre les cadavres d'Isabelle et d'Antoine Lefort dans un refuge de haute montagne. Celui-ci a décidé de mourir avec cette femme atteinte d'une maladie incurable. Dans sa lettre d'adieu, le couple demande à être incinéré. Les cendres devront être répandues au sommet de la montagne, au soleil levant. Tout le village est bouleversé par cette histoire d'amour tragique. Mais Alex est convaincu que quelqu'un a voulu se débarrasser des Lefort et comptait sur la crémation pour effacer les traces.",
       "category": "Crime"
+    },
+    {
+      "start": "2026-12-25T11:15:00+00:00",
+      "stop": "2026-12-25T11:45:00+00:00",
+      "channel": "BBC One",
+      "title": "Robin Robin",
+      "subtitle": "",
+      "directors": [
+        "Daniel Ojari"
+      ],
+      "actors": [
+        "Richard E. Grant",
+        "Gillian Anderson"
+      ],
+      "matched_actors": [
+        "Gillian Anderson"
+      ],
+      "description": "A bird raised by mice begins to question where she belongs and sets off on a daring journey of self-discovery.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-25T12:51:00+00:00",
+      "stop": "2026-12-25T15:20:00+00:00",
+      "channel": "France 2",
+      "title": "Mourir peut attendre",
+      "subtitle": "",
+      "directors": [
+        "Cary Fukunaga"
+      ],
+      "actors": [
+        "Daniel Craig",
+        "Léa Seydoux",
+        "Rami Malek",
+        "Lashana Lynch",
+        "Ralph Fiennes",
+        "Ben Whishaw"
+      ],
+      "matched_actors": [
+        "Daniel Craig",
+        "Léa Seydoux"
+      ],
+      "description": "La vie à la retraite de James Bond en Jamaïque est perturbée lorsqu'un vieil ami de la CIA demande son aide pour sauver un scientifique kidnappé. La mission étonnamment difficile le conduit à une confrontation avec un ennemi énigmatique mais il doit aussi affronter une nouvelle technologie dangereuse.",
+      "category": "Action"
     }
   ]
 }
