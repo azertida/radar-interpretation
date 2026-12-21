@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T14:52:21.562937+00:00",
+  "generated_at": "2026-12-21T13:01:50.823633+00:00",
   "window_start": "2026-12-20",
-  "window_end": "2026-12-27",
+  "window_end": "2026-12-28",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -127,72 +127,8 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 46,
+  "count": 49,
   "programmes": [
-    {
-      "start": "2026-12-20T03:58:00+00:00",
-      "stop": "2026-12-20T04:05:00+00:00",
-      "channel": "Action",
-      "title": "Crimes en série",
-      "subtitle": "Histoires d'amour",
-      "directors": [
-        "Patrick Dewolf"
-      ],
-      "actors": [
-        "Pascal Légitimus",
-        "Yvon Back",
-        "Clémence Boué",
-        "Christian Hecq",
-        "Pascale Arbillot",
-        "Jean-Pierre Cassel"
-      ],
-      "matched_actors": [
-        "Jean-Pierre Cassel"
-      ],
-      "description": "Une ancienne connaissance du lieutenant Pierre Denard semble s'être suicidée. Denard ne croit pas à cette hypothèse...",
-      "category": "Crime"
-    },
-    {
-      "start": "2026-12-20T20:00:00+00:00",
-      "stop": "2026-12-20T21:35:00+00:00",
-      "channel": "France 4",
-      "title": "Le muguet de Noël",
-      "subtitle": "",
-      "directors": [],
-      "actors": [
-        "Lionnel Astier",
-        "Frédéric Bouraly",
-        "Jean-Luc Porraz",
-        "Alexie Ribes"
-      ],
-      "matched_actors": [
-        "Lionnel Astier"
-      ],
-      "description": "Pierre et François sont les meilleurs amis du monde. Ils sont prêts à tout l'un pour l'autre et se soutiennent contre vents et marées. Pierre est prêt à tout pour trouver un nouvel emploi.",
-      "category": "Theatre"
-    },
-    {
-      "start": "2026-12-20T21:31:00+00:00",
-      "stop": "2026-12-20T23:12:00+00:00",
-      "channel": "La Une",
-      "title": "Bêtes de flic - épisode pilote",
-      "subtitle": "",
-      "directors": [
-        "Slimane-Baptiste Berhoun"
-      ],
-      "actors": [
-        "Fred Testot",
-        "Ophélia Kolb",
-        "Bénicia Makengele",
-        "David Salles",
-        "Jonathan Lambert"
-      ],
-      "matched_actors": [
-        "Ophélia Kolb"
-      ],
-      "description": "Jean-François Ricci, alias \"Jeff\", capitaine de police chevronné à la BAC, a tout donné à son métier, au détriment de sa famille. Sa femme a demandé le divorce, et sa fille adolescente refuse de lui parler après des années d'absences et de moments gâchés. Au moment de l'anniversaire de sa fille, Jeff choisit une nouvelle fois le travail. Une intervention contre des trafiquants tourne mal. Lors d'une course-poursuite, il se retrouve dans un zoo, où il est grièvement blessé par balle dans l'enclos des gorilles. Laissé pour mort, il a l'impression d'entendre les animaux l'encourager à tenir bon, avant de sombrer dans le coma. À son réveil, Jeff découvre un don extraordinaire : il peut vraiment comprendre et échanger avec les animaux. Ce pouvoir, qu'il garde secret de peur d'être pris pour un fou, bouleverse sa vie. Désormais, Jeff n'est plus un simple policier : il devient l'oreille de la nature. Grâce à ses nouveaux alliés à plumes, poils et écailles, il résout des enquêtes complexes et se réinvente...",
-      "category": "Crime"
-    },
     {
       "start": "2026-12-20T23:00:00+00:00",
       "stop": "2026-12-21T00:50:00+00:00",
@@ -1171,6 +1107,144 @@
       ],
       "description": "La brigade de police installée au 21, Jump Street est constituée de jeunes inspecteurs au physique juvénile qui peuvent facilement infiltrer les milieux des jeunes à problèmes pour les besoins de leurs investigations. Deux policiers, Jenko et Schmidt, sont chargés de se rendre dans un établissement scolaire sous couverture, afin d'y démanteler un réseau de trafiquants de drogue. Mais leur nonchalance risque de compromettre leur mission, d'autant que Schmidt s'est lié d'amitié avec une étudiante qui s'avère être la petite amie du dealer de l'école. L'amitié entre les deux hommes, qui doivent passer pour frères, sera également mise à l'épreuve.",
       "category": "Action"
+    },
+    {
+      "start": "2026-12-28T03:52:00+00:00",
+      "stop": "2026-12-28T05:47:00+00:00",
+      "channel": "Action",
+      "title": "Crimes en série",
+      "subtitle": "Histoires d'amour",
+      "directors": [
+        "Patrick Dewolf"
+      ],
+      "actors": [
+        "Pascal Légitimus",
+        "Yvon Back",
+        "Clémence Boué",
+        "Christian Hecq",
+        "Pascale Arbillot",
+        "Jean-Pierre Cassel"
+      ],
+      "matched_actors": [
+        "Jean-Pierre Cassel"
+      ],
+      "description": "Une ancienne connaissance du lieutenant Pierre Denard semble s'être suicidée. Denard ne croit pas à cette hypothèse...",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-28T08:38:00+00:00",
+      "stop": "2026-12-28T10:20:00+00:00",
+      "channel": "Tipik",
+      "title": "L'amour sans préavis",
+      "subtitle": "",
+      "directors": [
+        "Marc Lawrence"
+      ],
+      "actors": [
+        "Sandra Bullock",
+        "Hugh Grant",
+        "Alicia Witt",
+        "David Haig",
+        "Dana Ivey",
+        "Robert Klein"
+      ],
+      "matched_actors": [
+        "Sandra Bullock"
+      ],
+      "description": "Épuisée par le comportement de son patron égocentrique, Lucy Kelson, une jeune et brillante avocate, décide de démissionner. George Wade, milliardaire séducteur et imbu de sa personne, n'a pris aucune décision professionnelle ou personnelle sans la consulter depuis cinq ans. Il accepte tout de même qu'elle s'en aille, à une seule condition : Lucy devra trouver elle-même sa remplaçante. Aujourd'hui, après avoir tout régi pendant cinq ans, de ses vêtements à son divorce, Lucy Kelson a décidé de démissionner. George accepte l'idée de son départ de la Wade Corporation à la condition qu'elle se trouve une remplaçante. Au bout d'une recherche non sans difficultés, elle engage June Carter, une jeune avocate ambitieuse qui, très vite, ne cache pas ses visées sur son riche nouveau patron...",
+      "category": "Romance"
+    },
+    {
+      "start": "2026-12-28T12:55:00+00:00",
+      "stop": "2026-12-28T14:50:00+00:00",
+      "channel": "France 3",
+      "title": "Le Fils du désert",
+      "subtitle": "",
+      "directors": [
+        "John Ford"
+      ],
+      "actors": [
+        "John Wayne",
+        "Harry Carey Jr.",
+        "Ward Bond",
+        "Charles Halton",
+        "Jane Darwell",
+        "Mildred Natwick"
+      ],
+      "matched_actors": [
+        "John Wayne"
+      ],
+      "description": "Trois bandits, en fuite après l'attaque d'une banque, découvrent dans le désert un chariot. C'est là qu'une femme, avant de mourir, a donné naissance à un garçon.",
+      "category": "Western"
+    },
+    {
+      "start": "2026-12-28T13:52:00+00:00",
+      "stop": "2026-12-28T16:26:00+00:00",
+      "channel": "Action",
+      "title": "Millenium - Les hommes qui n'aimaient pas les femmes",
+      "subtitle": "",
+      "directors": [
+        "David Fincher"
+      ],
+      "actors": [
+        "Daniel Craig",
+        "Rooney Mara",
+        "Christopher Plummer",
+        "Stellan Skarsgård",
+        "Steven Berkoff",
+        "Robin Wright"
+      ],
+      "matched_actors": [
+        "Daniel Craig"
+      ],
+      "description": "Mikael Blomkvist, un journaliste suédois, et la mystérieuse Lisbeth Salander, une jeune génie de l'informatique, enquêtent sur une disparition ayant eu lieu 40 ans plus tôt, à la demande d'un riche industriel. En recherchant Harriet, la petite fille de l'ancien entrepreneur Henrik Vanger, les deux enquêteurs vont mettre à jour les secrets de cette puissante famille. Les recherches prennent une tournure inattendue... Lisbeth Salander, jeune femme rebelle mais enquêtrice exceptionnelle, est chargée de se renseigner sur Blomkvist, ce qui va finalement la conduire à travailler avec lui. Entre la jeune femme perturbée qui se méfie de tout le monde et le journaliste tenace, un lien de confiance fragile va se nouer tandis qu'ils suivent la piste de plusieurs meurtres. Ils se retrouvent bientôt plongés au cœur des secrets et des haines familiales, des scandales financiers et des crimes les plus barbares...fr",
+      "category": "Thriller"
+    },
+    {
+      "start": "2026-12-28T14:23:00+00:00",
+      "stop": "2026-12-28T16:28:00+00:00",
+      "channel": "TF1",
+      "title": "The Amazing Spider-Man",
+      "subtitle": "",
+      "directors": [
+        "Marc Webb"
+      ],
+      "actors": [
+        "Andrew Garfield",
+        "Emma Stone",
+        "Rhys Ifans",
+        "Denis Leary",
+        "Martin Sheen",
+        "Sally Field"
+      ],
+      "matched_actors": [
+        "Sally Field"
+      ],
+      "description": "Abandonné par ses parents dans son enfance, Peter Parker vit chez son oncle et sa tante. Devenu adolescent, il vit son premier amour et voudrait comprendre qui il est vraiment. Il découvre une mystérieuse mallette, et suit une piste qui pourrait lui permettre d'élucider l'énigme qui entoure la disparition de ses parents. Sa quête le mène jusqu'au laboratoire du Dr Connors, ancien associé de son père. En retrouvant une mystérieuse mallette ayant appartenu à son père, Peter entame une quête pour élucider la disparition de ses parents, ce qui le conduit rapidement à Oscorp et au laboratoire du docteur Curt Connors, l'ancien associé de son père. Spider-Man va bientôt se retrouver face au Lézard, l'alter ego de Connors. En décidant d'utiliser ses pouvoirs, il va choisir son destin...",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-28T20:05:00+00:00",
+      "stop": "2026-12-28T21:31:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "L'homme orchestre",
+      "subtitle": "",
+      "directors": [
+        "Serge Korber"
+      ],
+      "actors": [
+        "Louis de Funès",
+        "Noëlle Adam",
+        "Paul Préboist",
+        "Olivier de Funès",
+        "Puck Adams",
+        "Franco Fabrizi"
+      ],
+      "matched_actors": [
+        "Louis de Funès"
+      ],
+      "description": "Evan Evans dirige une troupe de ballet d'une main de fer. Mais les histoires sentimentales de certaines danseuses sèment le désordre et la confusion. Lorsque l'une d'elle décide de convoler en justes noces, le sang d'Evan Evans ne fait qu'un tour : il décide de se montrer encore plus sévère avec ses élèves. Une anomalie pop déjantée dans la filmographie de Louis de Funès.",
+      "category": "Comedy"
     }
   ]
 }
