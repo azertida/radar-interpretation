@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T18:13:58.941367+00:00",
-  "window_start": "2026-12-20",
-  "window_end": "2026-12-28",
+  "generated_at": "2026-12-22T12:44:02.507769+00:00",
+  "window_start": "2026-12-22",
+  "window_end": "2026-12-29",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -130,122 +130,6 @@
   "count": 49,
   "programmes": [
     {
-      "start": "2026-12-20T23:00:00+00:00",
-      "stop": "2026-12-21T00:50:00+00:00",
-      "channel": "BBC One",
-      "title": "The Idea of You",
-      "subtitle": "",
-      "directors": [
-        "Michael Showalter"
-      ],
-      "actors": [
-        "Anne Hathaway",
-        "Nicholas Galitzine",
-        "Ella Rubin",
-        "Annie Mumolo",
-        "Reid Scott",
-        "Perry Mattfeld"
-      ],
-      "matched_actors": [
-        "Anne Hathaway"
-      ],
-      "description": "When Solene is asked to chaperone her daughter Izzy to the Coachella festival, little does she expect to fall for a member of a famous boy band 16 years her junior. As they begin a whirlwind romance, it isn't long before Hayes' superstar status poses unavoidable challenges to their relationship, and Solène soon discovers that life in the glare of his spotlight might be more than she bargained for.",
-      "category": "Romance"
-    },
-    {
-      "start": "2026-12-21T12:50:00+00:00",
-      "stop": "2026-12-21T15:15:00+00:00",
-      "channel": "France 2",
-      "title": "Casino Royale",
-      "subtitle": "",
-      "directors": [
-        "Martin Campbell"
-      ],
-      "actors": [
-        "Daniel Craig",
-        "Eva Green",
-        "Mads Mikkelsen",
-        "Judi Dench",
-        "Jeffrey Wright",
-        "Giancarlo Giannini"
-      ],
-      "matched_actors": [
-        "Daniel Craig"
-      ],
-      "description": "La première mission de James Bond, fraîchement devenu l'agent 007, consiste à affronter Le Chiffre, un puissant terroriste international, lors d'une partie de poker au Casino Royale. Pour surveiller l'utilisation que James Bond fait de l'argent remis par le gouvernement britannique pour la partie, on lui adjoint une charmante jeune femme, Vesper Lynd, attachée au Trésor. La partie s'annonce difficile... La très belle Vesper, attachée au Trésor, l'accompagne afin de veiller à ce que l'agent 007 prenne soin de l'argent du gouvernement britannique qui lui sert de mise, mais rien ne va se passer comme prévu. Alors que Bond et Vesper s'efforcent d'échapper aux tentatives d'assassinat du Chiffre et de ses hommes, d'autres sentiments surgissent entre eux, ce qui ne fera que les rendre plus vulnérables...",
-      "category": "Action"
-    },
-    {
-      "start": "2026-12-21T13:20:00+00:00",
-      "stop": "2026-12-21T14:40:00+00:00",
-      "channel": "France 3",
-      "title": "L'homme orchestre",
-      "subtitle": "",
-      "directors": [
-        "Serge Korber"
-      ],
-      "actors": [
-        "Louis de Funès",
-        "Noëlle Adam",
-        "Paul Préboist",
-        "Olivier de Funès",
-        "Puck Adams",
-        "Franco Fabrizi"
-      ],
-      "matched_actors": [
-        "Louis de Funès"
-      ],
-      "description": "Evan Evans dirige une troupe de ballet d'une main de fer. Mais les histoires sentimentales de certaines danseuses sèment le désordre et la confusion. Lorsque l'une d'elle décide de convoler en justes noces, le sang d'Evan Evans ne fait qu'un tour : il décide de se montrer encore plus sévère avec ses élèves. Une anomalie pop déjantée dans la filmographie de Louis de Funès.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-21T14:00:00+00:00",
-      "stop": "2026-12-21T15:30:00+00:00",
-      "channel": "BBC One",
-      "title": "Kung Fu Panda",
-      "subtitle": "",
-      "directors": [
-        "Mark Osborne",
-        "John Stevenson"
-      ],
-      "actors": [
-        "Jack Black",
-        "Angelina Jolie",
-        "Dustin Hoffman",
-        "Ian McShane",
-        "Jackie Chan",
-        "Lucy Liu"
-      ],
-      "matched_actors": [
-        "Angelina Jolie"
-      ],
-      "description": "Po, the chubby innocent panda is a die-hard kung-fu fan. He idolizes the Furious Five. As he helps his father's family business of selling noodles, he is unable to pursue his dreams of becoming a kung-fu master. Grandmaster Oogway and Master Shifu are in the process of choosing the dragon warrior to fight their protégé, Tai Lung. Is Po, the inadvertent dragon warrior?",
-      "category": "Movies"
-    },
-    {
-      "start": "2026-12-21T19:55:00+00:00",
-      "stop": "2026-12-21T22:15:00+00:00",
-      "channel": "Arte",
-      "title": "Rio Bravo",
-      "subtitle": "",
-      "directors": [
-        "Howard Hawks"
-      ],
-      "actors": [
-        "John Wayne",
-        "Dean Martin",
-        "Ricky Nelson",
-        "Angie Dickinson",
-        "Walter Brennan",
-        "Ward Bond"
-      ],
-      "matched_actors": [
-        "John Wayne"
-      ],
-      "description": "Après un meurtre, le shériff John Grant arrête Joe Burdette et l'enferme dans une cellule en attendant l'arrivée du prévôt des États-Unis. La prison est gardée par ses deux adjoints, Dude, un alcoolique et Stumpy, un vieillard estropié. Mais dehors, Nathan Burdette, son frère, et sa bande se réunissent et attendent patiemment le moment favorable pour attaquer la prison et libérer Joe...",
-      "category": "Western"
-    },
-    {
       "start": "2026-12-22T01:35:00+00:00",
       "stop": "2026-12-22T03:15:00+00:00",
       "channel": "RAI Due",
@@ -267,29 +151,6 @@
       ],
       "description": "Quattro generazioni della famiglia Cooper si riuniscono a Natale per passare la vigilia insieme. Una serie di visite inaspettate ed eventi improbabili stravolgeranno la serata e permetteranno loro di riscoprire i legami familiari che li uniscono e lo spirito del Natale.",
       "category": "Comedy"
-    },
-    {
-      "start": "2026-12-22T04:00:00+00:00",
-      "stop": "2026-12-22T04:05:00+00:00",
-      "channel": "Action",
-      "title": "Crimes en série",
-      "subtitle": "Histoires d'amour",
-      "directors": [
-        "Patrick Dewolf"
-      ],
-      "actors": [
-        "Pascal Légitimus",
-        "Yvon Back",
-        "Clémence Boué",
-        "Christian Hecq",
-        "Pascale Arbillot",
-        "Jean-Pierre Cassel"
-      ],
-      "matched_actors": [
-        "Jean-Pierre Cassel"
-      ],
-      "description": "Une ancienne connaissance du lieutenant Pierre Denard semble s'être suicidée. Denard ne croit pas à cette hypothèse...",
-      "category": "Crime"
     },
     {
       "start": "2026-12-22T12:52:00+00:00",
@@ -533,8 +394,8 @@
       "category": "Crime"
     },
     {
-      "start": "2026-12-24T00:35:00+00:00",
-      "stop": "2026-12-24T02:20:00+00:00",
+      "start": "2026-12-24T00:40:00+00:00",
+      "stop": "2026-12-24T02:25:00+00:00",
       "channel": "Arte",
       "title": "L'amant double",
       "subtitle": "",
@@ -556,8 +417,8 @@
       "category": "Thriller"
     },
     {
-      "start": "2026-12-24T04:00:00+00:00",
-      "stop": "2026-12-24T04:05:00+00:00",
+      "start": "2026-12-24T04:19:00+00:00",
+      "stop": "2026-12-24T07:04:00+00:00",
       "channel": "Action",
       "title": "Crimes en série",
       "subtitle": "Histoires d'amour",
@@ -777,7 +638,7 @@
       "matched_actors": [
         "Gillian Anderson"
       ],
-      "description": "A bird raised by mice begins to question where she belongs and sets off on a daring journey of self-discovery.",
+      "description": "Although she was raised by mice, Robin is a bird who is bad at sneaking about, and she leaves a trail of destruction trying to get a magic star from the top of the tree in a 'who-man' house.",
       "category": "Drama"
     },
     {
@@ -1155,6 +1016,30 @@
       "category": "Romance"
     },
     {
+      "start": "2026-12-28T09:05:00+00:00",
+      "stop": "2026-12-28T10:55:00+00:00",
+      "channel": "RAI Tre",
+      "title": "Il paradiso può attendere",
+      "subtitle": "",
+      "directors": [
+        "Warren Beatty",
+        "Buck Henry"
+      ],
+      "actors": [
+        "Warren Beatty",
+        "Julie Christie",
+        "James Mason",
+        "Jack Warden",
+        "Dyan Cannon",
+        "Charles Grodin"
+      ],
+      "matched_actors": [
+        "Charles Grodin"
+      ],
+      "description": "Un calciatore americano viene erroneamente mandato in paradiso mentre era ancora vivo e il suo corpo viene cremato. Così, per rimediare al pasticcio, un angelo dell'aldilà gli trova un nuovo corpo, quello di un milionario che però sta per essere ucciso dalla moglie... Joe accetta, anche per amore di una bella maestrina, ma come trovare rimedio alla \"seconda\" morte?",
+      "category": "Comedy"
+    },
+    {
       "start": "2026-12-28T12:55:00+00:00",
       "stop": "2026-12-28T14:50:00+00:00",
       "channel": "France 3",
@@ -1245,6 +1130,122 @@
       ],
       "description": "Evan Evans dirige une troupe de ballet d'une main de fer. Mais les histoires sentimentales de certaines danseuses sèment le désordre et la confusion. Lorsque l'une d'elle décide de convoler en justes noces, le sang d'Evan Evans ne fait qu'un tour : il décide de se montrer encore plus sévère avec ses élèves. Une anomalie pop déjantée dans la filmographie de Louis de Funès.",
       "category": "Comedy"
+    },
+    {
+      "start": "2026-12-28T22:10:00+00:00",
+      "stop": "2026-12-28T23:55:00+00:00",
+      "channel": "RAI Uno",
+      "title": "Insonnia d'amore",
+      "subtitle": "",
+      "directors": [
+        "Nora Ephron",
+        "Gary Foster"
+      ],
+      "actors": [
+        "Tom Hanks",
+        "Meg Ryan",
+        "Ross Malinger",
+        "Rita Wilson",
+        "Bill Pullman",
+        "Rob Reiner"
+      ],
+      "matched_actors": [
+        "Rob Reiner"
+      ],
+      "description": "Annie è una giornalista e vive a Baltimora. Sam è un architetto di Seattle, che non riesce a darsi pace per la morte della moglie, avvenuta quasi due anni prima. Suo figlio Jonah vorrebbe fare qualcosa per alleviare la sofferenza del padre. Telefona quindi a un programma radiofonico, rivelando che il suo più grande desiderio è vedere di nuovo felice il padre con una donna in grado di fargli dimenticare la moglie... Dopo varie vicende ci si ritroverà tutti a New York in cima all'Empire State Building, il giorno di San Valentino.",
+      "category": "Romance"
+    },
+    {
+      "start": "2026-12-29T01:35:00+00:00",
+      "stop": "2026-12-29T03:15:00+00:00",
+      "channel": "RAI Due",
+      "title": "Natale all'improvviso",
+      "subtitle": "",
+      "directors": [
+        "Jessie Nelson"
+      ],
+      "actors": [
+        "Alan Arkin",
+        "John Goodman",
+        "Ed Helms",
+        "Diane Keaton",
+        "Jake Lacy",
+        "Anthony Mackie"
+      ],
+      "matched_actors": [
+        "Diane Keaton"
+      ],
+      "description": "Quattro generazioni della famiglia Cooper si riuniscono a Natale per passare la vigilia insieme. Una serie di visite inaspettate ed eventi improbabili stravolgeranno la serata e permetteranno loro di riscoprire i legami familiari che li uniscono e lo spirito del Natale.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-29T12:45:00+00:00",
+      "stop": "2026-12-29T14:50:00+00:00",
+      "channel": "France 3",
+      "title": "Le vent de la plaine",
+      "subtitle": "",
+      "directors": [
+        "John Huston"
+      ],
+      "actors": [
+        "Burt Lancaster",
+        "Audrey Hepburn",
+        "Audie Murphy",
+        "John Saxon",
+        "Charles Bickford",
+        "Lillian Gish"
+      ],
+      "matched_actors": [
+        "Audrey Hepburn"
+      ],
+      "description": "Une famille de fermiers, les Zachary, est installée au Texas depuis deux générations. Le père a été tué par les indiens Kiowas en défendant sa maison et un climat de haine entre les deux communautés s'est depuis installé dans la région. Un vagabond, Abe Kelsey, vêtu d'une vielle tenue militaire, harcèle les Zachary en les défiant et en tenant des propos plus ou moins cohérents...",
+      "category": "Western"
+    },
+    {
+      "start": "2026-12-29T13:05:00+00:00",
+      "stop": "2026-12-29T14:29:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "L'homme orchestre",
+      "subtitle": "",
+      "directors": [
+        "Serge Korber"
+      ],
+      "actors": [
+        "Louis de Funès",
+        "Noëlle Adam",
+        "Paul Préboist",
+        "Olivier de Funès",
+        "Puck Adams",
+        "Franco Fabrizi"
+      ],
+      "matched_actors": [
+        "Louis de Funès"
+      ],
+      "description": "Evan Evans dirige une troupe de ballet d'une main de fer. Mais les histoires sentimentales de certaines danseuses sèment le désordre et la confusion. Lorsque l'une d'elle décide de convoler en justes noces, le sang d'Evan Evans ne fait qu'un tour : il décide de se montrer encore plus sévère avec ses élèves. Une anomalie pop déjantée dans la filmographie de Louis de Funès.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-29T20:14:00+00:00",
+      "stop": "2026-12-29T22:51:00+00:00",
+      "channel": "TF1",
+      "title": "Les Éternels",
+      "subtitle": "",
+      "directors": [
+        "Chloé Zhao"
+      ],
+      "actors": [
+        "Gemma Chan",
+        "Richard Madden",
+        "Angelina Jolie",
+        "Salma Hayek",
+        "Kit Harington",
+        "Kumail Nanjiani"
+      ],
+      "matched_actors": [
+        "Angelina Jolie"
+      ],
+      "description": "Les Eternels, un groupe d'extraterrestres immortels et puissants vivant cachée sur Terre depuis 7000 ans et ayant participé dans l'ombre à l'histoire de l'humanité, doivent maintenant sortir de l'ombre et à combattre aux côtés des humains contre leurs ennemis pour protéger la planète dont ils sont responsables depuis des milliers d'années.",
+      "category": "Action"
     }
   ]
 }
