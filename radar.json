@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T16:11:55.566577+00:00",
+  "generated_at": "2026-12-23T12:21:24.882049+00:00",
   "window_start": "2026-12-22",
-  "window_end": "2026-12-29",
+  "window_end": "2026-12-30",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -127,54 +127,8 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 49,
+  "count": 56,
   "programmes": [
-    {
-      "start": "2026-12-22T01:35:00+00:00",
-      "stop": "2026-12-22T03:15:00+00:00",
-      "channel": "RAI Due",
-      "title": "Natale all'improvviso",
-      "subtitle": "",
-      "directors": [
-        "Jessie Nelson"
-      ],
-      "actors": [
-        "Alan Arkin",
-        "John Goodman",
-        "Ed Helms",
-        "Diane Keaton",
-        "Jake Lacy",
-        "Anthony Mackie"
-      ],
-      "matched_actors": [
-        "Diane Keaton"
-      ],
-      "description": "Quattro generazioni della famiglia Cooper si riuniscono a Natale per passare la vigilia insieme. Una serie di visite inaspettate ed eventi improbabili stravolgeranno la serata e permetteranno loro di riscoprire i legami familiari che li uniscono e lo spirito del Natale.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-22T12:52:00+00:00",
-      "stop": "2026-12-22T14:30:00+00:00",
-      "channel": "France 2",
-      "title": "Quantum of Solace",
-      "subtitle": "",
-      "directors": [
-        "Marc Forster"
-      ],
-      "actors": [
-        "Daniel Craig",
-        "Olga Kurylenko",
-        "Mathieu Amalric",
-        "Judi Dench",
-        "Jeffrey Wright",
-        "Giancarlo Giannini"
-      ],
-      "matched_actors": [
-        "Daniel Craig"
-      ],
-      "description": "L'agent secret 007 recherche toujours les responsables de l'organisation qui ont forcé Vesper à le trahir. James Bond rencontre Camille, une jeune femme intrigante elle aussi en quête de vengeance. Celle-ci le lance sur les traces de l'impitoyable Dominic Greene, un homme d'affaires sans scrupules qui serait l'un des piliers de la mystérieuse organisation. 007 découvre que Greene prépare un coup d'état en Bolivie. Utilisant ses associés dans l'organisation et manipulant ses puissant contacts dans la CIA et au gouvernement britannique, Greene promet de renverser le gouvernement d'un pays d'Amérique latine, cédant son contrôle au général en échange d'un lot de terre qui semble anodin.Sur un terrain miné par la trahison, le meurtre et la déception, Bond s'allie avec de vieux amis dans sa quête de vérité. À mesure qu'il se rapproche de l'homme responsable de la trahison de Vesper, 007 doit rester un pas en avant de la CIA, de terroristes et même de M pour déjouer les sinistres projets de Greene et de l'organisation.",
-      "category": "Action"
-    },
     {
       "start": "2026-12-22T23:00:00+00:00",
       "stop": "2026-12-23T02:10:00+00:00",
@@ -245,8 +199,8 @@
       "category": "Action"
     },
     {
-      "start": "2026-12-23T19:36:00+00:00",
-      "stop": "2026-12-23T21:19:00+00:00",
+      "start": "2026-12-23T19:39:00+00:00",
+      "stop": "2026-12-23T21:26:00+00:00",
       "channel": "La Trois",
       "title": "L'arbre de Noël",
       "subtitle": "",
@@ -761,7 +715,7 @@
     },
     {
       "start": "2026-12-26T19:50:00+00:00",
-      "stop": "2026-12-26T21:38:00+00:00",
+      "stop": "2026-12-26T21:40:00+00:00",
       "channel": "Tipik",
       "title": "L'amour sans préavis",
       "subtitle": "",
@@ -993,8 +947,8 @@
       "category": "Crime"
     },
     {
-      "start": "2026-12-28T08:38:00+00:00",
-      "stop": "2026-12-28T10:20:00+00:00",
+      "start": "2026-12-28T08:37:00+00:00",
+      "stop": "2026-12-28T10:19:00+00:00",
       "channel": "Tipik",
       "title": "L'amour sans préavis",
       "subtitle": "",
@@ -1156,29 +1110,6 @@
       "category": "Romance"
     },
     {
-      "start": "2026-12-29T01:35:00+00:00",
-      "stop": "2026-12-29T03:15:00+00:00",
-      "channel": "RAI Due",
-      "title": "Natale all'improvviso",
-      "subtitle": "",
-      "directors": [
-        "Jessie Nelson"
-      ],
-      "actors": [
-        "Alan Arkin",
-        "John Goodman",
-        "Ed Helms",
-        "Diane Keaton",
-        "Jake Lacy",
-        "Anthony Mackie"
-      ],
-      "matched_actors": [
-        "Diane Keaton"
-      ],
-      "description": "Quattro generazioni della famiglia Cooper si riuniscono a Natale per passare la vigilia insieme. Una serie di visite inaspettate ed eventi improbabili stravolgeranno la serata e permetteranno loro di riscoprire i legami familiari che li uniscono e lo spirito del Natale.",
-      "category": "Comedy"
-    },
-    {
       "start": "2026-12-29T12:45:00+00:00",
       "stop": "2026-12-29T14:50:00+00:00",
       "channel": "France 3",
@@ -1245,6 +1176,224 @@
         "Angelina Jolie"
       ],
       "description": "Les Eternels, un groupe d'extraterrestres immortels et puissants vivant cachée sur Terre depuis 7000 ans et ayant participé dans l'ombre à l'histoire de l'humanité, doivent maintenant sortir de l'ombre et à combattre aux côtés des humains contre leurs ennemis pour protéger la planète dont ils sont responsables depuis des milliers d'années.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-30T04:48:00+00:00",
+      "stop": "2026-12-30T06:27:00+00:00",
+      "channel": "Action",
+      "title": "Crimes en série",
+      "subtitle": "Histoires d'amour",
+      "directors": [
+        "Patrick Dewolf"
+      ],
+      "actors": [
+        "Pascal Légitimus",
+        "Yvon Back",
+        "Clémence Boué",
+        "Christian Hecq",
+        "Pascale Arbillot",
+        "Jean-Pierre Cassel"
+      ],
+      "matched_actors": [
+        "Jean-Pierre Cassel"
+      ],
+      "description": "Une ancienne connaissance du lieutenant Pierre Denard semble s'être suicidée. Denard ne croit pas à cette hypothèse...",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-30T12:50:00+00:00",
+      "stop": "2026-12-30T14:45:00+00:00",
+      "channel": "France 2",
+      "title": "À la croisée des mondes : la boussole d'or",
+      "subtitle": "",
+      "directors": [
+        "Chris Weitz",
+        "Bill Carraro",
+        "Deborah Forte"
+      ],
+      "actors": [
+        "Nicole Kidman",
+        "Daniel Craig",
+        "Dakota Blue Richards",
+        "Sam Elliott",
+        "Ben Walker",
+        "Eva Green"
+      ],
+      "matched_actors": [
+        "Daniel Craig"
+      ],
+      "description": "Jeune orpheline, Lyra Belacqua vit à Jordan College, à l'Université d'Oxford, dans un monde parallèle au nôtre. Elle y a pour compagnon Pantalaimon, un \"daemon\" capable de prendre différentes formes animales. Après la disparition de nombreux enfants, on murmure que ceux-ci seraient enlevés par des Enfourneurs puis envoyés dans le Grand Nord pour servir à des expériences. L'organisme gouvernemental global, le Magisterium, resserre son emprise sur le peuple. Ses sombres activités l'ont poussé à faire enlever des enfants par les mystérieux Enfourneurs. Parmi les gitans, qui ont perdu beaucoup des leurs, court une rumeur : les enfants sont emmenés dans une station expérimentale quelque part dans le Nord, et on pratique sur eux d'abominables expériences... Lorsque Roger, le meilleur ami de Lyra, disparaît à son tour, la petite fille jure d'aller le chercher, jusqu'au bout du monde s'il le faut.",
+      "category": "Fantasy"
+    },
+    {
+      "start": "2026-12-30T19:42:00+00:00",
+      "stop": "2026-12-30T21:29:00+00:00",
+      "channel": "La Une",
+      "title": "Le virtuose",
+      "subtitle": "",
+      "directors": [
+        "François Girard",
+        "François Gila Girard"
+      ],
+      "actors": [
+        "Dustin Hoffman",
+        "Kathy Bates",
+        "Eddie Izzard",
+        "Debra Winger",
+        "Garrett Wareing",
+        "Joe West"
+      ],
+      "matched_actors": [
+        "Debra Winger"
+      ],
+      "description": "Stet vient de perdre sa mère. Orphelin à seulement 11 ans, il est admis à la National Boychoir, une école de musique prestigieuse. Rebelle et tourmenté, il a tôt fait de s'attirer des problèmes, et ce, d'autant plus qu'il ne trouve pas ses marques au sein de l'établissement. Ni ses professeurs ni ses camarades ne lui trouvent le moindre talent vocal.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-30T20:10:00+00:00",
+      "stop": "2026-12-30T20:45:00+00:00",
+      "channel": "France 2",
+      "title": "Lucky Luke",
+      "subtitle": "Les origines",
+      "directors": [
+        "Benjamin Rocher"
+      ],
+      "actors": [
+        "Alban Lenoir",
+        "Billie Blain",
+        "Alice Taglioni"
+      ],
+      "matched_actors": [
+        "Alice Taglioni"
+      ],
+      "description": "Pour tirer Luke du coma, Louise plonge dans les reves du cowboy et decouvre l'origine de sa legende.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-30T20:45:00+00:00",
+      "stop": "2026-12-30T21:20:00+00:00",
+      "channel": "France 2",
+      "title": "Lucky Luke",
+      "subtitle": "Marshal City",
+      "directors": [
+        "Benjamin Rocher"
+      ],
+      "actors": [
+        "Alban Lenoir",
+        "Billie Blain",
+        "Alice Taglioni"
+      ],
+      "matched_actors": [
+        "Alice Taglioni"
+      ],
+      "description": "Luke, Louise et Joe trouvent enfin Charlie... a Marshal City, la ville dont on ne ressort jamais.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-30T21:20:00+00:00",
+      "stop": "2026-12-30T21:55:00+00:00",
+      "channel": "France 2",
+      "title": "Lucky Luke",
+      "subtitle": "Le complot",
+      "directors": [
+        "Benjamin Rocher"
+      ],
+      "actors": [
+        "Alban Lenoir",
+        "Billie Blain",
+        "Alice Taglioni"
+      ],
+      "matched_actors": [
+        "Alice Taglioni"
+      ],
+      "description": "Luke, Charlie et Louise s'infiltrent en famille dans une soiree pour dejouer l'attentat de Zee",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-30T21:44:00+00:00",
+      "stop": "2026-12-31T00:18:00+00:00",
+      "channel": "Action",
+      "title": "Millenium - Les hommes qui n'aimaient pas les femmes",
+      "subtitle": "",
+      "directors": [
+        "David Fincher"
+      ],
+      "actors": [
+        "Daniel Craig",
+        "Rooney Mara",
+        "Christopher Plummer",
+        "Stellan Skarsgård",
+        "Steven Berkoff",
+        "Robin Wright"
+      ],
+      "matched_actors": [
+        "Daniel Craig"
+      ],
+      "description": "Mikael Blomkvist, un journaliste suédois, et la mystérieuse Lisbeth Salander, une jeune génie de l'informatique, enquêtent sur une disparition ayant eu lieu 40 ans plus tôt, à la demande d'un riche industriel. En recherchant Harriet, la petite fille de l'ancien entrepreneur Henrik Vanger, les deux enquêteurs vont mettre à jour les secrets de cette puissante famille. Les recherches prennent une tournure inattendue... Lisbeth Salander, jeune femme rebelle mais enquêtrice exceptionnelle, est chargée de se renseigner sur Blomkvist, ce qui va finalement la conduire à travailler avec lui. Entre la jeune femme perturbée qui se méfie de tout le monde et le journaliste tenace, un lien de confiance fragile va se nouer tandis qu'ils suivent la piste de plusieurs meurtres. Ils se retrouvent bientôt plongés au cœur des secrets et des haines familiales, des scandales financiers et des crimes les plus barbares...fr",
+      "category": "Thriller"
+    },
+    {
+      "start": "2026-12-30T21:55:00+00:00",
+      "stop": "2026-12-30T22:30:00+00:00",
+      "channel": "France 2",
+      "title": "Lucky Luke",
+      "subtitle": "Retour aux origines",
+      "directors": [
+        "Benjamin Rocher"
+      ],
+      "actors": [
+        "Alban Lenoir",
+        "Billie Blain",
+        "Alice Taglioni"
+      ],
+      "matched_actors": [
+        "Alice Taglioni"
+      ],
+      "description": "Pour proteger Lincoln des griffes de Zee, Luke doit affronter le pire fantome de son passe.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-30T22:00:00+00:00",
+      "stop": "2026-12-30T23:55:00+00:00",
+      "channel": "BBC Two",
+      "title": "Maria",
+      "subtitle": "",
+      "directors": [
+        "Pablo Larraín"
+      ],
+      "actors": [
+        "Angelina Jolie",
+        "Pierfrancesco Favino",
+        "Alba Rohrwacher",
+        "Haluk Bilginer",
+        "Kodi Smit-McPhee",
+        "Stephen Ashfield"
+      ],
+      "matched_actors": [
+        "Angelina Jolie"
+      ],
+      "description": "Maria Callas, the world's greatest opera singer, lives the last days of her life in 1970s Paris, as she confronts her identity and life.",
+      "category": "Biography"
+    },
+    {
+      "start": "2026-12-30T22:30:00+00:00",
+      "stop": "2026-12-30T23:15:00+00:00",
+      "channel": "France 2",
+      "title": "Lucky Luke",
+      "subtitle": "Lucky Luke : le making of",
+      "directors": [
+        "Benjamin Rocher"
+      ],
+      "actors": [
+        "Alban Lenoir",
+        "Billie Blain",
+        "Alice Taglioni"
+      ],
+      "matched_actors": [
+        "Alice Taglioni"
+      ],
+      "description": "Entrez dans les coulisses de la série et découvrez ce qui se cache « Sous le chapeau de Lucky Luke » à travers des images inédites du tournage en Espagne.",
       "category": "Action"
     }
   ]
