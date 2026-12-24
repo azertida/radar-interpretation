@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T16:00:20.170015+00:00",
-  "window_start": "2026-12-22",
-  "window_end": "2026-12-30",
+  "generated_at": "2026-12-24T12:30:54.709775+00:00",
+  "window_start": "2026-12-24",
+  "window_end": "2026-12-31",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -127,206 +127,11 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 56,
+  "count": 51,
   "programmes": [
     {
-      "start": "2026-12-22T23:00:00+00:00",
-      "stop": "2026-12-23T02:10:00+00:00",
-      "channel": "BBC Two",
-      "title": "The Godfather: Part II",
-      "subtitle": "",
-      "directors": [
-        "Francis Ford Coppola"
-      ],
-      "actors": [
-        "Al Pacino",
-        "Robert De Niro",
-        "Robert Duvall",
-        "Diane Keaton",
-        "Talia Shire",
-        "John Cazale"
-      ],
-      "matched_actors": [
-        "Diane Keaton"
-      ],
-      "description": "Oscar-winning sequel about the dealings of a New York Mafia family. The early life of Vito Corleone after his emigration from Sicily to the United States is contrasted with his son's swift and bloody rise to the position of Mafia don. Reassembling many of the talents who helped make The Godfather, Coppola has produced a movie of staggering magnitude and vision, and undeniably the best sequel ever made. Robert De Niro won an Oscar; the film received six Academy Awards, including Best Picture of 1974.",
-      "category": "Crime"
-    },
-    {
-      "start": "2026-12-23T12:35:00+00:00",
-      "stop": "2026-12-23T14:50:00+00:00",
-      "channel": "Arte",
-      "title": "Rio Bravo",
-      "subtitle": "",
-      "directors": [
-        "Howard Hawks"
-      ],
-      "actors": [
-        "John Wayne",
-        "Dean Martin",
-        "Ricky Nelson",
-        "Angie Dickinson",
-        "Walter Brennan",
-        "Ward Bond"
-      ],
-      "matched_actors": [
-        "John Wayne"
-      ],
-      "description": "Après un meurtre, le shériff John Grant arrête Joe Burdette et l'enferme dans une cellule en attendant l'arrivée du prévôt des États-Unis. La prison est gardée par ses deux adjoints, Dude, un alcoolique et Stumpy, un vieillard estropié. Mais dehors, Nathan Burdette, son frère, et sa bande se réunissent et attendent patiemment le moment favorable pour attaquer la prison et libérer Joe...",
-      "category": "Western"
-    },
-    {
-      "start": "2026-12-23T12:51:00+00:00",
-      "stop": "2026-12-23T15:25:00+00:00",
-      "channel": "France 2",
-      "title": "Skyfall",
-      "subtitle": "",
-      "directors": [
-        "Sam Mendes"
-      ],
-      "actors": [
-        "Daniel Craig",
-        "Javier Bardem",
-        "Judi Dench",
-        "Naomie Harris",
-        "Ralph Fiennes",
-        "Albert Finney"
-      ],
-      "matched_actors": [
-        "Daniel Craig"
-      ],
-      "description": "Le siège du MI6 est victime d'un attentat. M doit relocaliser l'Agence, mais son passé revient brusquement la hanter et son autorité est remise en cause. M n'a plus qu'un seul allié : l'agent 007, même si les récents événements ont ébranlé sa confiance et semé le doute dans son esprit. Le temps presse et le MI6 est en danger : Bond doit identifier la menace et la détruire, quel qu'en soit le coût. Une fois sa remise en forme terminée, il traque à travers le monde le criminel connu sous le nom de Silva et l'empêche d'éliminer M, à la tête des l'agence d'espionnage britanniques. Le tortionnaire éprouve beaucoup de rancoeur envers cette dernière qui l'a, un jour, alors qu'il était agent pour l'organisation anglaise, livré à l'ennemi pour sauver d'autres personnes importantes.",
-      "category": "Action"
-    },
-    {
-      "start": "2026-12-23T19:39:00+00:00",
-      "stop": "2026-12-23T21:26:00+00:00",
-      "channel": "La Trois",
-      "title": "L'arbre de Noël",
-      "subtitle": "",
-      "directors": [
-        "Terence Young"
-      ],
-      "actors": [
-        "William Holden",
-        "Virna Lisi",
-        "Brook Fuller",
-        "Bourvil",
-        "Madeleine Damien",
-        "Frederick Ledebur"
-      ],
-      "matched_actors": [
-        "Virna Lisi"
-      ],
-      "description": "Comme chaque année, depuis qu'il a perdu sa mère, Pascal revient à Paris pour passer les vacances avec son père Laurent. Ils partent en Corse, et au cours d'une promenade en mer, un avion explose au dessus de leur embarcation et une bombe retenue par un parachute tombe lentement dans l'eau. Laurent qui était en plongée n'a rien vu. Il décide de ramener Pascal à Paris pour lui faire subir des examens médicaux qui s'avèrent négatifs. Quelques jours plus tard, Pascal revient d'une promenade avec une marque bleuâtre à la tempe.",
-      "category": "Drama"
-    },
-    {
-      "start": "2026-12-23T20:10:00+00:00",
-      "stop": "2026-12-23T20:40:00+00:00",
-      "channel": "France 2",
-      "title": "Lucky Luke",
-      "subtitle": "Le solitaire",
-      "directors": [
-        "Benjamin Rocher"
-      ],
-      "actors": [
-        "Alban Lenoir",
-        "Billie Blain",
-        "Alice Taglioni"
-      ],
-      "matched_actors": [
-        "Alice Taglioni"
-      ],
-      "description": "Lucky Luke fait la rencontre de Louise, jeune fille intrepide qui l'accuse d'avoir enleve sa mere.",
-      "category": "Action"
-    },
-    {
-      "start": "2026-12-23T20:40:00+00:00",
-      "stop": "2026-12-23T21:15:00+00:00",
-      "channel": "France 2",
-      "title": "Lucky Luke",
-      "subtitle": "Sur les traces de Charlie",
-      "directors": [
-        "Benjamin Rocher"
-      ],
-      "actors": [
-        "Alban Lenoir",
-        "Billie Blain",
-        "Alice Taglioni"
-      ],
-      "matched_actors": [
-        "Alice Taglioni"
-      ],
-      "description": "Afin d'acceder a un temoin, Luke et Louise se tournent vers un allie inattendu : Billy the Kid.",
-      "category": "Action"
-    },
-    {
-      "start": "2026-12-23T21:15:00+00:00",
-      "stop": "2026-12-23T21:50:00+00:00",
-      "channel": "France 2",
-      "title": "Lucky Luke",
-      "subtitle": "L'amnésique",
-      "directors": [
-        "Benjamin Rocher"
-      ],
-      "actors": [
-        "Alban Lenoir",
-        "Billie Blain",
-        "Alice Taglioni"
-      ],
-      "matched_actors": [
-        "Alice Taglioni"
-      ],
-      "description": "Luke et Louise trouvent enfin la derniere personne a avoir vu Charlie vivante : Joe Dalton.",
-      "category": "Action"
-    },
-    {
-      "start": "2026-12-23T21:50:00+00:00",
-      "stop": "2026-12-23T22:30:00+00:00",
-      "channel": "France 2",
-      "title": "Lucky Luke",
-      "subtitle": "La fièvre de l'or",
-      "directors": [
-        "Benjamin Rocher"
-      ],
-      "actors": [
-        "Alban Lenoir",
-        "Billie Blain",
-        "Alice Taglioni"
-      ],
-      "matched_actors": [
-        "Alice Taglioni"
-      ],
-      "description": "Luke, Joe et Louise cherchent Charlie dans le labyrinthe d'une mine d'or plus si abandonnee.",
-      "category": "Action"
-    },
-    {
-      "start": "2026-12-23T21:55:00+00:00",
-      "stop": "2026-12-23T22:55:00+00:00",
-      "channel": "Arte",
-      "title": "Blake Edwards et Julie Andrews, une vie en cinémascope",
-      "subtitle": "",
-      "directors": [
-        "Danny Gold"
-      ],
-      "actors": [
-        "Blake Edwards",
-        "Julie Andrews",
-        "Jennifer Edwards",
-        "Geoffrey Edwards",
-        "Bo Derek",
-        "Lesley Ann Warren"
-      ],
-      "matched_actors": [
-        "Julie Andrews"
-      ],
-      "description": "Entre mélodie du bonheur et affres créatrices, Julie Andrews (alias Mary Poppins), qui fut sa compagne pendant quarante ans, évoque sa vie avec le cinéaste Blake Edwards et se replonge dans sa filmographie éclectique.",
-      "category": "Culture"
-    },
-    {
-      "start": "2026-12-23T23:30:00+00:00",
-      "stop": "2026-12-24T02:00:00+00:00",
+      "start": "2026-12-24T00:35:00+00:00",
+      "stop": "2026-12-24T03:05:00+00:00",
       "channel": "BBC Two",
       "title": "The Godfather, Part III",
       "subtitle": "",
@@ -485,7 +290,7 @@
       "category": "Romance"
     },
     {
-      "start": "2026-12-24T14:27:00+00:00",
+      "start": "2026-12-24T14:28:00+00:00",
       "stop": "2026-12-24T16:28:00+00:00",
       "channel": "TF1",
       "title": "Spider-Man 2",
@@ -506,29 +311,6 @@
       ],
       "description": "Pour se consacrer pleinement à son rôle de super-héros, Peter Parker a préféré renoncer à l'amour de Mary-Jane, deux ans plus tôt. Mais le jeune homme, malgré le poids de ses responsabilités, ne parvient pas à oublier son grand amour. Malheureux, ses états d'âme commencent à avoir un effet négatif sur ses pouvoirs. C'est alors que surgit un nouvel ennemi pour Spider-Man, le terrible Dr Otto Octavius. Celui-ci travaille sur la fusion qu'il croit pouvoir contrôler. Mais une démonstration de ses recherches tourne mal, et le docteur se voit doter de 4 membres mécaniques supplémentaires greffés sur sa colonne vertébrale et qui prennent le contrôle de son esprit...",
       "category": "Adventure"
-    },
-    {
-      "start": "2026-12-24T20:10:00+00:00",
-      "stop": "2026-12-24T21:40:00+00:00",
-      "channel": "France 3",
-      "title": "Alex Hugo",
-      "subtitle": "La fin des temps",
-      "directors": [
-        "Olivier Langlois"
-      ],
-      "actors": [
-        "Samuel Le Bihan",
-        "Lionnel Astier",
-        "Caroline Baehr",
-        "Louise Szpindel",
-        "Mikaël Fitoussi",
-        "Lionel Astier"
-      ],
-      "matched_actors": [
-        "Lionnel Astier"
-      ],
-      "description": "Tandis que le cadavre d'un homme est recraché par les eaux d'un torrent, une adolescente sans identité se réfugie dans le chalet d'Alex. Muette, apeurée, elle semble découvrir le monde et la technologie pour la première fois. Est-elle parvenue à s'échapper d'une longue séquestration ? Ou vivait-elle à l'écart de tous, quelque part dans la montagne? En tout cas, le danger rôde : une \"ombre\" semble bien décidée à la récupérer. Alex la prend sous son aile et se lance dans une double enquête. Une recherche de vérité qui va le plonger au coeur de l'univers parfois inquiétant des survivalistes.",
-      "category": "Crime"
     },
     {
       "start": "2026-12-24T20:55:00+00:00",
@@ -552,29 +334,6 @@
       ],
       "description": "Amies et complices depuis toujours, Liv et Emma partagent aussi le même désir depuis leur plus tendre enfance : un mariage de rêve à l'Hôtel Plaza, qu'elles ont imaginé dans les moindres détails. Toutes deux fiancées, elles sont sur le point de réaliser leur rêve, mais suite à une erreur administrative, les deux mariages sont prévus le même jour. L'une des deux va devoir renoncer et céder sa place à son amie... Aujourd'hui, elles ont 26 ans et sont sur le point de réaliser ce rêve à quelques semaines d'intervalle : elles ne pouvaient espérer mieux. Mais c'est le drame quand, à la suite d'une erreur administrative, les deux cérémonies se retrouvent programmées le même jour. L'une des deux amies va devoir renoncer au mariage idéal...",
       "category": "Comedy"
-    },
-    {
-      "start": "2026-12-24T21:40:00+00:00",
-      "stop": "2026-12-24T23:10:00+00:00",
-      "channel": "France 3",
-      "title": "Alex Hugo",
-      "subtitle": "Les amants du levant",
-      "directors": [
-        "Olivier Langlois"
-      ],
-      "actors": [
-        "Samuel Le Bihan",
-        "Lionnel Astier",
-        "Caroline Baehr",
-        "Louise Szpindel",
-        "Mikaël Fitoussi",
-        "Marilyne Canto"
-      ],
-      "matched_actors": [
-        "Lionnel Astier"
-      ],
-      "description": "Alex Hugo découvre les cadavres d'Isabelle et d'Antoine Lefort dans un refuge de haute montagne. Celui-ci a décidé de mourir avec cette femme atteinte d'une maladie incurable. Dans sa lettre d'adieu, le couple demande à être incinéré. Les cendres devront être répandues au sommet de la montagne, au soleil levant. Tout le village est bouleversé par cette histoire d'amour tragique. Mais Alex est convaincu que quelqu'un a voulu se débarrasser des Lefort et comptait sur la crémation pour effacer les traces.",
-      "category": "Crime"
     },
     {
       "start": "2026-12-25T11:15:00+00:00",
@@ -715,7 +474,7 @@
     },
     {
       "start": "2026-12-26T19:50:00+00:00",
-      "stop": "2026-12-26T21:40:00+00:00",
+      "stop": "2026-12-26T21:39:00+00:00",
       "channel": "Tipik",
       "title": "L'amour sans préavis",
       "subtitle": "",
@@ -878,7 +637,7 @@
     },
     {
       "start": "2026-12-27T19:35:00+00:00",
-      "stop": "2026-12-27T22:10:00+00:00",
+      "stop": "2026-12-27T22:05:00+00:00",
       "channel": "VTM 4",
       "title": "Forrest Gump",
       "subtitle": "",
@@ -1227,7 +986,7 @@
       "category": "Fantasy"
     },
     {
-      "start": "2026-12-30T19:42:00+00:00",
+      "start": "2026-12-30T19:41:00+00:00",
       "stop": "2026-12-30T21:29:00+00:00",
       "channel": "La Une",
       "title": "Le virtuose",
@@ -1395,6 +1154,140 @@
       ],
       "description": "Entrez dans les coulisses de la série et découvrez ce qui se cache « Sous le chapeau de Lucky Luke » à travers des images inédites du tournage en Espagne.",
       "category": "Action"
+    },
+    {
+      "start": "2026-12-30T22:30:00+00:00",
+      "stop": "2026-12-31T00:20:00+00:00",
+      "channel": "RAI Due",
+      "title": "Big Eyes",
+      "subtitle": "",
+      "directors": [
+        "Tim Burton"
+      ],
+      "actors": [
+        "Amy Adams",
+        "Christoph Waltz",
+        "Danny Huston",
+        "Krysten Ritter",
+        "Jason Schwartzman",
+        "Terence Stamp"
+      ],
+      "matched_actors": [
+        "Amy Adams"
+      ],
+      "description": "L'ascensione fenomenale della pittrice e artista Margaret Keane, la cui opera è caratterizzata da personaggi dagli occhi molto grandi. Negli anni '60 la donna si è impegnata in un braccio di ferro giuridico con suo marito, a cui aveva inizialmente permesso di attribuirsi la paternità dei suoi lavori per ragioni di marketing. I due finirono con il divorziare, arrivando ad una battaglia legale senza precedenti: un duello a colpi di pennello per ristabilire la giusta paternità delle opere.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-31T15:40:00+00:00",
+      "stop": "2026-12-31T17:15:00+00:00",
+      "channel": "BBC One",
+      "title": "How to Train Your Dragon: The Hidden World",
+      "subtitle": "",
+      "directors": [
+        "Dean DeBlois"
+      ],
+      "actors": [
+        "Craig Ferguson",
+        "Kristen Wiig"
+      ],
+      "matched_actors": [
+        "Kristen Wiig"
+      ],
+      "description": "The third movie in this trilogy shows Hiccup presiding over the village as a chief alongside Astrid and Toothless leading the dragons. However, a grave threat looms heavy over their land. Additionally, when a female Night Fury appears, the strength of their relationship is tested like never before.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-31T19:14:00+00:00",
+      "stop": "2026-12-31T21:00:00+00:00",
+      "channel": "Tipik",
+      "title": "Mars Attacks",
+      "subtitle": "",
+      "directors": [
+        "Tim Burton"
+      ],
+      "actors": [
+        "Jack Nicholson",
+        "Glenn Close",
+        "Annette Bening",
+        "Pierce Brosnan",
+        "Martin Short",
+        "Sarah Jessica Parker"
+      ],
+      "matched_actors": [
+        "Pierce Brosnan"
+      ],
+      "description": "Incroyable mais vrai : les extraterrestres existent ! Ils viennent à la rencontre des êtres humains, prêts à poser leurs soucoupes sur la Terre. Face à cette découverte, l'Amérique est en ébullition. Mais les apparences sont trompeuses, ces êtres venus de l'espace nourrissent des intentions qui sont loin d'être louables : ils comptent s'approprier la Terre et éliminer tous les terriens. Tout comme Art Land, un ambitieux promoteur de Las Vegas, qui voit là la possibilité d'un fructueux coup de publicité, et sa femme, une ancienne alcoolique, fervente adepte du New Age, qui prépare dans la plus pure tradition ésotérique l'union cosmique entre les peuples de toutes les galaxies. Tout un programme ! Mais les affreux jojos venus d'ailleurs sont-ils aussi cordiaux et désintéressés que tout ce petit monde veut bien le prétendre ?",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-31T19:55:00+00:00",
+      "stop": "2026-12-31T21:50:00+00:00",
+      "channel": "Arte",
+      "title": "Les cavaliers",
+      "subtitle": "",
+      "directors": [
+        "John Ford"
+      ],
+      "actors": [
+        "William Holden",
+        "John Wayne",
+        "Constance Towers",
+        "Althea Gibson",
+        "Hoot Gibson",
+        "Anna Lee"
+      ],
+      "matched_actors": [
+        "John Wayne"
+      ],
+      "description": "Pendant la guerre de Sécession, le colonel nordiste John Marlowe est chargé d'ouvrir la route du Sud. Son plan consiste à atteindre la ville de ravitaillement du camp adverse, Newton Station, de saborder la voie ferrée et de brûler armes et vivres. Le colonel mise sur un atout principal : la rapidité. Mais il se voit affecter un médecin, le major Kendall, qui va le ralentir dans sa mission. En constante opposition, les deux hommes se surveillent et se haïssent au grand jour. Une prisonnière sudiste, Hannah Hunter, détourne l'attention des duellistes...",
+      "category": "Western"
+    },
+    {
+      "start": "2026-12-31T20:10:00+00:00",
+      "stop": "2026-12-31T21:40:00+00:00",
+      "channel": "France 3",
+      "title": "Alex Hugo",
+      "subtitle": "Seuls au monde",
+      "directors": [
+        "Olivier Langlois"
+      ],
+      "actors": [
+        "Samuel Le Bihan",
+        "Lionnel Astier",
+        "Caroline Baehr",
+        "Louise Szpindel",
+        "Mikaël Fitoussi",
+        "Lionel Astier"
+      ],
+      "matched_actors": [
+        "Lionnel Astier"
+      ],
+      "description": "Dans le contrebas d'une route, Alex Hugo découvre une voiture accidentée. A quelques mètres de là, la conductrice, morte. Il s'agit du docteur Myriam Ferrand.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-31T21:40:00+00:00",
+      "stop": "2026-12-31T23:15:00+00:00",
+      "channel": "France 3",
+      "title": "Alex Hugo",
+      "subtitle": "La fin des temps",
+      "directors": [
+        "Olivier Langlois"
+      ],
+      "actors": [
+        "Samuel Le Bihan",
+        "Lionnel Astier",
+        "Caroline Baehr",
+        "Louise Szpindel",
+        "Mikaël Fitoussi",
+        "Lionel Astier"
+      ],
+      "matched_actors": [
+        "Lionnel Astier"
+      ],
+      "description": "Tandis que le cadavre d'un homme est recraché par les eaux d'un torrent, une adolescente sans identité se réfugie dans le chalet d'Alex. Muette, apeurée, elle semble découvrir le monde et la technologie pour la première fois. Est-elle parvenue à s'échapper d'une longue séquestration ? Ou vivait-elle à l'écart de tous, quelque part dans la montagne? En tout cas, le danger rôde : une \"ombre\" semble bien décidée à la récupérer. Alex la prend sous son aile et se lance dans une double enquête. Une recherche de vérité qui va le plonger au coeur de l'univers parfois inquiétant des survivalistes.",
+      "category": "Crime"
     }
   ]
 }
