@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:30:54.709775+00:00",
+  "generated_at": "2026-12-24T15:56:40.559599+00:00",
   "window_start": "2026-12-24",
   "window_end": "2026-12-31",
   "source": "Pickx via iptv-org/epg",
@@ -290,7 +290,7 @@
       "category": "Romance"
     },
     {
-      "start": "2026-12-24T14:28:00+00:00",
+      "start": "2026-12-24T14:29:00+00:00",
       "stop": "2026-12-24T16:28:00+00:00",
       "channel": "TF1",
       "title": "Spider-Man 2",
@@ -313,7 +313,7 @@
       "category": "Adventure"
     },
     {
-      "start": "2026-12-24T20:55:00+00:00",
+      "start": "2026-12-24T20:58:00+00:00",
       "stop": "2026-12-24T22:25:00+00:00",
       "channel": "AB3",
       "title": "Meilleures ennemies",
@@ -1248,29 +1248,6 @@
       "stop": "2026-12-31T21:40:00+00:00",
       "channel": "France 3",
       "title": "Alex Hugo",
-      "subtitle": "Seuls au monde",
-      "directors": [
-        "Olivier Langlois"
-      ],
-      "actors": [
-        "Samuel Le Bihan",
-        "Lionnel Astier",
-        "Caroline Baehr",
-        "Louise Szpindel",
-        "Mikaël Fitoussi",
-        "Lionel Astier"
-      ],
-      "matched_actors": [
-        "Lionnel Astier"
-      ],
-      "description": "Dans le contrebas d'une route, Alex Hugo découvre une voiture accidentée. A quelques mètres de là, la conductrice, morte. Il s'agit du docteur Myriam Ferrand.",
-      "category": "Crime"
-    },
-    {
-      "start": "2026-12-31T21:40:00+00:00",
-      "stop": "2026-12-31T23:15:00+00:00",
-      "channel": "France 3",
-      "title": "Alex Hugo",
       "subtitle": "La fin des temps",
       "directors": [
         "Olivier Langlois"
@@ -1287,6 +1264,29 @@
         "Lionnel Astier"
       ],
       "description": "Tandis que le cadavre d'un homme est recraché par les eaux d'un torrent, une adolescente sans identité se réfugie dans le chalet d'Alex. Muette, apeurée, elle semble découvrir le monde et la technologie pour la première fois. Est-elle parvenue à s'échapper d'une longue séquestration ? Ou vivait-elle à l'écart de tous, quelque part dans la montagne? En tout cas, le danger rôde : une \"ombre\" semble bien décidée à la récupérer. Alex la prend sous son aile et se lance dans une double enquête. Une recherche de vérité qui va le plonger au coeur de l'univers parfois inquiétant des survivalistes.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-31T21:40:00+00:00",
+      "stop": "2026-12-31T23:15:00+00:00",
+      "channel": "France 3",
+      "title": "Alex Hugo",
+      "subtitle": "Les amants du levant",
+      "directors": [
+        "Olivier Langlois"
+      ],
+      "actors": [
+        "Samuel Le Bihan",
+        "Lionnel Astier",
+        "Caroline Baehr",
+        "Louise Szpindel",
+        "Mikaël Fitoussi",
+        "Marilyne Canto"
+      ],
+      "matched_actors": [
+        "Lionnel Astier"
+      ],
+      "description": "Alex Hugo découvre les cadavres d'Isabelle et d'Antoine Lefort dans un refuge de haute montagne. Celui-ci a décidé de mourir avec cette femme atteinte d'une maladie incurable. Dans sa lettre d'adieu, le couple demande à être incinéré. Les cendres devront être répandues au sommet de la montagne, au soleil levant. Tout le village est bouleversé par cette histoire d'amour tragique. Mais Alex est convaincu que quelqu'un a voulu se débarrasser des Lefort et comptait sur la crémation pour effacer les traces.",
       "category": "Crime"
     }
   ]
