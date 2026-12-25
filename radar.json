@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T15:56:40.559599+00:00",
-  "window_start": "2026-12-24",
-  "window_end": "2026-12-31",
+  "generated_at": "2026-12-25T12:16:41.783592+00:00",
+  "window_start": "2026-12-25",
+  "window_end": "2027-01-01",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -127,214 +127,8 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 51,
+  "count": 49,
   "programmes": [
-    {
-      "start": "2026-12-24T00:35:00+00:00",
-      "stop": "2026-12-24T03:05:00+00:00",
-      "channel": "BBC Two",
-      "title": "The Godfather, Part III",
-      "subtitle": "",
-      "directors": [
-        "Francis Ford Coppola"
-      ],
-      "actors": [
-        "Al Pacino",
-        "Diane Keaton",
-        "Talia Shire",
-        "Andy Garcia",
-        "Eli Wallach",
-        "Joe Mantegna"
-      ],
-      "matched_actors": [
-        "Diane Keaton"
-      ],
-      "description": "Michael Corleone worries about his empire and his offspring in the third installment of this powerful drama.",
-      "category": "Crime"
-    },
-    {
-      "start": "2026-12-24T00:40:00+00:00",
-      "stop": "2026-12-24T02:25:00+00:00",
-      "channel": "Arte",
-      "title": "L'amant double",
-      "subtitle": "",
-      "directors": [
-        "François Ozon"
-      ],
-      "actors": [
-        "Marine Vacth",
-        "Jérémie Renier",
-        "Jacqueline Bisset",
-        "Myriam Boyer",
-        "Dominique Reymond",
-        "Fanny Sage"
-      ],
-      "matched_actors": [
-        "Jacqueline Bisset"
-      ],
-      "description": "Jeune femme fragile souffrant de dépression, Chloé ne tarde pas à tomber amoureuse de Paul, son psychothérapeute. Après s'être fréquentés pendant quelques mois, les deux amants décident d'emménager ensemble. Troublée par le comportement de son compagnon, Chloé se rend compte qu'il occulte délibérément certains passages de sa vie et constate un changement d'attitude à son égard à mesure qu'elle enquête sur son passé.",
-      "category": "Thriller"
-    },
-    {
-      "start": "2026-12-24T04:19:00+00:00",
-      "stop": "2026-12-24T07:04:00+00:00",
-      "channel": "Action",
-      "title": "Crimes en série",
-      "subtitle": "Histoires d'amour",
-      "directors": [
-        "Patrick Dewolf"
-      ],
-      "actors": [
-        "Pascal Légitimus",
-        "Yvon Back",
-        "Clémence Boué",
-        "Christian Hecq",
-        "Pascale Arbillot",
-        "Jean-Pierre Cassel"
-      ],
-      "matched_actors": [
-        "Jean-Pierre Cassel"
-      ],
-      "description": "Une ancienne connaissance du lieutenant Pierre Denard semble s'être suicidée. Denard ne croit pas à cette hypothèse...",
-      "category": "Crime"
-    },
-    {
-      "start": "2026-12-24T05:15:00+00:00",
-      "stop": "2026-12-24T06:05:00+00:00",
-      "channel": "RAI Due",
-      "title": "La grande vallata",
-      "subtitle": "Il buon ladrone",
-      "directors": [],
-      "actors": [
-        "Richard Long",
-        "Peter Breck",
-        "Lee Majors",
-        "Russell Johnson",
-        "Charles Grodin",
-        "Flip Mark"
-      ],
-      "matched_actors": [
-        "Charles Grodin"
-      ],
-      "description": "Nick e Heath riportano in città due fuorilegge che hanno ferito Jarrod durante una rapina, ma i loro concittadini, invece di condannarli, li considerano come benefattori. Episodio 76",
-      "category": "Western"
-    },
-    {
-      "start": "2026-12-24T08:50:00+00:00",
-      "stop": "2026-12-24T11:55:00+00:00",
-      "channel": "BBC Two",
-      "title": "The Greatest Story Ever Told",
-      "subtitle": "",
-      "directors": [
-        "George Stevens"
-      ],
-      "actors": [
-        "Max von Sydow",
-        "Telly Savalas",
-        "Jose Ferrer",
-        "David McCallum",
-        "John Wayne",
-        "Robert Blake"
-      ],
-      "matched_actors": [
-        "John Wayne"
-      ],
-      "description": "Sweeping cinematic retelling of the life of Jesus Christ. From his lowly but venerated birth through his adult years roving the Holy Land, Jesus attracts admirers and enemies unlike any man before. Major aspects of Christ's life are touched upon, including the execution of all the newborn males in Egypt by King Herod; Christ's baptism by John the Baptist; and the betrayal by Judas after the Last Supper that eventually leads to Christ's crucifixion and miraculous return.",
-      "category": "Drama"
-    },
-    {
-      "start": "2026-12-24T12:51:00+00:00",
-      "stop": "2026-12-24T15:25:00+00:00",
-      "channel": "France 2",
-      "title": "007 Spectre",
-      "subtitle": "",
-      "directors": [
-        "Sam Mendes"
-      ],
-      "actors": [
-        "Daniel Craig",
-        "Christoph Waltz",
-        "Léa Seydoux",
-        "Ralph Fiennes",
-        "Monica Bellucci",
-        "Ben Whishaw"
-      ],
-      "matched_actors": [
-        "Daniel Craig",
-        "Léa Seydoux"
-      ],
-      "description": "Un message cryptique venu tout droit de son passé pousse l'agent 007 à enquêter sur une sinistre organisation criminelle baptisée Spectre. Pendant ce temps, à Londres, le nouveau M doit affronter une tempête politique pour que le programme 00 soit maintenu. De Mexico à Rome, Bond poursuit sa mission et tente de localiser Madeleine Swann, la fille de Mr White, qui pourrait bien détenir le moyen de détruire Spectre. Il y découvre que ce groupe représente un grave danger pour le sort de l'humanité. Il s'alliera donc avec la fille d'un ancien membre qui avait quitté la confrérie en raison de ses pratiques abominables et tentera de la démanteler avant que leur plan pervers soit mis à exécution.",
-      "category": "Action"
-    },
-    {
-      "start": "2026-12-24T12:55:00+00:00",
-      "stop": "2026-12-24T14:45:00+00:00",
-      "channel": "France 3",
-      "title": "Les tribulations d'un Chinois en Chine",
-      "subtitle": "",
-      "directors": [
-        "Philippe de Broca"
-      ],
-      "actors": [
-        "Jean-Paul Belmondo",
-        "Ursula Andress",
-        "Valery Inkijinoff",
-        "Jess Hahn",
-        "Jean Rochefort",
-        "Paul Preboist"
-      ],
-      "matched_actors": [
-        "Jean-Paul Belmondo"
-      ],
-      "description": "Arthur, jeune milliardaire blasé, semble s'ennuyer, mais se retrouve ruiné sur un coup du destin. Son précepteur lui conseille de prendre une assurance vie au profit de sa fiancée et de lui même. Arthur va être victime de nombreuses tentatives de meurtre, et en oublie sa déprime.",
-      "category": "Romance"
-    },
-    {
-      "start": "2026-12-24T14:29:00+00:00",
-      "stop": "2026-12-24T16:28:00+00:00",
-      "channel": "TF1",
-      "title": "Spider-Man 2",
-      "subtitle": "",
-      "directors": [
-        "Sam Raimi"
-      ],
-      "actors": [
-        "Tobey Maguire",
-        "Kirsten Dunst",
-        "James Franco",
-        "Alfred Molina",
-        "Rosemary Harris",
-        "J.K. Simmons"
-      ],
-      "matched_actors": [
-        "Alfred Molina"
-      ],
-      "description": "Pour se consacrer pleinement à son rôle de super-héros, Peter Parker a préféré renoncer à l'amour de Mary-Jane, deux ans plus tôt. Mais le jeune homme, malgré le poids de ses responsabilités, ne parvient pas à oublier son grand amour. Malheureux, ses états d'âme commencent à avoir un effet négatif sur ses pouvoirs. C'est alors que surgit un nouvel ennemi pour Spider-Man, le terrible Dr Otto Octavius. Celui-ci travaille sur la fusion qu'il croit pouvoir contrôler. Mais une démonstration de ses recherches tourne mal, et le docteur se voit doter de 4 membres mécaniques supplémentaires greffés sur sa colonne vertébrale et qui prennent le contrôle de son esprit...",
-      "category": "Adventure"
-    },
-    {
-      "start": "2026-12-24T20:58:00+00:00",
-      "stop": "2026-12-24T22:25:00+00:00",
-      "channel": "AB3",
-      "title": "Meilleures ennemies",
-      "subtitle": "",
-      "directors": [
-        "Gary Winick"
-      ],
-      "actors": [
-        "Kate Hudson",
-        "Anne Hathaway",
-        "Bryan Greenberg",
-        "Chris Pratt",
-        "Steve Howey",
-        "Michael Arden"
-      ],
-      "matched_actors": [
-        "Anne Hathaway"
-      ],
-      "description": "Amies et complices depuis toujours, Liv et Emma partagent aussi le même désir depuis leur plus tendre enfance : un mariage de rêve à l'Hôtel Plaza, qu'elles ont imaginé dans les moindres détails. Toutes deux fiancées, elles sont sur le point de réaliser leur rêve, mais suite à une erreur administrative, les deux mariages sont prévus le même jour. L'une des deux va devoir renoncer et céder sa place à son amie... Aujourd'hui, elles ont 26 ans et sont sur le point de réaliser ce rêve à quelques semaines d'intervalle : elles ne pouvaient espérer mieux. Mais c'est le drame quand, à la suite d'une erreur administrative, les deux cérémonies se retrouvent programmées le même jour. L'une des deux amies va devoir renoncer au mariage idéal...",
-      "category": "Comedy"
-    },
     {
       "start": "2026-12-25T11:15:00+00:00",
       "stop": "2026-12-25T11:45:00+00:00",
@@ -845,6 +639,29 @@
       "category": "Comedy"
     },
     {
+      "start": "2026-12-28T21:55:00+00:00",
+      "stop": "2026-12-28T22:55:00+00:00",
+      "channel": "Arte",
+      "title": "Blake Edwards et Julie Andrews, une vie en cinémascope",
+      "subtitle": "",
+      "directors": [
+        "Danny Gold"
+      ],
+      "actors": [
+        "Blake Edwards",
+        "Julie Andrews",
+        "Jennifer Edwards",
+        "Geoffrey Edwards",
+        "Bo Derek",
+        "Lesley Ann Warren"
+      ],
+      "matched_actors": [
+        "Julie Andrews"
+      ],
+      "description": "Entre mélodie du bonheur et affres créatrices, Julie Andrews (alias Mary Poppins), qui fut sa compagne pendant quarante ans, évoque sa vie avec le cinéaste Blake Edwards et se replonge dans sa filmographie éclectique.",
+      "category": "Culture"
+    },
+    {
       "start": "2026-12-28T22:10:00+00:00",
       "stop": "2026-12-28T23:55:00+00:00",
       "channel": "RAI Uno",
@@ -1132,7 +949,7 @@
       "matched_actors": [
         "Angelina Jolie"
       ],
-      "description": "Maria Callas, the world's greatest opera singer, lives the last days of her life in 1970s Paris, as she confronts her identity and life.",
+      "description": "The tumultuous and tragic story of the life of the world's greatest opera diva, Maria Callas, relived and reimagined during her final days in 1970s Paris.",
       "category": "Biography"
     },
     {
@@ -1288,6 +1105,143 @@
       ],
       "description": "Alex Hugo découvre les cadavres d'Isabelle et d'Antoine Lefort dans un refuge de haute montagne. Celui-ci a décidé de mourir avec cette femme atteinte d'une maladie incurable. Dans sa lettre d'adieu, le couple demande à être incinéré. Les cendres devront être répandues au sommet de la montagne, au soleil levant. Tout le village est bouleversé par cette histoire d'amour tragique. Mais Alex est convaincu que quelqu'un a voulu se débarrasser des Lefort et comptait sur la crémation pour effacer les traces.",
       "category": "Crime"
+    },
+    {
+      "start": "2027-01-01T04:13:00+00:00",
+      "stop": "2027-01-01T06:05:00+00:00",
+      "channel": "Action",
+      "title": "Crimes en série",
+      "subtitle": "Histoires d'amour",
+      "directors": [
+        "Patrick Dewolf"
+      ],
+      "actors": [
+        "Pascal Légitimus",
+        "Yvon Back",
+        "Clémence Boué",
+        "Christian Hecq",
+        "Pascale Arbillot",
+        "Jean-Pierre Cassel"
+      ],
+      "matched_actors": [
+        "Jean-Pierre Cassel"
+      ],
+      "description": "Une ancienne connaissance du lieutenant Pierre Denard semble s'être suicidée. Denard ne croit pas à cette hypothèse...",
+      "category": "Crime"
+    },
+    {
+      "start": "2027-01-01T16:50:00+00:00",
+      "stop": "2027-01-01T19:00:00+00:00",
+      "channel": "BBC Two",
+      "title": "North by Northwest",
+      "subtitle": "",
+      "directors": [
+        "Alfred Hitchcock"
+      ],
+      "actors": [
+        "Cary Grant",
+        "Eva Marie Saint",
+        "James Mason",
+        "Jessie Royce Landis",
+        "Philip Ober",
+        "Martin Landau"
+      ],
+      "matched_actors": [
+        "Cary Grant"
+      ],
+      "description": "Advertising man Roger Thornhill is mistaken for a spy, triggering a deadly cross-country chase. Famous for a wild plane attack and a harrowing chase across the faces of Mount Rushmore, this is quintessential Hitchcock.",
+      "category": "Thriller"
+    },
+    {
+      "start": "2027-01-01T19:41:00+00:00",
+      "stop": "2027-01-01T21:39:00+00:00",
+      "channel": "La Une",
+      "title": "Le corniaud",
+      "subtitle": "",
+      "directors": [
+        "Gérard Oury"
+      ],
+      "actors": [
+        "Louis de Funès",
+        "Bourvil",
+        "Venantino Venantini",
+        "Beba Loncar",
+        "Daniela Rocca",
+        "Lando Buzzanca"
+      ],
+      "matched_actors": [
+        "Louis de Funès"
+      ],
+      "description": "Antoine Maréchal, un modeste représentant de commerce, s'apprête à partir en vacances en Italie au volant de sa 2CV lorsqu'une voiture le percute. Le deuxième conducteur n'est autre que Léopold Saroyan, un puissant homme d'affaires au mauvais caractère. Pour dédommager Antoine et lui permettre de partir en vacances, il lui propose de rapatrier la Cadillac d'un ami américain de Naples à Bordeaux, à ses frais... Celui‐ci lui offre un billet d'avion pour Naples et le charge de récupérer une Cadillac pour le compte de riches clients américains. Ébloui, Antoine accepte, sans se douter un seul instant que la superbe voiture qu'il conduit dissimule une véritable fortune illégale. Un pactole que certains aimeraient beaucoup récupérer pour bénéficier d'une retraite dorée...",
+      "category": "Comedy"
+    },
+    {
+      "start": "2027-01-01T21:20:00+00:00",
+      "stop": "2027-01-01T23:08:00+00:00",
+      "channel": "Tipik",
+      "title": "Mars Attacks",
+      "subtitle": "",
+      "directors": [
+        "Tim Burton"
+      ],
+      "actors": [
+        "Jack Nicholson",
+        "Glenn Close",
+        "Annette Bening",
+        "Pierce Brosnan",
+        "Martin Short",
+        "Sarah Jessica Parker"
+      ],
+      "matched_actors": [
+        "Pierce Brosnan"
+      ],
+      "description": "Incroyable mais vrai : les extraterrestres existent ! Ils viennent à la rencontre des êtres humains, prêts à poser leurs soucoupes sur la Terre. Face à cette découverte, l'Amérique est en ébullition. Mais les apparences sont trompeuses, ces êtres venus de l'espace nourrissent des intentions qui sont loin d'être louables : ils comptent s'approprier la Terre et éliminer tous les terriens. Tout comme Art Land, un ambitieux promoteur de Las Vegas, qui voit là la possibilité d'un fructueux coup de publicité, et sa femme, une ancienne alcoolique, fervente adepte du New Age, qui prépare dans la plus pure tradition ésotérique l'union cosmique entre les peuples de toutes les galaxies. Tout un programme ! Mais les affreux jojos venus d'ailleurs sont-ils aussi cordiaux et désintéressés que tout ce petit monde veut bien le prétendre ?",
+      "category": "Comedy"
+    },
+    {
+      "start": "2027-01-01T21:30:00+00:00",
+      "stop": "2027-01-01T22:30:00+00:00",
+      "channel": "BBC One",
+      "title": "Doctor Foster",
+      "subtitle": "Episode 1",
+      "directors": [],
+      "actors": [
+        "Suranne Jones",
+        "Bertie Carvel",
+        "Sian Brooke",
+        "Jodie Comer",
+        "Adam James",
+        "Victoria Hamilton"
+      ],
+      "matched_actors": [
+        "Suranne Jones",
+        "Jodie Comer"
+      ],
+      "description": "Suranne Jones stars in this character-driven drama, full of tense, complex storytelling and moral conundrums. Trusted GP Gemma Foster sees her charmed life explode when she suspects her husband of an affair. As she uncovers secrets that shock her to the core, how will she react?",
+      "category": "Drama"
+    },
+    {
+      "start": "2027-01-01T21:55:00+00:00",
+      "stop": "2027-01-01T23:50:00+00:00",
+      "channel": "VTM 4",
+      "title": "Taxi 5",
+      "subtitle": "",
+      "directors": [
+        "Franck Gastambide"
+      ],
+      "actors": [
+        "Franck Gastambide",
+        "Malik Bentalha",
+        "Bernard Farcy",
+        "Ramzy Bedia",
+        "Salvatore Esposito",
+        "Sabrina Ouazani"
+      ],
+      "matched_actors": [
+        "Sabrina Ouazani"
+      ],
+      "description": "De Parijse politie-agent Sylvain Marot moet samenwerken met de politie van Marseille. Hij moet het opnemen tegen de 'gang des Italiens', een bende juwelendieven in snelle Ferrari's. Om in zijn missie te slagen, werkt Sylvain samen met Eddy Maklouf, de 'slechtste' chauffeur van Marseille. Een pijlsnelle Peugeot 407 die is voorzien van een massa technische snufjes moet de redding brengen.",
+      "category": "Action"
     }
   ]
 }
