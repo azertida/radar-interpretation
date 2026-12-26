@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:42:55.094676+00:00",
+  "generated_at": "2026-12-26T15:17:37.983714+00:00",
   "window_start": "2026-12-26",
   "window_end": "2027-01-02",
   "source": "Pickx via iptv-org/epg",
@@ -247,8 +247,8 @@
       "category": "Romance"
     },
     {
-      "start": "2026-12-26T21:10:00+00:00",
-      "stop": "2026-12-26T23:30:00+00:00",
+      "start": "2026-12-26T21:21:00+00:00",
+      "stop": "2026-12-26T23:39:00+00:00",
       "channel": "AB3",
       "title": "Seul sur Mars",
       "subtitle": "",
@@ -410,8 +410,8 @@
       "category": "Drama"
     },
     {
-      "start": "2026-12-27T23:15:00+00:00",
-      "stop": "2026-12-28T01:00:00+00:00",
+      "start": "2026-12-27T23:21:00+00:00",
+      "stop": "2026-12-28T01:03:00+00:00",
       "channel": "AB3",
       "title": "21 Jump Street",
       "subtitle": "",
