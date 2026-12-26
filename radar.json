@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T16:00:09.030175+00:00",
-  "window_start": "2026-12-25",
-  "window_end": "2027-01-01",
+  "generated_at": "2026-12-26T11:42:55.094676+00:00",
+  "window_start": "2026-12-26",
+  "window_end": "2027-01-02",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -127,51 +127,8 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 49,
+  "count": 53,
   "programmes": [
-    {
-      "start": "2026-12-25T11:15:00+00:00",
-      "stop": "2026-12-25T11:45:00+00:00",
-      "channel": "BBC One",
-      "title": "Robin Robin",
-      "subtitle": "",
-      "directors": [
-        "Daniel Ojari"
-      ],
-      "actors": [
-        "Richard E. Grant",
-        "Gillian Anderson"
-      ],
-      "matched_actors": [
-        "Gillian Anderson"
-      ],
-      "description": "Although she was raised by mice, Robin is a bird who is bad at sneaking about, and she leaves a trail of destruction trying to get a magic star from the top of the tree in a 'who-man' house.",
-      "category": "Drama"
-    },
-    {
-      "start": "2026-12-25T12:51:00+00:00",
-      "stop": "2026-12-25T15:20:00+00:00",
-      "channel": "France 2",
-      "title": "Mourir peut attendre",
-      "subtitle": "",
-      "directors": [
-        "Cary Fukunaga"
-      ],
-      "actors": [
-        "Daniel Craig",
-        "Léa Seydoux",
-        "Rami Malek",
-        "Lashana Lynch",
-        "Ralph Fiennes",
-        "Ben Whishaw"
-      ],
-      "matched_actors": [
-        "Daniel Craig",
-        "Léa Seydoux"
-      ],
-      "description": "La vie à la retraite de James Bond en Jamaïque est perturbée lorsqu'un vieil ami de la CIA demande son aide pour sauver un scientifique kidnappé. La mission étonnamment difficile le conduit à une confrontation avec un ennemi énigmatique mais il doit aussi affronter une nouvelle technologie dangereuse.",
-      "category": "Action"
-    },
     {
       "start": "2026-12-26T12:25:00+00:00",
       "stop": "2026-12-26T14:10:00+00:00",
@@ -1242,6 +1199,141 @@
       ],
       "description": "De Parijse politie-agent Sylvain Marot moet samenwerken met de politie van Marseille. Hij moet het opnemen tegen de 'gang des Italiens', een bende juwelendieven in snelle Ferrari's. Om in zijn missie te slagen, werkt Sylvain samen met Eddy Maklouf, de 'slechtste' chauffeur van Marseille. Een pijlsnelle Peugeot 407 die is voorzien van een massa technische snufjes moet de redding brengen.",
       "category": "Action"
+    },
+    {
+      "start": "2027-01-02T08:59:00+00:00",
+      "stop": "2027-01-02T10:26:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "L'homme orchestre",
+      "subtitle": "",
+      "directors": [
+        "Serge Korber"
+      ],
+      "actors": [
+        "Louis de Funès",
+        "Noëlle Adam",
+        "Paul Préboist",
+        "Olivier de Funès",
+        "Puck Adams",
+        "Franco Fabrizi"
+      ],
+      "matched_actors": [
+        "Louis de Funès"
+      ],
+      "description": "Evan Evans dirige une troupe de ballet d'une main de fer. Mais les histoires sentimentales de certaines danseuses sèment le désordre et la confusion. Lorsque l'une d'elle décide de convoler en justes noces, le sang d'Evan Evans ne fait qu'un tour : il décide de se montrer encore plus sévère avec ses élèves. Une anomalie pop déjantée dans la filmographie de Louis de Funès.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2027-01-02T13:45:00+00:00",
+      "stop": "2027-01-02T15:25:00+00:00",
+      "channel": "BBC Two",
+      "title": "Funny Face",
+      "subtitle": "",
+      "directors": [
+        "Stanley Donen"
+      ],
+      "actors": [
+        "Audrey Hepburn",
+        "Fred Astaire",
+        "Kay Thompson",
+        "Robert Flemyng",
+        "Dovima",
+        "Virginia Gibson"
+      ],
+      "matched_actors": [
+        "Audrey Hepburn"
+      ],
+      "description": "A shy Greenwich Village book clerk is discovered by a fashion photographer and whisked off to Paris where she becomes a reluctant model.",
+      "category": "Musical"
+    },
+    {
+      "start": "2027-01-02T15:25:00+00:00",
+      "stop": "2027-01-02T18:10:00+00:00",
+      "channel": "BBC Two",
+      "title": "My Fair Lady",
+      "subtitle": "",
+      "directors": [
+        "George Cukor"
+      ],
+      "actors": [
+        "Rex Harrison",
+        "Audrey Hepburn",
+        "Stanley Holloway",
+        "Wilfrid Hyde-White",
+        "Gladys Cooper",
+        "Jeremy Brett"
+      ],
+      "matched_actors": [
+        "Audrey Hepburn"
+      ],
+      "description": "A snobbish phonetics professor agrees to a wager that he can take a flower girl and make her presentable in high society. A breathtaking musical extravaganza that won 8 Academy Awards, including Best Picture.",
+      "category": "Musical"
+    },
+    {
+      "start": "2027-01-02T19:18:00+00:00",
+      "stop": "2027-01-02T21:08:00+00:00",
+      "channel": "La Une",
+      "title": "La soupe aux choux",
+      "subtitle": "",
+      "directors": [
+        "Jean Girault"
+      ],
+      "actors": [
+        "Louis de Funès",
+        "Jean Carmet",
+        "Jacques Villeret",
+        "Claude Gensac",
+        "Henri Génès",
+        "Marco Perrin"
+      ],
+      "matched_actors": [
+        "Louis de Funès"
+      ],
+      "description": "Deux paysans vivent loin de toute modernité, dans un hameau reculé. Un soir, le Glaude et le Bombé, amateurs de soupe aux choux et de vin rouge, s'adonnent à un concours de pets lorsqu'une soucoupe volante vient se poser dans le champ. Le Glaude sympathise avec le mystérieux visiteur venu de la planète Oxo et lui offre un peu de soupe. Conquis par le potage, l'extraterrestre ne tarde pas à revenir. Le Glaude accueille comme un vieil ami le curieux et débonnaire extraterrestre et lui offre un peu de sa fameuse soupe aux choux, si délectable que «la Denrée», surnom de l'extraterrestre, va fidèlement revenir, conquis par le goût exquis du potage...",
+      "category": "Comedy"
+    },
+    {
+      "start": "2027-01-02T19:50:00+00:00",
+      "stop": "2027-01-02T21:49:00+00:00",
+      "channel": "Tipik",
+      "title": "Le chasseur et la reine des glaces",
+      "subtitle": "",
+      "directors": [
+        "Cedric Nicolas",
+        "Cedric Nicolas-Troyan"
+      ],
+      "actors": [
+        "Chris Hemsworth",
+        "Charlize Theron",
+        "Emily Blunt",
+        "Jessica Chastain",
+        "Nick Frost",
+        "Sam Claflin"
+      ],
+      "matched_actors": [
+        "Jessica Chastain"
+      ],
+      "description": "Il y a fort longtemps, la reine Ravenna vivait avec sa sœur Freya, dotée du pouvoir de geler ses adversaires. Après une déception amoureuse, Freya a quitté le royaume pour se retirer dans un palais glacé. Au sein de son armée, Eric le chasseur et Sara vont faire face à son courroux pour être tombés amoureux... Freya retrouve sa sœur et ensemble, elles vont faire subir leur vengeance au royaume enchanté... Elle a ensuite enlevé des centaines d'enfants afin de former une armée. Eric et Sara faisaient partie du groupe. Après avoir développé des sentiments amoureux l'un pour l'autre, ils ont été séparés puis chassés du royaume. Quand Éric apprend que le miroir de Blanche-Neige a été volé, il se lance à sa poursuite avant que celui-ci ne tombe entre de mauvaises mains.",
+      "category": "Fantasy"
+    },
+    {
+      "start": "2027-01-02T21:25:00+00:00",
+      "stop": "2027-01-02T23:00:00+00:00",
+      "channel": "France 4",
+      "title": "Le muguet de Noël",
+      "subtitle": "",
+      "directors": [],
+      "actors": [
+        "Lionnel Astier",
+        "Frédéric Bouraly",
+        "Jean-Luc Porraz",
+        "Alexie Ribes"
+      ],
+      "matched_actors": [
+        "Lionnel Astier"
+      ],
+      "description": "Pierre et François sont les meilleurs amis du monde. Ils sont prêts à tout l'un pour l'autre et se soutiennent contre vents et marées. Pierre est prêt à tout pour trouver un nouvel emploi.",
+      "category": "Theatre"
     }
   ]
 }
