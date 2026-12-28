@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:22:30.455606+00:00",
+  "generated_at": "2026-12-28T19:27:21.871910+00:00",
   "window_start": "2026-12-27",
   "window_end": "2027-01-04",
   "source": "Pickx via iptv-org/epg",
@@ -270,8 +270,8 @@
       "category": "Thriller"
     },
     {
-      "start": "2026-12-28T14:24:00+00:00",
-      "stop": "2026-12-28T16:29:00+00:00",
+      "start": "2026-12-28T14:32:00+00:00",
+      "stop": "2026-12-28T16:37:00+00:00",
       "channel": "TF1",
       "title": "The Amazing Spider-Man",
       "subtitle": "",
