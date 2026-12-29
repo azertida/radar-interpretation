@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T19:27:21.871910+00:00",
-  "window_start": "2026-12-27",
-  "window_end": "2027-01-04",
+  "generated_at": "2026-12-29T13:34:44.363311+00:00",
+  "window_start": "2026-12-29",
+  "window_end": "2027-01-05",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -127,241 +127,8 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 61,
+  "count": 51,
   "programmes": [
-    {
-      "start": "2026-12-27T23:21:00+00:00",
-      "stop": "2026-12-28T01:03:00+00:00",
-      "channel": "AB3",
-      "title": "21 Jump Street",
-      "subtitle": "",
-      "directors": [
-        "Phil Lord",
-        "Christopher Miller"
-      ],
-      "actors": [
-        "Jonah Hill",
-        "Channing Tatum",
-        "Brie Larson",
-        "Dave Franco",
-        "Rob Riggle",
-        "DeRay Davis"
-      ],
-      "matched_actors": [
-        "Brie Larson"
-      ],
-      "description": "La brigade de police installée au 21, Jump Street est constituée de jeunes inspecteurs au physique juvénile qui peuvent facilement infiltrer les milieux des jeunes à problèmes pour les besoins de leurs investigations. Deux policiers, Jenko et Schmidt, sont chargés de se rendre dans un établissement scolaire sous couverture, afin d'y démanteler un réseau de trafiquants de drogue. Mais leur nonchalance risque de compromettre leur mission, d'autant que Schmidt s'est lié d'amitié avec une étudiante qui s'avère être la petite amie du dealer de l'école. L'amitié entre les deux hommes, qui doivent passer pour frères, sera également mise à l'épreuve.",
-      "category": "Action"
-    },
-    {
-      "start": "2026-12-28T03:52:00+00:00",
-      "stop": "2026-12-28T05:47:00+00:00",
-      "channel": "Action",
-      "title": "Crimes en série",
-      "subtitle": "Histoires d'amour",
-      "directors": [
-        "Patrick Dewolf"
-      ],
-      "actors": [
-        "Pascal Légitimus",
-        "Yvon Back",
-        "Clémence Boué",
-        "Christian Hecq",
-        "Pascale Arbillot",
-        "Jean-Pierre Cassel"
-      ],
-      "matched_actors": [
-        "Jean-Pierre Cassel"
-      ],
-      "description": "Une ancienne connaissance du lieutenant Pierre Denard semble s'être suicidée. Denard ne croit pas à cette hypothèse...",
-      "category": "Crime"
-    },
-    {
-      "start": "2026-12-28T08:41:00+00:00",
-      "stop": "2026-12-28T10:22:00+00:00",
-      "channel": "Tipik",
-      "title": "L'amour sans préavis",
-      "subtitle": "",
-      "directors": [
-        "Marc Lawrence"
-      ],
-      "actors": [
-        "Sandra Bullock",
-        "Hugh Grant",
-        "Alicia Witt",
-        "David Haig",
-        "Dana Ivey",
-        "Robert Klein"
-      ],
-      "matched_actors": [
-        "Sandra Bullock"
-      ],
-      "description": "Épuisée par le comportement de son patron égocentrique, Lucy Kelson, une jeune et brillante avocate, décide de démissionner. George Wade, milliardaire séducteur et imbu de sa personne, n'a pris aucune décision professionnelle ou personnelle sans la consulter depuis cinq ans. Il accepte tout de même qu'elle s'en aille, à une seule condition : Lucy devra trouver elle-même sa remplaçante. Aujourd'hui, après avoir tout régi pendant cinq ans, de ses vêtements à son divorce, Lucy Kelson a décidé de démissionner. George accepte l'idée de son départ de la Wade Corporation à la condition qu'elle se trouve une remplaçante. Au bout d'une recherche non sans difficultés, elle engage June Carter, une jeune avocate ambitieuse qui, très vite, ne cache pas ses visées sur son riche nouveau patron...",
-      "category": "Romance"
-    },
-    {
-      "start": "2026-12-28T09:05:00+00:00",
-      "stop": "2026-12-28T10:55:00+00:00",
-      "channel": "RAI Tre",
-      "title": "Il paradiso può attendere",
-      "subtitle": "",
-      "directors": [
-        "Warren Beatty",
-        "Buck Henry"
-      ],
-      "actors": [
-        "Warren Beatty",
-        "Julie Christie",
-        "James Mason",
-        "Jack Warden",
-        "Dyan Cannon",
-        "Charles Grodin"
-      ],
-      "matched_actors": [
-        "Charles Grodin"
-      ],
-      "description": "Un calciatore americano viene erroneamente mandato in paradiso mentre era ancora vivo e il suo corpo viene cremato. Così, per rimediare al pasticcio, un angelo dell'aldilà gli trova un nuovo corpo, quello di un milionario che però sta per essere ucciso dalla moglie... Joe accetta, anche per amore di una bella maestrina, ma come trovare rimedio alla \"seconda\" morte?",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-28T12:55:00+00:00",
-      "stop": "2026-12-28T14:50:00+00:00",
-      "channel": "France 3",
-      "title": "Le Fils du désert",
-      "subtitle": "",
-      "directors": [
-        "John Ford"
-      ],
-      "actors": [
-        "John Wayne",
-        "Harry Carey Jr.",
-        "Ward Bond",
-        "Charles Halton",
-        "Jane Darwell",
-        "Mildred Natwick"
-      ],
-      "matched_actors": [
-        "John Wayne"
-      ],
-      "description": "Trois bandits, en fuite après l'attaque d'une banque, découvrent dans le désert un chariot. C'est là qu'une femme, avant de mourir, a donné naissance à un garçon.",
-      "category": "Western"
-    },
-    {
-      "start": "2026-12-28T13:52:00+00:00",
-      "stop": "2026-12-28T16:26:00+00:00",
-      "channel": "Action",
-      "title": "Millenium - Les hommes qui n'aimaient pas les femmes",
-      "subtitle": "",
-      "directors": [
-        "David Fincher"
-      ],
-      "actors": [
-        "Daniel Craig",
-        "Rooney Mara",
-        "Christopher Plummer",
-        "Stellan Skarsgård",
-        "Steven Berkoff",
-        "Robin Wright"
-      ],
-      "matched_actors": [
-        "Daniel Craig"
-      ],
-      "description": "Mikael Blomkvist, un journaliste suédois, et la mystérieuse Lisbeth Salander, une jeune génie de l'informatique, enquêtent sur une disparition ayant eu lieu 40 ans plus tôt, à la demande d'un riche industriel. En recherchant Harriet, la petite fille de l'ancien entrepreneur Henrik Vanger, les deux enquêteurs vont mettre à jour les secrets de cette puissante famille. Les recherches prennent une tournure inattendue... Lisbeth Salander, jeune femme rebelle mais enquêtrice exceptionnelle, est chargée de se renseigner sur Blomkvist, ce qui va finalement la conduire à travailler avec lui. Entre la jeune femme perturbée qui se méfie de tout le monde et le journaliste tenace, un lien de confiance fragile va se nouer tandis qu'ils suivent la piste de plusieurs meurtres. Ils se retrouvent bientôt plongés au cœur des secrets et des haines familiales, des scandales financiers et des crimes les plus barbares...fr",
-      "category": "Thriller"
-    },
-    {
-      "start": "2026-12-28T14:32:00+00:00",
-      "stop": "2026-12-28T16:37:00+00:00",
-      "channel": "TF1",
-      "title": "The Amazing Spider-Man",
-      "subtitle": "",
-      "directors": [
-        "Marc Webb"
-      ],
-      "actors": [
-        "Andrew Garfield",
-        "Emma Stone",
-        "Rhys Ifans",
-        "Denis Leary",
-        "Martin Sheen",
-        "Sally Field"
-      ],
-      "matched_actors": [
-        "Sally Field"
-      ],
-      "description": "Abandonné par ses parents dans son enfance, Peter Parker vit chez son oncle et sa tante. Devenu adolescent, il vit son premier amour et voudrait comprendre qui il est vraiment. Il découvre une mystérieuse mallette, et suit une piste qui pourrait lui permettre d'élucider l'énigme qui entoure la disparition de ses parents. Sa quête le mène jusqu'au laboratoire du Dr Connors, ancien associé de son père. En retrouvant une mystérieuse mallette ayant appartenu à son père, Peter entame une quête pour élucider la disparition de ses parents, ce qui le conduit rapidement à Oscorp et au laboratoire du docteur Curt Connors, l'ancien associé de son père. Spider-Man va bientôt se retrouver face au Lézard, l'alter ego de Connors. En décidant d'utiliser ses pouvoirs, il va choisir son destin...",
-      "category": "Action"
-    },
-    {
-      "start": "2026-12-28T20:05:00+00:00",
-      "stop": "2026-12-28T21:31:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "L'homme orchestre",
-      "subtitle": "",
-      "directors": [
-        "Serge Korber"
-      ],
-      "actors": [
-        "Louis de Funès",
-        "Noëlle Adam",
-        "Paul Préboist",
-        "Olivier de Funès",
-        "Puck Adams",
-        "Franco Fabrizi"
-      ],
-      "matched_actors": [
-        "Louis de Funès"
-      ],
-      "description": "Evan Evans dirige une troupe de ballet d'une main de fer. Mais les histoires sentimentales de certaines danseuses sèment le désordre et la confusion. Lorsque l'une d'elle décide de convoler en justes noces, le sang d'Evan Evans ne fait qu'un tour : il décide de se montrer encore plus sévère avec ses élèves. Une anomalie pop déjantée dans la filmographie de Louis de Funès.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-28T21:55:00+00:00",
-      "stop": "2026-12-28T22:55:00+00:00",
-      "channel": "Arte",
-      "title": "Blake Edwards et Julie Andrews, une vie en cinémascope",
-      "subtitle": "",
-      "directors": [
-        "Danny Gold"
-      ],
-      "actors": [
-        "Blake Edwards",
-        "Julie Andrews",
-        "Jennifer Edwards",
-        "Geoffrey Edwards",
-        "Bo Derek",
-        "Lesley Ann Warren"
-      ],
-      "matched_actors": [
-        "Julie Andrews"
-      ],
-      "description": "Entre mélodie du bonheur et affres créatrices, Julie Andrews (alias Mary Poppins), qui fut sa compagne pendant quarante ans, évoque sa vie avec le cinéaste Blake Edwards et se replonge dans sa filmographie éclectique.",
-      "category": "Culture"
-    },
-    {
-      "start": "2026-12-28T22:10:00+00:00",
-      "stop": "2026-12-28T23:55:00+00:00",
-      "channel": "RAI Uno",
-      "title": "Insonnia d'amore",
-      "subtitle": "",
-      "directors": [
-        "Nora Ephron",
-        "Gary Foster"
-      ],
-      "actors": [
-        "Tom Hanks",
-        "Meg Ryan",
-        "Ross Malinger",
-        "Rita Wilson",
-        "Bill Pullman",
-        "Rob Reiner"
-      ],
-      "matched_actors": [
-        "Rob Reiner"
-      ],
-      "description": "Annie è una giornalista e vive a Baltimora. Sam è un architetto di Seattle, che non riesce a darsi pace per la morte della moglie, avvenuta quasi due anni prima. Suo figlio Jonah vorrebbe fare qualcosa per alleviare la sofferenza del padre. Telefona quindi a un programma radiofonico, rivelando che il suo più grande desiderio è vedere di nuovo felice il padre con una donna in grado di fargli dimenticare la moglie... Dopo varie vicende ci si ritroverà tutti a New York in cima all'Empire State Building, il giorno di San Valentino.",
-      "category": "Romance"
-    },
     {
       "start": "2026-12-29T12:45:00+00:00",
       "stop": "2026-12-29T14:50:00+00:00",
@@ -1315,30 +1082,6 @@
       "category": "Action"
     },
     {
-      "start": "2027-01-04T09:05:00+00:00",
-      "stop": "2027-01-04T10:55:00+00:00",
-      "channel": "RAI Tre",
-      "title": "Il paradiso può attendere",
-      "subtitle": "",
-      "directors": [
-        "Warren Beatty",
-        "Buck Henry"
-      ],
-      "actors": [
-        "Warren Beatty",
-        "Julie Christie",
-        "James Mason",
-        "Jack Warden",
-        "Dyan Cannon",
-        "Charles Grodin"
-      ],
-      "matched_actors": [
-        "Charles Grodin"
-      ],
-      "description": "Un calciatore americano viene erroneamente mandato in paradiso mentre era ancora vivo e il suo corpo viene cremato. Così, per rimediare al pasticcio, un angelo dell'aldilà gli trova un nuovo corpo, quello di un milionario che però sta per essere ucciso dalla moglie... Joe accetta, anche per amore di una bella maestrina, ma come trovare rimedio alla \"seconda\" morte?",
-      "category": "Comedy"
-    },
-    {
       "start": "2027-01-04T14:59:00+00:00",
       "stop": "2027-01-04T16:40:00+00:00",
       "channel": "Tipik",
@@ -1480,30 +1223,6 @@
       "category": "Drama"
     },
     {
-      "start": "2027-01-04T22:10:00+00:00",
-      "stop": "2027-01-04T23:55:00+00:00",
-      "channel": "RAI Uno",
-      "title": "Insonnia d'amore",
-      "subtitle": "",
-      "directors": [
-        "Nora Ephron",
-        "Gary Foster"
-      ],
-      "actors": [
-        "Tom Hanks",
-        "Meg Ryan",
-        "Ross Malinger",
-        "Rita Wilson",
-        "Bill Pullman",
-        "Rob Reiner"
-      ],
-      "matched_actors": [
-        "Rob Reiner"
-      ],
-      "description": "Annie è una giornalista e vive a Baltimora. Sam è un architetto di Seattle, che non riesce a darsi pace per la morte della moglie, avvenuta quasi due anni prima. Suo figlio Jonah vorrebbe fare qualcosa per alleviare la sofferenza del padre. Telefona quindi a un programma radiofonico, rivelando che il suo più grande desiderio è vedere di nuovo felice il padre con una donna in grado di fargli dimenticare la moglie... Dopo varie vicende ci si ritroverà tutti a New York in cima all'Empire State Building, il giorno di San Valentino.",
-      "category": "Romance"
-    },
-    {
       "start": "2027-01-04T22:37:00+00:00",
       "stop": "2027-01-05T00:04:00+00:00",
       "channel": "TV5 Monde",
@@ -1525,6 +1244,53 @@
       ],
       "description": "Evan Evans dirige une troupe de ballet d'une main de fer. Mais les histoires sentimentales de certaines danseuses sèment le désordre et la confusion. Lorsque l'une d'elle décide de convoler en justes noces, le sang d'Evan Evans ne fait qu'un tour : il décide de se montrer encore plus sévère avec ses élèves. Une anomalie pop déjantée dans la filmographie de Louis de Funès.",
       "category": "Comedy"
+    },
+    {
+      "start": "2027-01-05T12:35:00+00:00",
+      "stop": "2027-01-05T14:50:00+00:00",
+      "channel": "Arte",
+      "title": "Rio Bravo",
+      "subtitle": "",
+      "directors": [
+        "Howard Hawks"
+      ],
+      "actors": [
+        "John Wayne",
+        "Dean Martin",
+        "Ricky Nelson",
+        "Angie Dickinson",
+        "Walter Brennan",
+        "Ward Bond"
+      ],
+      "matched_actors": [
+        "John Wayne"
+      ],
+      "description": "Après un meurtre, le shériff John Grant arrête Joe Burdette et l'enferme dans une cellule en attendant l'arrivée du prévôt des États-Unis. La prison est gardée par ses deux adjoints, Dude, un alcoolique et Stumpy, un vieillard estropié. Mais dehors, Nathan Burdette, son frère, et sa bande se réunissent et attendent patiemment le moment favorable pour attaquer la prison et libérer Joe...",
+      "category": "Western"
+    },
+    {
+      "start": "2027-01-05T13:05:00+00:00",
+      "stop": "2027-01-05T15:00:00+00:00",
+      "channel": "TV5 Monde",
+      "title": "La tulipe noire",
+      "subtitle": "",
+      "directors": [
+        "Christian-Jacque",
+        "Franco Cristofani"
+      ],
+      "actors": [
+        "Alain Delon",
+        "Virna Lisi",
+        "Dawn Addams",
+        "Adolfo Marsillach",
+        "Akim Tamiroff",
+        "Laura Valenzuela"
+      ],
+      "matched_actors": [
+        "Virna Lisi"
+      ],
+      "description": "En juin 1789, la France ne le sait pas encore, mais de grands jours s'annoncent. Guillaume de Saint-Preux, un jeune aristocrate aventureux, devance résolument l'Histoire. Sous un masque noir et précédé d'une réputation de valeureux bretteur, il s'en prend aux fermiers généraux et aux nobles du Roussillon, qu'il dépouille dans son intérêt le plus personnel. Marqué au visage au cours d'une escarmouche par un lieutenant de police qui le soupçonne, le baron La Mouche, Guillaume n'a pas d'autre choix que de demander à son frère jumeau, Julien, dont tous en Roussillon ignorent l'existence, de le rejoindre et de venir tenir sa place dans la société...",
+      "category": "Adventure"
     }
   ]
 }
