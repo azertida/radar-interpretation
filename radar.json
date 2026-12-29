@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:34:44.363311+00:00",
+  "generated_at": "2026-12-29T16:48:14.358388+00:00",
   "window_start": "2026-12-29",
   "window_end": "2027-01-05",
   "source": "Pickx via iptv-org/epg",
@@ -127,7 +127,7 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 51,
+  "count": 52,
   "programmes": [
     {
       "start": "2026-12-29T12:45:00+00:00",
@@ -176,8 +176,8 @@
       "category": "Comedy"
     },
     {
-      "start": "2026-12-29T20:14:00+00:00",
-      "stop": "2026-12-29T22:53:00+00:00",
+      "start": "2026-12-29T20:15:00+00:00",
+      "stop": "2026-12-29T22:58:00+00:00",
       "channel": "TF1",
       "title": "Les Éternels",
       "subtitle": "",
@@ -248,7 +248,7 @@
     },
     {
       "start": "2026-12-30T19:41:00+00:00",
-      "stop": "2026-12-30T21:29:00+00:00",
+      "stop": "2026-12-30T21:30:00+00:00",
       "channel": "La Une",
       "title": "Le virtuose",
       "subtitle": "",
@@ -593,7 +593,7 @@
       "matched_actors": [
         "Cary Grant"
       ],
-      "description": "Advertising man Roger Thornhill is mistaken for a spy, triggering a deadly cross-country chase. Famous for a wild plane attack and a harrowing chase across the faces of Mount Rushmore, this is quintessential Hitchcock.",
+      "description": "Classic, darkly comic Hitchcock thriller in which an adman is pursued both by spies, who mistake him for a double agent, and by the police, who think he is an assassin. Famous for a wild plane attack and a harrowing chase across the faces of Mount Rushmore, this is quintessential Hitchcock.",
       "category": "Thriller"
     },
     {
@@ -620,8 +620,8 @@
       "category": "Comedy"
     },
     {
-      "start": "2027-01-01T21:20:00+00:00",
-      "stop": "2027-01-01T23:08:00+00:00",
+      "start": "2027-01-01T21:25:00+00:00",
+      "stop": "2027-01-01T23:09:00+00:00",
       "channel": "Tipik",
       "title": "Mars Attacks",
       "subtitle": "",
@@ -757,8 +757,8 @@
       "category": "Musical"
     },
     {
-      "start": "2027-01-02T19:18:00+00:00",
-      "stop": "2027-01-02T21:08:00+00:00",
+      "start": "2027-01-02T19:20:00+00:00",
+      "stop": "2027-01-02T21:09:00+00:00",
       "channel": "La Une",
       "title": "La soupe aux choux",
       "subtitle": "",
@@ -841,7 +841,7 @@
         "Suranne Jones",
         "Jodie Comer"
       ],
-      "description": "Suranne Jones stars in this character-driven drama, full of tense, complex storytelling and moral conundrums. Trusted GP Gemma Foster sees her charmed life explode when she suspects her husband of an affair. As she uncovers secrets that shock her to the core, how will she react?",
+      "description": "Over ten years have passed since Dr Gemma Foster's 'perfect marriage' shattered into pieces. As her wedding day fast approaches, a fresh start is on the horizon.",
       "category": "Drama"
     },
     {
@@ -914,8 +914,8 @@
       "category": "Crime"
     },
     {
-      "start": "2027-01-03T15:51:00+00:00",
-      "stop": "2027-01-03T17:45:00+00:00",
+      "start": "2027-01-03T15:49:00+00:00",
+      "stop": "2027-01-03T17:39:00+00:00",
       "channel": "La Une",
       "title": "Le corniaud",
       "subtitle": "",
@@ -937,7 +937,7 @@
       "category": "Comedy"
     },
     {
-      "start": "2027-01-03T16:56:00+00:00",
+      "start": "2027-01-03T16:52:00+00:00",
       "stop": "2027-01-03T18:52:00+00:00",
       "channel": "Tipik",
       "title": "Le chasseur et la reine des glaces",
@@ -1008,8 +1008,8 @@
       "category": "Drama"
     },
     {
-      "start": "2027-01-03T21:26:00+00:00",
-      "stop": "2027-01-03T23:11:00+00:00",
+      "start": "2027-01-03T21:24:00+00:00",
+      "stop": "2027-01-03T23:08:00+00:00",
       "channel": "La Trois",
       "title": "L'arbre de Noël",
       "subtitle": "",
@@ -1059,8 +1059,8 @@
       "category": "Action"
     },
     {
-      "start": "2027-01-03T22:20:00+00:00",
-      "stop": "2027-01-04T00:58:00+00:00",
+      "start": "2027-01-03T22:23:00+00:00",
+      "stop": "2027-01-04T01:05:00+00:00",
       "channel": "TF1",
       "title": "Dune: Deuxième partie",
       "subtitle": "",
@@ -1082,8 +1082,8 @@
       "category": "Action"
     },
     {
-      "start": "2027-01-04T14:59:00+00:00",
-      "stop": "2027-01-04T16:40:00+00:00",
+      "start": "2027-01-04T14:58:00+00:00",
+      "stop": "2027-01-04T16:39:00+00:00",
       "channel": "Tipik",
       "title": "Mars Attacks",
       "subtitle": "",
@@ -1244,6 +1244,29 @@
       ],
       "description": "Evan Evans dirige une troupe de ballet d'une main de fer. Mais les histoires sentimentales de certaines danseuses sèment le désordre et la confusion. Lorsque l'une d'elle décide de convoler en justes noces, le sang d'Evan Evans ne fait qu'un tour : il décide de se montrer encore plus sévère avec ses élèves. Une anomalie pop déjantée dans la filmographie de Louis de Funès.",
       "category": "Comedy"
+    },
+    {
+      "start": "2027-01-04T23:00:00+00:00",
+      "stop": "2027-01-05T00:30:00+00:00",
+      "channel": "BBC Two",
+      "title": "The Duke",
+      "subtitle": "",
+      "directors": [
+        "Roger Michell"
+      ],
+      "actors": [
+        "Charlotte Spencer",
+        "Matthew Goode",
+        "Helen Mirren",
+        "Anna Maxwell-Martin",
+        "Jim Broadbent",
+        "Fionn Whitehead"
+      ],
+      "matched_actors": [
+        "Helen Mirren"
+      ],
+      "description": "In 1961, a 60-year-old taxi driver stole Goya's portrait of the Duke of Wellington from the National Gallery in London.  It was the first (and remains the only) theft in the Gallery's history.  What happened next became the stuff of legend. What happened next became the stuff of legend. Only 50 years later did the full story emerge – a startling revelation of how a good man set out to change the world and in so doing saved his son (Fionn Whitehead) and his marriage to Dorothy Bunton (Helen Mirren).",
+      "category": "Drama"
     },
     {
       "start": "2027-01-05T12:35:00+00:00",
