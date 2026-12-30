@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T16:48:14.358388+00:00",
-  "window_start": "2026-12-29",
-  "window_end": "2027-01-05",
+  "generated_at": "2026-12-30T12:52:45.662579+00:00",
+  "window_start": "2026-12-30",
+  "window_end": "2027-01-06",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -127,77 +127,8 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 52,
+  "count": 53,
   "programmes": [
-    {
-      "start": "2026-12-29T12:45:00+00:00",
-      "stop": "2026-12-29T14:50:00+00:00",
-      "channel": "France 3",
-      "title": "Le vent de la plaine",
-      "subtitle": "",
-      "directors": [
-        "John Huston"
-      ],
-      "actors": [
-        "Burt Lancaster",
-        "Audrey Hepburn",
-        "Audie Murphy",
-        "John Saxon",
-        "Charles Bickford",
-        "Lillian Gish"
-      ],
-      "matched_actors": [
-        "Audrey Hepburn"
-      ],
-      "description": "Une famille de fermiers, les Zachary, est installée au Texas depuis deux générations. Le père a été tué par les indiens Kiowas en défendant sa maison et un climat de haine entre les deux communautés s'est depuis installé dans la région. Un vagabond, Abe Kelsey, vêtu d'une vielle tenue militaire, harcèle les Zachary en les défiant et en tenant des propos plus ou moins cohérents...",
-      "category": "Western"
-    },
-    {
-      "start": "2026-12-29T13:05:00+00:00",
-      "stop": "2026-12-29T14:29:00+00:00",
-      "channel": "TV5 Monde",
-      "title": "L'homme orchestre",
-      "subtitle": "",
-      "directors": [
-        "Serge Korber"
-      ],
-      "actors": [
-        "Louis de Funès",
-        "Noëlle Adam",
-        "Paul Préboist",
-        "Olivier de Funès",
-        "Puck Adams",
-        "Franco Fabrizi"
-      ],
-      "matched_actors": [
-        "Louis de Funès"
-      ],
-      "description": "Evan Evans dirige une troupe de ballet d'une main de fer. Mais les histoires sentimentales de certaines danseuses sèment le désordre et la confusion. Lorsque l'une d'elle décide de convoler en justes noces, le sang d'Evan Evans ne fait qu'un tour : il décide de se montrer encore plus sévère avec ses élèves. Une anomalie pop déjantée dans la filmographie de Louis de Funès.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-29T20:15:00+00:00",
-      "stop": "2026-12-29T22:58:00+00:00",
-      "channel": "TF1",
-      "title": "Les Éternels",
-      "subtitle": "",
-      "directors": [
-        "Chloé Zhao"
-      ],
-      "actors": [
-        "Gemma Chan",
-        "Richard Madden",
-        "Angelina Jolie",
-        "Salma Hayek",
-        "Kit Harington",
-        "Kumail Nanjiani"
-      ],
-      "matched_actors": [
-        "Angelina Jolie"
-      ],
-      "description": "Les Eternels, un groupe d'extraterrestres immortels et puissants vivant cachée sur Terre depuis 7000 ans et ayant participé dans l'ombre à l'histoire de l'humanité, doivent maintenant sortir de l'ombre et à combattre aux côtés des humains contre leurs ennemis pour protéger la planète dont ils sont responsables depuis des milliers d'années.",
-      "category": "Action"
-    },
     {
       "start": "2026-12-30T04:48:00+00:00",
       "stop": "2026-12-30T06:27:00+00:00",
@@ -248,7 +179,7 @@
     },
     {
       "start": "2026-12-30T19:41:00+00:00",
-      "stop": "2026-12-30T21:30:00+00:00",
+      "stop": "2026-12-30T21:35:00+00:00",
       "channel": "La Une",
       "title": "Le virtuose",
       "subtitle": "",
@@ -289,6 +220,29 @@
       ],
       "description": "Pour tirer Luke du coma, Louise plonge dans les reves du cowboy et decouvre l'origine de sa legende.",
       "category": "Action"
+    },
+    {
+      "start": "2026-12-30T20:30:00+00:00",
+      "stop": "2026-12-30T22:30:00+00:00",
+      "channel": "RAI Due",
+      "title": "Alice in Wonderland",
+      "subtitle": "",
+      "directors": [
+        "Tim Burton"
+      ],
+      "actors": [
+        "Johnny Depp",
+        "Mia Wasikowska",
+        "Helena Bonham Carter",
+        "Anne Hathaway",
+        "Jemma Powell",
+        "Tim Pigott-Smith"
+      ],
+      "matched_actors": [
+        "Anne Hathaway"
+      ],
+      "description": "Un nuovo adattamento della favola senza tempo di Lewis Carroll, in cui una ragazza si perde in un mondo incantato, popolato da strane creature, spesso anche inquietanti. Affinchè non rimanga zitella come la zia, che senza marito pazza lo è diventata sul serio, i parenti le combinano il matrimonio con un ottimo partito: un giovanotto integrato di nobile lignaggio e con qualche problema digestivo. Al ricevimento nel quale le verrà fatta la proposta però le visioni di Alice si fanno insistenti, il ticchettio di un orologio sembra ossessionarla e sul più bello vede comparire un coniglio in doppiopetto che le indica che è oramai tardi. Alice lo segue nella sua tana e finisce in quel mondo che aveva sognato fin da piccola, dove scopre che esiste una profezia riguardo una sua omonima la quale, con l'aiuto del Cappellaio Matto, del Coniglio Marzolino libererà il regno.",
+      "category": "Movies"
     },
     {
       "start": "2026-12-30T20:45:00+00:00",
@@ -661,7 +615,7 @@
         "Suranne Jones",
         "Jodie Comer"
       ],
-      "description": "Suranne Jones stars in this character-driven drama, full of tense, complex storytelling and moral conundrums. Trusted GP Gemma Foster sees her charmed life explode when she suspects her husband of an affair. As she uncovers secrets that shock her to the core, how will she react?",
+      "description": "Over ten years have passed since Dr Gemma Foster's 'perfect marriage' shattered into pieces. As her wedding day fast approaches, a fresh start is on the horizon.",
       "category": "Drama"
     },
     {
@@ -1082,8 +1036,8 @@
       "category": "Action"
     },
     {
-      "start": "2027-01-04T14:58:00+00:00",
-      "stop": "2027-01-04T16:39:00+00:00",
+      "start": "2027-01-04T14:52:00+00:00",
+      "stop": "2027-01-04T16:38:00+00:00",
       "channel": "Tipik",
       "title": "Mars Attacks",
       "subtitle": "",
@@ -1314,6 +1268,75 @@
       ],
       "description": "En juin 1789, la France ne le sait pas encore, mais de grands jours s'annoncent. Guillaume de Saint-Preux, un jeune aristocrate aventureux, devance résolument l'Histoire. Sous un masque noir et précédé d'une réputation de valeureux bretteur, il s'en prend aux fermiers généraux et aux nobles du Roussillon, qu'il dépouille dans son intérêt le plus personnel. Marqué au visage au cours d'une escarmouche par un lieutenant de police qui le soupçonne, le baron La Mouche, Guillaume n'a pas d'autre choix que de demander à son frère jumeau, Julien, dont tous en Roussillon ignorent l'existence, de le rejoindre et de venir tenir sa place dans la société...",
       "category": "Adventure"
+    },
+    {
+      "start": "2027-01-06T10:47:00+00:00",
+      "stop": "2027-01-06T12:36:00+00:00",
+      "channel": "Action",
+      "title": "Seraphim Falls",
+      "subtitle": "",
+      "directors": [
+        "David Von Ancken"
+      ],
+      "actors": [
+        "Liam Neeson",
+        "Pierce Brosnan",
+        "Michael Wincott",
+        "Ed Lauter",
+        "John Robinson",
+        "Robert Baker"
+      ],
+      "matched_actors": [
+        "Pierce Brosnan"
+      ],
+      "description": "Quelques années après la guerre de Sécession, un homme solitaire, Gidéon, est attaqué par surprise au beau milieu des montagnes de l'Ouest américain. Il survit mais reçoit tout de même une balle dans l'épaule. Son assaillant, le colonel Carver, est prêt à tout pour l'éliminer. Une vengeance qu'il mûrit depuis la guerre, lorsque les deux hommes se sont affrontés lors de la bataille de Seraphim Falls.",
+      "category": "Western"
+    },
+    {
+      "start": "2027-01-06T21:25:00+00:00",
+      "stop": "2027-01-06T23:20:00+00:00",
+      "channel": "VTM 4",
+      "title": "Antlers",
+      "subtitle": "",
+      "directors": [
+        "Scott Cooper"
+      ],
+      "actors": [
+        "Keri Russell",
+        "Jesse Plemons",
+        "Jeremy T. Thomas",
+        "Graham Greene",
+        "Scott Haze",
+        "Rory Cochrane"
+      ],
+      "matched_actors": [
+        "Keri Russell"
+      ],
+      "description": "Een jonge lerares ontdekt dat de vader en jongere broer van haar verontruste leerling een dodelijk bovennatuurlijk geheim koesteren. De lerares neemt de jongen onder haar hoede en moet vechten om te overleven tegen onvoorstelbare verschrikkingen.",
+      "category": "Horror"
+    },
+    {
+      "start": "2027-01-06T22:30:00+00:00",
+      "stop": "2027-01-07T00:20:00+00:00",
+      "channel": "RAI Due",
+      "title": "Big Eyes",
+      "subtitle": "",
+      "directors": [
+        "Tim Burton"
+      ],
+      "actors": [
+        "Amy Adams",
+        "Christoph Waltz",
+        "Danny Huston",
+        "Krysten Ritter",
+        "Jason Schwartzman",
+        "Terence Stamp"
+      ],
+      "matched_actors": [
+        "Amy Adams"
+      ],
+      "description": "L'ascensione fenomenale della pittrice e artista Margaret Keane, la cui opera è caratterizzata da personaggi dagli occhi molto grandi. Negli anni '60 la donna si è impegnata in un braccio di ferro giuridico con suo marito, a cui aveva inizialmente permesso di attribuirsi la paternità dei suoi lavori per ragioni di marketing. I due finirono con il divorziare, arrivando ad una battaglia legale senza precedenti: un duello a colpi di pennello per ristabilire la giusta paternità delle opere.",
+      "category": "Drama"
     }
   ]
 }
