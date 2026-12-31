@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T16:34:22.219903+00:00",
+  "generated_at": "2026-12-31T13:09:50.989894+00:00",
   "window_start": "2026-12-30",
-  "window_end": "2027-01-06",
+  "window_end": "2027-01-07",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -127,163 +127,8 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 53,
+  "count": 50,
   "programmes": [
-    {
-      "start": "2026-12-30T04:48:00+00:00",
-      "stop": "2026-12-30T06:27:00+00:00",
-      "channel": "Action",
-      "title": "Crimes en série",
-      "subtitle": "Histoires d'amour",
-      "directors": [
-        "Patrick Dewolf"
-      ],
-      "actors": [
-        "Pascal Légitimus",
-        "Yvon Back",
-        "Clémence Boué",
-        "Christian Hecq",
-        "Pascale Arbillot",
-        "Jean-Pierre Cassel"
-      ],
-      "matched_actors": [
-        "Jean-Pierre Cassel"
-      ],
-      "description": "Une ancienne connaissance du lieutenant Pierre Denard semble s'être suicidée. Denard ne croit pas à cette hypothèse...",
-      "category": "Crime"
-    },
-    {
-      "start": "2026-12-30T12:50:00+00:00",
-      "stop": "2026-12-30T14:45:00+00:00",
-      "channel": "France 2",
-      "title": "À la croisée des mondes : la boussole d'or",
-      "subtitle": "",
-      "directors": [
-        "Chris Weitz",
-        "Bill Carraro",
-        "Deborah Forte"
-      ],
-      "actors": [
-        "Nicole Kidman",
-        "Daniel Craig",
-        "Dakota Blue Richards",
-        "Sam Elliott",
-        "Ben Walker",
-        "Eva Green"
-      ],
-      "matched_actors": [
-        "Daniel Craig"
-      ],
-      "description": "Jeune orpheline, Lyra Belacqua vit à Jordan College, à l'Université d'Oxford, dans un monde parallèle au nôtre. Elle y a pour compagnon Pantalaimon, un \"daemon\" capable de prendre différentes formes animales. Après la disparition de nombreux enfants, on murmure que ceux-ci seraient enlevés par des Enfourneurs puis envoyés dans le Grand Nord pour servir à des expériences. L'organisme gouvernemental global, le Magisterium, resserre son emprise sur le peuple. Ses sombres activités l'ont poussé à faire enlever des enfants par les mystérieux Enfourneurs. Parmi les gitans, qui ont perdu beaucoup des leurs, court une rumeur : les enfants sont emmenés dans une station expérimentale quelque part dans le Nord, et on pratique sur eux d'abominables expériences... Lorsque Roger, le meilleur ami de Lyra, disparaît à son tour, la petite fille jure d'aller le chercher, jusqu'au bout du monde s'il le faut.",
-      "category": "Fantasy"
-    },
-    {
-      "start": "2026-12-30T19:41:00+00:00",
-      "stop": "2026-12-30T21:35:00+00:00",
-      "channel": "La Une",
-      "title": "Le virtuose",
-      "subtitle": "",
-      "directors": [
-        "François Girard",
-        "François Gila Girard"
-      ],
-      "actors": [
-        "Dustin Hoffman",
-        "Kathy Bates",
-        "Eddie Izzard",
-        "Debra Winger",
-        "Garrett Wareing",
-        "Joe West"
-      ],
-      "matched_actors": [
-        "Debra Winger"
-      ],
-      "description": "Stet vient de perdre sa mère. Orphelin à seulement 11 ans, il est admis à la National Boychoir, une école de musique prestigieuse. Rebelle et tourmenté, il a tôt fait de s'attirer des problèmes, et ce, d'autant plus qu'il ne trouve pas ses marques au sein de l'établissement. Ni ses professeurs ni ses camarades ne lui trouvent le moindre talent vocal.",
-      "category": "Drama"
-    },
-    {
-      "start": "2026-12-30T20:10:00+00:00",
-      "stop": "2026-12-30T20:45:00+00:00",
-      "channel": "France 2",
-      "title": "Lucky Luke",
-      "subtitle": "Les origines",
-      "directors": [
-        "Benjamin Rocher"
-      ],
-      "actors": [
-        "Alban Lenoir",
-        "Billie Blain",
-        "Alice Taglioni"
-      ],
-      "matched_actors": [
-        "Alice Taglioni"
-      ],
-      "description": "Pour tirer Luke du coma, Louise plonge dans les reves du cowboy et decouvre l'origine de sa legende.",
-      "category": "Action"
-    },
-    {
-      "start": "2026-12-30T20:30:00+00:00",
-      "stop": "2026-12-30T22:30:00+00:00",
-      "channel": "RAI Due",
-      "title": "Alice in Wonderland",
-      "subtitle": "",
-      "directors": [
-        "Tim Burton"
-      ],
-      "actors": [
-        "Johnny Depp",
-        "Mia Wasikowska",
-        "Helena Bonham Carter",
-        "Anne Hathaway",
-        "Jemma Powell",
-        "Tim Pigott-Smith"
-      ],
-      "matched_actors": [
-        "Anne Hathaway"
-      ],
-      "description": "Un nuovo adattamento della favola senza tempo di Lewis Carroll, in cui una ragazza si perde in un mondo incantato, popolato da strane creature, spesso anche inquietanti. Affinchè non rimanga zitella come la zia, che senza marito pazza lo è diventata sul serio, i parenti le combinano il matrimonio con un ottimo partito: un giovanotto integrato di nobile lignaggio e con qualche problema digestivo. Al ricevimento nel quale le verrà fatta la proposta però le visioni di Alice si fanno insistenti, il ticchettio di un orologio sembra ossessionarla e sul più bello vede comparire un coniglio in doppiopetto che le indica che è oramai tardi. Alice lo segue nella sua tana e finisce in quel mondo che aveva sognato fin da piccola, dove scopre che esiste una profezia riguardo una sua omonima la quale, con l'aiuto del Cappellaio Matto, del Coniglio Marzolino libererà il regno.",
-      "category": "Movies"
-    },
-    {
-      "start": "2026-12-30T20:45:00+00:00",
-      "stop": "2026-12-30T21:20:00+00:00",
-      "channel": "France 2",
-      "title": "Lucky Luke",
-      "subtitle": "Marshal City",
-      "directors": [
-        "Benjamin Rocher"
-      ],
-      "actors": [
-        "Alban Lenoir",
-        "Billie Blain",
-        "Alice Taglioni"
-      ],
-      "matched_actors": [
-        "Alice Taglioni"
-      ],
-      "description": "Luke, Louise et Joe trouvent enfin Charlie... a Marshal City, la ville dont on ne ressort jamais.",
-      "category": "Action"
-    },
-    {
-      "start": "2026-12-30T21:20:00+00:00",
-      "stop": "2026-12-30T21:55:00+00:00",
-      "channel": "France 2",
-      "title": "Lucky Luke",
-      "subtitle": "Le complot",
-      "directors": [
-        "Benjamin Rocher"
-      ],
-      "actors": [
-        "Alban Lenoir",
-        "Billie Blain",
-        "Alice Taglioni"
-      ],
-      "matched_actors": [
-        "Alice Taglioni"
-      ],
-      "description": "Luke, Charlie et Louise s'infiltrent en famille dans une soiree pour dejouer l'attentat de Zee",
-      "category": "Action"
-    },
     {
       "start": "2026-12-30T21:44:00+00:00",
       "stop": "2026-12-31T00:18:00+00:00",
@@ -306,69 +151,6 @@
       ],
       "description": "Mikael Blomkvist, un journaliste suédois, et la mystérieuse Lisbeth Salander, une jeune génie de l'informatique, enquêtent sur une disparition ayant eu lieu 40 ans plus tôt, à la demande d'un riche industriel. En recherchant Harriet, la petite fille de l'ancien entrepreneur Henrik Vanger, les deux enquêteurs vont mettre à jour les secrets de cette puissante famille. Les recherches prennent une tournure inattendue... Lisbeth Salander, jeune femme rebelle mais enquêtrice exceptionnelle, est chargée de se renseigner sur Blomkvist, ce qui va finalement la conduire à travailler avec lui. Entre la jeune femme perturbée qui se méfie de tout le monde et le journaliste tenace, un lien de confiance fragile va se nouer tandis qu'ils suivent la piste de plusieurs meurtres. Ils se retrouvent bientôt plongés au cœur des secrets et des haines familiales, des scandales financiers et des crimes les plus barbares...fr",
       "category": "Thriller"
-    },
-    {
-      "start": "2026-12-30T21:55:00+00:00",
-      "stop": "2026-12-30T22:30:00+00:00",
-      "channel": "France 2",
-      "title": "Lucky Luke",
-      "subtitle": "Retour aux origines",
-      "directors": [
-        "Benjamin Rocher"
-      ],
-      "actors": [
-        "Alban Lenoir",
-        "Billie Blain",
-        "Alice Taglioni"
-      ],
-      "matched_actors": [
-        "Alice Taglioni"
-      ],
-      "description": "Pour proteger Lincoln des griffes de Zee, Luke doit affronter le pire fantome de son passe.",
-      "category": "Action"
-    },
-    {
-      "start": "2026-12-30T22:00:00+00:00",
-      "stop": "2026-12-30T23:55:00+00:00",
-      "channel": "BBC Two",
-      "title": "Maria",
-      "subtitle": "",
-      "directors": [
-        "Pablo Larraín"
-      ],
-      "actors": [
-        "Angelina Jolie",
-        "Pierfrancesco Favino",
-        "Alba Rohrwacher",
-        "Haluk Bilginer",
-        "Kodi Smit-McPhee",
-        "Stephen Ashfield"
-      ],
-      "matched_actors": [
-        "Angelina Jolie"
-      ],
-      "description": "The tumultuous and tragic story of the life of the world's greatest opera diva, Maria Callas, relived and reimagined during her final days in 1970s Paris.",
-      "category": "Biography"
-    },
-    {
-      "start": "2026-12-30T22:30:00+00:00",
-      "stop": "2026-12-30T23:15:00+00:00",
-      "channel": "France 2",
-      "title": "Lucky Luke",
-      "subtitle": "Lucky Luke : le making of",
-      "directors": [
-        "Benjamin Rocher"
-      ],
-      "actors": [
-        "Alban Lenoir",
-        "Billie Blain",
-        "Alice Taglioni"
-      ],
-      "matched_actors": [
-        "Alice Taglioni"
-      ],
-      "description": "Entrez dans les coulisses de la série et découvrez ce qui se cache « Sous le chapeau de Lucky Luke » à travers des images inédites du tournage en Espagne.",
-      "category": "Action"
     },
     {
       "start": "2026-12-30T22:30:00+00:00",
@@ -502,29 +284,6 @@
         "Lionnel Astier"
       ],
       "description": "Alex Hugo découvre les cadavres d'Isabelle et d'Antoine Lefort dans un refuge de haute montagne. Celui-ci a décidé de mourir avec cette femme atteinte d'une maladie incurable. Dans sa lettre d'adieu, le couple demande à être incinéré. Les cendres devront être répandues au sommet de la montagne, au soleil levant. Tout le village est bouleversé par cette histoire d'amour tragique. Mais Alex est convaincu que quelqu'un a voulu se débarrasser des Lefort et comptait sur la crémation pour effacer les traces.",
-      "category": "Crime"
-    },
-    {
-      "start": "2027-01-01T04:13:00+00:00",
-      "stop": "2027-01-01T06:05:00+00:00",
-      "channel": "Action",
-      "title": "Crimes en série",
-      "subtitle": "Histoires d'amour",
-      "directors": [
-        "Patrick Dewolf"
-      ],
-      "actors": [
-        "Pascal Légitimus",
-        "Yvon Back",
-        "Clémence Boué",
-        "Christian Hecq",
-        "Pascale Arbillot",
-        "Jean-Pierre Cassel"
-      ],
-      "matched_actors": [
-        "Jean-Pierre Cassel"
-      ],
-      "description": "Une ancienne connaissance du lieutenant Pierre Denard semble s'être suicidée. Denard ne croit pas à cette hypothèse...",
       "category": "Crime"
     },
     {
@@ -822,8 +581,8 @@
       "category": "Western"
     },
     {
-      "start": "2027-01-03T12:45:00+00:00",
-      "stop": "2027-01-03T14:30:00+00:00",
+      "start": "2027-01-03T13:05:00+00:00",
+      "stop": "2027-01-03T14:40:00+00:00",
       "channel": "VTM 2",
       "title": "Daddy Day Care",
       "subtitle": "",
@@ -985,8 +744,8 @@
       "category": "Drama"
     },
     {
-      "start": "2027-01-03T22:15:00+00:00",
-      "stop": "2027-01-04T00:05:00+00:00",
+      "start": "2027-01-03T21:55:00+00:00",
+      "stop": "2027-01-03T23:35:00+00:00",
       "channel": "VTM 2",
       "title": "John Wick",
       "subtitle": "",
@@ -1153,6 +912,29 @@
       "category": "Adventure"
     },
     {
+      "start": "2027-01-04T20:30:00+00:00",
+      "stop": "2027-01-04T22:50:00+00:00",
+      "channel": "RAI Uno",
+      "title": "La sirenetta",
+      "subtitle": "",
+      "directors": [
+        "Rob Marshall"
+      ],
+      "actors": [
+        "Halle Bailey",
+        "Jonah Hauer-King",
+        "Melissa McCarthy",
+        "Javier Bardem",
+        "Noma Dumezweni",
+        "Art Malik"
+      ],
+      "matched_actors": [
+        "Melissa McCarthy"
+      ],
+      "description": "Ariel è una sirena, una delle sette figlie del Re Tritone, ma ha una passione per il mondo di superficie.",
+      "category": "Fantasy"
+    },
+    {
       "start": "2027-01-04T21:02:00+00:00",
       "stop": "2027-01-04T22:46:00+00:00",
       "channel": "La Une",
@@ -1223,6 +1005,27 @@
       "category": "Drama"
     },
     {
+      "start": "2027-01-05T05:15:00+00:00",
+      "stop": "2027-01-05T06:05:00+00:00",
+      "channel": "RAI Due",
+      "title": "La grande vallata",
+      "subtitle": "La chiamarono Dalila",
+      "directors": [],
+      "actors": [
+        "Barbara Stanwyck",
+        "Richard Long",
+        "Paul Lambert",
+        "Robert Nichols",
+        "Julie London",
+        "Lee Majors"
+      ],
+      "matched_actors": [
+        "Julie London"
+      ],
+      "description": "Julia Saxon, un'ex spia confederata, arriva a Stockton accusata di omicidio e Jarrod si impegna difenderla in tribunale in nome dei vecchi sentimenti. Episodio 88",
+      "category": "Western"
+    },
+    {
       "start": "2027-01-05T12:35:00+00:00",
       "stop": "2027-01-05T14:50:00+00:00",
       "channel": "Arte",
@@ -1270,6 +1073,46 @@
       "category": "Adventure"
     },
     {
+      "start": "2027-01-06T02:40:00+00:00",
+      "stop": "2027-01-06T03:20:00+00:00",
+      "channel": "RAI Due",
+      "title": "Che Todd ci aiuti",
+      "subtitle": "L'Islanda era orribile",
+      "directors": [],
+      "actors": [
+        "Marcia Gay Harden",
+        "Skylar Astin",
+        "Madeline Wise",
+        "Tristen J. Winger",
+        "Inga Schlingmann"
+      ],
+      "matched_actors": [
+        "Marcia Gay Harden"
+      ],
+      "description": "TELEFILM - Un conduttore televisivo muore in diretta colpito da un riflettore e i sospetti si dirigono verso la sua co-conduttrice, Jennifer. Todd - ha l'incarico di trovare quello che secondo la donna, è il vero assassino... - Con Marcia Gay Harden, Skylar Astin, Madeline Wise, Tristen J. Winger, Inga Schlingmann, Rosa Evangelina Arredondo",
+      "category": "Drama"
+    },
+    {
+      "start": "2027-01-06T03:20:00+00:00",
+      "stop": "2027-01-06T04:00:00+00:00",
+      "channel": "RAI Due",
+      "title": "Che Todd ci aiuti",
+      "subtitle": "Una giornata particolare",
+      "directors": [],
+      "actors": [
+        "Marcia Gay Harden",
+        "Skylar Astin",
+        "Madeline Wise",
+        "Tristen J. Winger",
+        "Inga Schlingmann"
+      ],
+      "matched_actors": [
+        "Marcia Gay Harden"
+      ],
+      "description": "Margaret è alle prese con un caso di omicidio di alto profilo, con protagonisti gli 'assassini innamorati' mentre Beverly è impegnata nell'assurdo processo - contro un magnate dell'industria tecnologica, accusato di aver prodotto marionette che avrebbero rovinato la vita di un bambino...",
+      "category": "Drama"
+    },
+    {
       "start": "2027-01-06T10:47:00+00:00",
       "stop": "2027-01-06T12:36:00+00:00",
       "channel": "Action",
@@ -1291,6 +1134,29 @@
       ],
       "description": "Quelques années après la guerre de Sécession, un homme solitaire, Gidéon, est attaqué par surprise au beau milieu des montagnes de l'Ouest américain. Il survit mais reçoit tout de même une balle dans l'épaule. Son assaillant, le colonel Carver, est prêt à tout pour l'éliminer. Une vengeance qu'il mûrit depuis la guerre, lorsque les deux hommes se sont affrontés lors de la bataille de Seraphim Falls.",
       "category": "Western"
+    },
+    {
+      "start": "2027-01-06T20:20:00+00:00",
+      "stop": "2027-01-06T22:15:00+00:00",
+      "channel": "RAI Due",
+      "title": "Alice attraverso lo specchio",
+      "subtitle": "",
+      "directors": [
+        "James Bobin"
+      ],
+      "actors": [
+        "Mia Wasikowska",
+        "Johnny Depp",
+        "Anne Hathaway",
+        "Helena Bonham Carter",
+        "Rhys Ifans",
+        "Matt Lucas"
+      ],
+      "matched_actors": [
+        "Anne Hathaway"
+      ],
+      "description": "Appena rientrata a Londra dopo anni di peregrinazioni per mare, Alice Kingsleigh torna nel Paese delle meraviglie grazie a uno specchio magico. Viaggerà indietro nel tempo per riuscire a salvare il suo amico Cappellaio Matto. Incontrerà così ancora una volta amici e nemici... Il Cappellaio ha perso la sua Moltezza, così Mirana manda Alice alla ricerca della Chronosphere, un oggetto metallico dalla forma sferica custodito nella stanza del Grand Clock che regola il trascorrere del tempo. Tornando indietro nel tempo, incontra amici – e nemici – in diversi momenti della loro vita e inizia una pericolosa corsa per salvare il Cappellaio prima dello scadere del tempo.",
+      "category": "Fantasy"
     },
     {
       "start": "2027-01-06T21:25:00+00:00",
@@ -1316,7 +1182,7 @@
       "category": "Horror"
     },
     {
-      "start": "2027-01-06T22:30:00+00:00",
+      "start": "2027-01-07T00:10:00+00:00",
       "stop": "2027-01-07T00:20:00+00:00",
       "channel": "RAI Due",
       "title": "Big Eyes",
@@ -1337,6 +1203,76 @@
       ],
       "description": "L'ascensione fenomenale della pittrice e artista Margaret Keane, la cui opera è caratterizzata da personaggi dagli occhi molto grandi. Negli anni '60 la donna si è impegnata in un braccio di ferro giuridico con suo marito, a cui aveva inizialmente permesso di attribuirsi la paternità dei suoi lavori per ragioni di marketing. I due finirono con il divorziare, arrivando ad una battaglia legale senza precedenti: un duello a colpi di pennello per ristabilire la giusta paternità delle opere.",
       "category": "Drama"
+    },
+    {
+      "start": "2027-01-07T14:05:00+00:00",
+      "stop": "2027-01-07T16:10:00+00:00",
+      "channel": "VTM 3",
+      "title": "Arrival",
+      "subtitle": "",
+      "directors": [
+        "Denis Villeneuve",
+        "Paul Salamoff"
+      ],
+      "actors": [
+        "Amy Adams",
+        "Jeremy Renner",
+        "Forest Whitaker",
+        "Michael Stuhlbarg",
+        "Mark O'Brien",
+        "Tzi Ma"
+      ],
+      "matched_actors": [
+        "Amy Adams"
+      ],
+      "description": "Na de invasie van buitenaardse wezens probeert een taalkundige in opdracht van de overheid te achterhalen of de aliens met vredelievende bedoelingen zijn afgezakt naar de aarde. Terwijl ze de geheimzinnige klanken van de wezens probeert te ontcijferen, krijgt ze te maken met bevreemdende flashbacks. Al snel begint duidelijk te worden waarom de aliens zijn geland.",
+      "category": "Sci-Fi"
+    },
+    {
+      "start": "2027-01-07T19:35:00+00:00",
+      "stop": "2027-01-07T22:20:00+00:00",
+      "channel": "VTM 3",
+      "title": "Inglourious Basterds",
+      "subtitle": "",
+      "directors": [
+        "Quentin Tarantino"
+      ],
+      "actors": [
+        "Brad Pitt",
+        "Mélanie Laurent",
+        "Christoph Waltz",
+        "Eli Roth",
+        "Michael Fassbender",
+        "Diane Kruger"
+      ],
+      "matched_actors": [
+        "Mélanie Laurent"
+      ],
+      "description": "In het door Duitsers bezette Frankrijk is Shosanna Dreyfus getuige van de brute moord op haar familie, onder leiding van nazi-kolonel Hans Landa. Ze weet maar net te ontsnappen en vlucht naar Parijs, waar ze een nieuwe identiteit aanneemt en een filmtheater gaat runnen.",
+      "category": "Action"
+    },
+    {
+      "start": "2027-01-07T20:10:00+00:00",
+      "stop": "2027-01-07T21:45:00+00:00",
+      "channel": "France 3",
+      "title": "Alex Hugo",
+      "subtitle": "Seuls au monde",
+      "directors": [
+        "Olivier Langlois"
+      ],
+      "actors": [
+        "Samuel Le Bihan",
+        "Lionnel Astier",
+        "Caroline Baehr",
+        "Louise Szpindel",
+        "Mikaël Fitoussi",
+        "Lionel Astier"
+      ],
+      "matched_actors": [
+        "Lionnel Astier"
+      ],
+      "description": "Dans le contrebas d'une route, Alex Hugo découvre une voiture accidentée. A quelques mètres de là, la conductrice, morte. Il s'agit du docteur Myriam Ferrand.",
+      "category": "Crime"
     }
   ]
 }
