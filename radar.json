@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T16:47:18.242042+00:00",
-  "window_start": "2026-12-30",
+  "generated_at": "2027-01-01T13:42:10.639886+00:00",
+  "window_start": "2027-01-01",
   "window_end": "2027-01-07",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
@@ -127,165 +127,8 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 50,
+  "count": 43,
   "programmes": [
-    {
-      "start": "2026-12-30T21:44:00+00:00",
-      "stop": "2026-12-31T00:18:00+00:00",
-      "channel": "Action",
-      "title": "Millenium - Les hommes qui n'aimaient pas les femmes",
-      "subtitle": "",
-      "directors": [
-        "David Fincher"
-      ],
-      "actors": [
-        "Daniel Craig",
-        "Rooney Mara",
-        "Christopher Plummer",
-        "Stellan Skarsgård",
-        "Steven Berkoff",
-        "Robin Wright"
-      ],
-      "matched_actors": [
-        "Daniel Craig"
-      ],
-      "description": "Mikael Blomkvist, un journaliste suédois, et la mystérieuse Lisbeth Salander, une jeune génie de l'informatique, enquêtent sur une disparition ayant eu lieu 40 ans plus tôt, à la demande d'un riche industriel. En recherchant Harriet, la petite fille de l'ancien entrepreneur Henrik Vanger, les deux enquêteurs vont mettre à jour les secrets de cette puissante famille. Les recherches prennent une tournure inattendue... Lisbeth Salander, jeune femme rebelle mais enquêtrice exceptionnelle, est chargée de se renseigner sur Blomkvist, ce qui va finalement la conduire à travailler avec lui. Entre la jeune femme perturbée qui se méfie de tout le monde et le journaliste tenace, un lien de confiance fragile va se nouer tandis qu'ils suivent la piste de plusieurs meurtres. Ils se retrouvent bientôt plongés au cœur des secrets et des haines familiales, des scandales financiers et des crimes les plus barbares...fr",
-      "category": "Thriller"
-    },
-    {
-      "start": "2026-12-30T22:30:00+00:00",
-      "stop": "2026-12-31T00:20:00+00:00",
-      "channel": "RAI Due",
-      "title": "Big Eyes",
-      "subtitle": "",
-      "directors": [
-        "Tim Burton"
-      ],
-      "actors": [
-        "Amy Adams",
-        "Christoph Waltz",
-        "Danny Huston",
-        "Krysten Ritter",
-        "Jason Schwartzman",
-        "Terence Stamp"
-      ],
-      "matched_actors": [
-        "Amy Adams"
-      ],
-      "description": "L'ascensione fenomenale della pittrice e artista Margaret Keane, la cui opera è caratterizzata da personaggi dagli occhi molto grandi. Negli anni '60 la donna si è impegnata in un braccio di ferro giuridico con suo marito, a cui aveva inizialmente permesso di attribuirsi la paternità dei suoi lavori per ragioni di marketing. I due finirono con il divorziare, arrivando ad una battaglia legale senza precedenti: un duello a colpi di pennello per ristabilire la giusta paternità delle opere.",
-      "category": "Drama"
-    },
-    {
-      "start": "2026-12-31T15:40:00+00:00",
-      "stop": "2026-12-31T17:15:00+00:00",
-      "channel": "BBC One",
-      "title": "How to Train Your Dragon: The Hidden World",
-      "subtitle": "",
-      "directors": [
-        "Dean DeBlois"
-      ],
-      "actors": [
-        "Craig Ferguson",
-        "Kristen Wiig"
-      ],
-      "matched_actors": [
-        "Kristen Wiig"
-      ],
-      "description": "The third movie in this trilogy shows Hiccup presiding over the village as a chief alongside Astrid and Toothless leading the dragons. However, a grave threat looms heavy over their land. Additionally, when a female Night Fury appears, the strength of their relationship is tested like never before.",
-      "category": "Movies"
-    },
-    {
-      "start": "2026-12-31T19:18:00+00:00",
-      "stop": "2026-12-31T21:00:00+00:00",
-      "channel": "Tipik",
-      "title": "Mars Attacks",
-      "subtitle": "",
-      "directors": [
-        "Tim Burton"
-      ],
-      "actors": [
-        "Jack Nicholson",
-        "Glenn Close",
-        "Annette Bening",
-        "Pierce Brosnan",
-        "Martin Short",
-        "Sarah Jessica Parker"
-      ],
-      "matched_actors": [
-        "Pierce Brosnan"
-      ],
-      "description": "Incroyable mais vrai : les extraterrestres existent ! Ils viennent à la rencontre des êtres humains, prêts à poser leurs soucoupes sur la Terre. Face à cette découverte, l'Amérique est en ébullition. Mais les apparences sont trompeuses, ces êtres venus de l'espace nourrissent des intentions qui sont loin d'être louables : ils comptent s'approprier la Terre et éliminer tous les terriens. Tout comme Art Land, un ambitieux promoteur de Las Vegas, qui voit là la possibilité d'un fructueux coup de publicité, et sa femme, une ancienne alcoolique, fervente adepte du New Age, qui prépare dans la plus pure tradition ésotérique l'union cosmique entre les peuples de toutes les galaxies. Tout un programme ! Mais les affreux jojos venus d'ailleurs sont-ils aussi cordiaux et désintéressés que tout ce petit monde veut bien le prétendre ?",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-31T19:55:00+00:00",
-      "stop": "2026-12-31T21:50:00+00:00",
-      "channel": "Arte",
-      "title": "Les cavaliers",
-      "subtitle": "",
-      "directors": [
-        "John Ford"
-      ],
-      "actors": [
-        "William Holden",
-        "John Wayne",
-        "Constance Towers",
-        "Althea Gibson",
-        "Hoot Gibson",
-        "Anna Lee"
-      ],
-      "matched_actors": [
-        "John Wayne"
-      ],
-      "description": "Pendant la guerre de Sécession, le colonel nordiste John Marlowe est chargé d'ouvrir la route du Sud. Son plan consiste à atteindre la ville de ravitaillement du camp adverse, Newton Station, de saborder la voie ferrée et de brûler armes et vivres. Le colonel mise sur un atout principal : la rapidité. Mais il se voit affecter un médecin, le major Kendall, qui va le ralentir dans sa mission. En constante opposition, les deux hommes se surveillent et se haïssent au grand jour. Une prisonnière sudiste, Hannah Hunter, détourne l'attention des duellistes...",
-      "category": "Western"
-    },
-    {
-      "start": "2026-12-31T20:10:00+00:00",
-      "stop": "2026-12-31T21:40:00+00:00",
-      "channel": "France 3",
-      "title": "Alex Hugo",
-      "subtitle": "La fin des temps",
-      "directors": [
-        "Olivier Langlois"
-      ],
-      "actors": [
-        "Samuel Le Bihan",
-        "Lionnel Astier",
-        "Caroline Baehr",
-        "Louise Szpindel",
-        "Mikaël Fitoussi",
-        "Lionel Astier"
-      ],
-      "matched_actors": [
-        "Lionnel Astier"
-      ],
-      "description": "Tandis que le cadavre d'un homme est recraché par les eaux d'un torrent, une adolescente sans identité se réfugie dans le chalet d'Alex. Muette, apeurée, elle semble découvrir le monde et la technologie pour la première fois. Est-elle parvenue à s'échapper d'une longue séquestration ? Ou vivait-elle à l'écart de tous, quelque part dans la montagne? En tout cas, le danger rôde : une \"ombre\" semble bien décidée à la récupérer. Alex la prend sous son aile et se lance dans une double enquête. Une recherche de vérité qui va le plonger au coeur de l'univers parfois inquiétant des survivalistes.",
-      "category": "Crime"
-    },
-    {
-      "start": "2026-12-31T21:40:00+00:00",
-      "stop": "2026-12-31T23:15:00+00:00",
-      "channel": "France 3",
-      "title": "Alex Hugo",
-      "subtitle": "Les amants du levant",
-      "directors": [
-        "Olivier Langlois"
-      ],
-      "actors": [
-        "Samuel Le Bihan",
-        "Lionnel Astier",
-        "Caroline Baehr",
-        "Louise Szpindel",
-        "Mikaël Fitoussi",
-        "Marilyne Canto"
-      ],
-      "matched_actors": [
-        "Lionnel Astier"
-      ],
-      "description": "Alex Hugo découvre les cadavres d'Isabelle et d'Antoine Lefort dans un refuge de haute montagne. Celui-ci a décidé de mourir avec cette femme atteinte d'une maladie incurable. Dans sa lettre d'adieu, le couple demande à être incinéré. Les cendres devront être répandues au sommet de la montagne, au soleil levant. Tout le village est bouleversé par cette histoire d'amour tragique. Mais Alex est convaincu que quelqu'un a voulu se débarrasser des Lefort et comptait sur la crémation pour effacer les traces.",
-      "category": "Crime"
-    },
     {
       "start": "2027-01-01T16:50:00+00:00",
       "stop": "2027-01-01T19:00:00+00:00",
@@ -1089,7 +932,7 @@
       "matched_actors": [
         "Marcia Gay Harden"
       ],
-      "description": "TELEFILM - Un conduttore televisivo muore in diretta colpito da un riflettore e i sospetti si dirigono verso la sua co-conduttrice, Jennifer. Todd - ha l'incarico di trovare quello che secondo la donna, è il vero assassino... - Con Marcia Gay Harden, Skylar Astin, Madeline Wise, Tristen J. Winger, Inga Schlingmann, Rosa Evangelina Arredondo",
+      "description": "Un conduttore televisivo muore in diretta colpito da un riflettore e i sospetti si dirigono verso la sua co-conduttrice, Jennifer. Todd ha l'incarico di trovare quello che secondo la donna.",
       "category": "Drama"
     },
     {
@@ -1182,26 +1025,23 @@
       "category": "Horror"
     },
     {
-      "start": "2027-01-07T00:10:00+00:00",
-      "stop": "2027-01-07T00:20:00+00:00",
+      "start": "2027-01-07T02:25:00+00:00",
+      "stop": "2027-01-07T03:05:00+00:00",
       "channel": "RAI Due",
-      "title": "Big Eyes",
-      "subtitle": "",
-      "directors": [
-        "Tim Burton"
-      ],
+      "title": "Che Todd ci aiuti",
+      "subtitle": "Lupo solitario",
+      "directors": [],
       "actors": [
-        "Amy Adams",
-        "Christoph Waltz",
-        "Danny Huston",
-        "Krysten Ritter",
-        "Jason Schwartzman",
-        "Terence Stamp"
+        "Marcia Gay Harden",
+        "Skylar Astin",
+        "Madeline Wise",
+        "Tristen J. Winger",
+        "Inga Schlingmann"
       ],
       "matched_actors": [
-        "Amy Adams"
+        "Marcia Gay Harden"
       ],
-      "description": "L'ascensione fenomenale della pittrice e artista Margaret Keane, la cui opera è caratterizzata da personaggi dagli occhi molto grandi. Negli anni '60 la donna si è impegnata in un braccio di ferro giuridico con suo marito, a cui aveva inizialmente permesso di attribuirsi la paternità dei suoi lavori per ragioni di marketing. I due finirono con il divorziare, arrivando ad una battaglia legale senza precedenti: un duello a colpi di pennello per ristabilire la giusta paternità delle opere.",
+      "description": "- Margaret, incaricata da Merritt di risolvere i problemi finanziari dello studio, fa di tutto per accaparrarsi come nuove clienti le sorelle Lee, le facoltose proprietarie di una serie di fondazioni benefiche.. - .",
       "category": "Drama"
     },
     {
