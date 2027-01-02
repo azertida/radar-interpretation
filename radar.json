@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T16:56:17.921587+00:00",
-  "window_start": "2027-01-01",
-  "window_end": "2027-01-07",
+  "generated_at": "2027-01-02T12:17:04.275175+00:00",
+  "window_start": "2027-01-02",
+  "window_end": "2027-01-09",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 121,
   "watchlist": [
@@ -127,122 +127,8 @@
     "Kathleen York",
     "Debra Winger"
   ],
-  "count": 43,
+  "count": 45,
   "programmes": [
-    {
-      "start": "2027-01-01T16:50:00+00:00",
-      "stop": "2027-01-01T19:00:00+00:00",
-      "channel": "BBC Two",
-      "title": "North by Northwest",
-      "subtitle": "",
-      "directors": [
-        "Alfred Hitchcock"
-      ],
-      "actors": [
-        "Cary Grant",
-        "Eva Marie Saint",
-        "James Mason",
-        "Jessie Royce Landis",
-        "Philip Ober",
-        "Martin Landau"
-      ],
-      "matched_actors": [
-        "Cary Grant"
-      ],
-      "description": "Classic, darkly comic Hitchcock thriller in which an adman is pursued both by spies, who mistake him for a double agent, and by the police, who think he is an assassin. Famous for a wild plane attack and a harrowing chase across the faces of Mount Rushmore, this is quintessential Hitchcock.",
-      "category": "Thriller"
-    },
-    {
-      "start": "2027-01-01T19:38:00+00:00",
-      "stop": "2027-01-01T21:35:00+00:00",
-      "channel": "La Une",
-      "title": "Le corniaud",
-      "subtitle": "",
-      "directors": [
-        "Gérard Oury"
-      ],
-      "actors": [
-        "Louis de Funès",
-        "Bourvil",
-        "Venantino Venantini",
-        "Beba Loncar",
-        "Daniela Rocca",
-        "Lando Buzzanca"
-      ],
-      "matched_actors": [
-        "Louis de Funès"
-      ],
-      "description": "Antoine Maréchal, un modeste représentant de commerce, s'apprête à partir en vacances en Italie au volant de sa 2CV lorsqu'une voiture le percute. Le deuxième conducteur n'est autre que Léopold Saroyan, un puissant homme d'affaires au mauvais caractère. Pour dédommager Antoine et lui permettre de partir en vacances, il lui propose de rapatrier la Cadillac d'un ami américain de Naples à Bordeaux, à ses frais... Celui‐ci lui offre un billet d'avion pour Naples et le charge de récupérer une Cadillac pour le compte de riches clients américains. Ébloui, Antoine accepte, sans se douter un seul instant que la superbe voiture qu'il conduit dissimule une véritable fortune illégale. Un pactole que certains aimeraient beaucoup récupérer pour bénéficier d'une retraite dorée...",
-      "category": "Comedy"
-    },
-    {
-      "start": "2027-01-01T21:30:00+00:00",
-      "stop": "2027-01-01T23:13:00+00:00",
-      "channel": "Tipik",
-      "title": "Mars Attacks",
-      "subtitle": "",
-      "directors": [
-        "Tim Burton"
-      ],
-      "actors": [
-        "Jack Nicholson",
-        "Glenn Close",
-        "Annette Bening",
-        "Pierce Brosnan",
-        "Martin Short",
-        "Sarah Jessica Parker"
-      ],
-      "matched_actors": [
-        "Pierce Brosnan"
-      ],
-      "description": "Incroyable mais vrai : les extraterrestres existent ! Ils viennent à la rencontre des êtres humains, prêts à poser leurs soucoupes sur la Terre. Face à cette découverte, l'Amérique est en ébullition. Mais les apparences sont trompeuses, ces êtres venus de l'espace nourrissent des intentions qui sont loin d'être louables : ils comptent s'approprier la Terre et éliminer tous les terriens. Tout comme Art Land, un ambitieux promoteur de Las Vegas, qui voit là la possibilité d'un fructueux coup de publicité, et sa femme, une ancienne alcoolique, fervente adepte du New Age, qui prépare dans la plus pure tradition ésotérique l'union cosmique entre les peuples de toutes les galaxies. Tout un programme ! Mais les affreux jojos venus d'ailleurs sont-ils aussi cordiaux et désintéressés que tout ce petit monde veut bien le prétendre ?",
-      "category": "Comedy"
-    },
-    {
-      "start": "2027-01-01T21:30:00+00:00",
-      "stop": "2027-01-01T22:30:00+00:00",
-      "channel": "BBC One",
-      "title": "Doctor Foster",
-      "subtitle": "Episode 1",
-      "directors": [],
-      "actors": [
-        "Suranne Jones",
-        "Bertie Carvel",
-        "Sian Brooke",
-        "Jodie Comer",
-        "Adam James",
-        "Victoria Hamilton"
-      ],
-      "matched_actors": [
-        "Suranne Jones",
-        "Jodie Comer"
-      ],
-      "description": "Over ten years have passed since Dr Gemma Foster's 'perfect marriage' shattered into pieces. As her wedding day fast approaches, a fresh start is on the horizon.",
-      "category": "Drama"
-    },
-    {
-      "start": "2027-01-01T21:40:00+00:00",
-      "stop": "2027-01-01T23:15:00+00:00",
-      "channel": "VTM 4",
-      "title": "Taxi 5",
-      "subtitle": "",
-      "directors": [
-        "Franck Gastambide"
-      ],
-      "actors": [
-        "Franck Gastambide",
-        "Malik Bentalha",
-        "Bernard Farcy",
-        "Ramzy Bedia",
-        "Salvatore Esposito",
-        "Sabrina Ouazani"
-      ],
-      "matched_actors": [
-        "Sabrina Ouazani"
-      ],
-      "description": "De Parijse politie-agent Sylvain Marot moet samenwerken met de politie van Marseille. Hij moet het opnemen tegen de 'gang des Italiens', een bende juwelendieven in snelle Ferrari's. Om in zijn missie te slagen, werkt Sylvain samen met Eddy Maklouf, de 'slechtste' chauffeur van Marseille. Een pijlsnelle Peugeot 407 die is voorzien van een massa technische snufjes moet de redding brengen.",
-      "category": "Action"
-    },
     {
       "start": "2027-01-02T08:59:00+00:00",
       "stop": "2027-01-02T10:26:00+00:00",
@@ -1041,7 +927,7 @@
       "matched_actors": [
         "Marcia Gay Harden"
       ],
-      "description": "- Margaret, incaricata da Merritt di risolvere i problemi finanziari dello studio, fa di tutto per accaparrarsi come nuove clienti le sorelle Lee, le facoltose proprietarie di una serie di fondazioni benefiche.. - .",
+      "description": "Margaret, incaricata da Merritt di risolvere i problemi finanziari dello studio, fa di tutto per accaparrarsi come nuove clienti le sorelle Lee.",
       "category": "Drama"
     },
     {
@@ -1113,6 +999,169 @@
       ],
       "description": "Dans le contrebas d'une route, Alex Hugo découvre une voiture accidentée. A quelques mètres de là, la conductrice, morte. Il s'agit du docteur Myriam Ferrand.",
       "category": "Crime"
+    },
+    {
+      "start": "2027-01-09T14:23:00+00:00",
+      "stop": "2027-01-09T16:12:00+00:00",
+      "channel": "Action",
+      "title": "Seraphim Falls",
+      "subtitle": "",
+      "directors": [
+        "David Von Ancken"
+      ],
+      "actors": [
+        "Liam Neeson",
+        "Pierce Brosnan",
+        "Michael Wincott",
+        "Ed Lauter",
+        "John Robinson",
+        "Robert Baker"
+      ],
+      "matched_actors": [
+        "Pierce Brosnan"
+      ],
+      "description": "Quelques années après la guerre de Sécession, un homme solitaire, Gidéon, est attaqué par surprise au beau milieu des montagnes de l'Ouest américain. Il survit mais reçoit tout de même une balle dans l'épaule. Son assaillant, le colonel Carver, est prêt à tout pour l'éliminer. Une vengeance qu'il mûrit depuis la guerre, lorsque les deux hommes se sont affrontés lors de la bataille de Seraphim Falls.",
+      "category": "Western"
+    },
+    {
+      "start": "2027-01-09T15:29:00+00:00",
+      "stop": "2027-01-09T17:12:00+00:00",
+      "channel": "Tipik",
+      "title": "L'amour sans préavis",
+      "subtitle": "",
+      "directors": [
+        "Marc Lawrence"
+      ],
+      "actors": [
+        "Sandra Bullock",
+        "Hugh Grant",
+        "Alicia Witt",
+        "David Haig",
+        "Dana Ivey",
+        "Robert Klein"
+      ],
+      "matched_actors": [
+        "Sandra Bullock"
+      ],
+      "description": "Épuisée par le comportement de son patron égocentrique, Lucy Kelson, une jeune et brillante avocate, décide de démissionner. George Wade, milliardaire séducteur et imbu de sa personne, n'a pris aucune décision professionnelle ou personnelle sans la consulter depuis cinq ans. Il accepte tout de même qu'elle s'en aille, à une seule condition : Lucy devra trouver elle-même sa remplaçante. Aujourd'hui, après avoir tout régi pendant cinq ans, de ses vêtements à son divorce, Lucy Kelson a décidé de démissionner. George accepte l'idée de son départ de la Wade Corporation à la condition qu'elle se trouve une remplaçante. Au bout d'une recherche non sans difficultés, elle engage June Carter, une jeune avocate ambitieuse qui, très vite, ne cache pas ses visées sur son riche nouveau patron...",
+      "category": "Romance"
+    },
+    {
+      "start": "2027-01-09T19:30:00+00:00",
+      "stop": "2027-01-09T21:45:00+00:00",
+      "channel": "VTM 2",
+      "title": "Top Gun: Maverick",
+      "subtitle": "",
+      "directors": [
+        "Joseph Kosinski"
+      ],
+      "actors": [
+        "Tom Cruise",
+        "Jennifer Connelly",
+        "Val Kilmer",
+        "Miles Teller",
+        "Monica Barbaro",
+        "Glen Powell"
+      ],
+      "matched_actors": [
+        "Val Kilmer"
+      ],
+      "description": "Na meer dan dertig jaar dienst als één van de topvliegers van de marine is Pete Mitchell waar hij thuishoort, door de grenzen te verleggen als moedige testpiloot en de promotie in rang te ontwijken die hem aan de grond zou houden.",
+      "category": "Action"
+    },
+    {
+      "start": "2027-01-09T21:00:00+00:00",
+      "stop": "2027-01-09T23:00:00+00:00",
+      "channel": "BBC One",
+      "title": "Bridget Jones: Mad About the Boy",
+      "subtitle": "",
+      "directors": [
+        "Michael Morris"
+      ],
+      "actors": [
+        "Renée Zellweger",
+        "Chiwetel Ejiofor",
+        "Leo Woodall",
+        "Hugh Grant",
+        "Jim Broadbent",
+        "Leila Farzad"
+      ],
+      "matched_actors": [
+        "Chiwetel Ejiofor"
+      ],
+      "description": "After jumping back into the dating pool, single mother Bridget Jones finds herself caught between a younger man and her son's science teacher.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2027-01-09T21:45:00+00:00",
+      "stop": "2027-01-09T23:45:00+00:00",
+      "channel": "VTM 2",
+      "title": "Red",
+      "subtitle": "",
+      "directors": [
+        "Robert Schwentke"
+      ],
+      "actors": [
+        "Bruce Willis",
+        "John Malkovich",
+        "Morgan Freeman",
+        "Helen Mirren",
+        "Mary-Louise Parker",
+        "Karl Urban"
+      ],
+      "matched_actors": [
+        "Helen Mirren",
+        "Karl Urban"
+      ],
+      "description": "Voormalig CIA agent Frank Moses leidt na zijn pensioen een rustig leven. Die rust wordt echter verstoord wanneer een team van huurmoordenaars hem opzoekt om hem te vermoorden. De identiteit van Frank is nu niet langer geheim en het leven van zijn geliefde is in gevaar. Frank ziet geen andere keus dan zijn oude team weer bijeen te roepen en terug te vechten.",
+      "category": "Action"
+    },
+    {
+      "start": "2027-01-09T22:05:00+00:00",
+      "stop": "2027-01-10T00:05:00+00:00",
+      "channel": "Tipik",
+      "title": "Le chasseur et la reine des glaces",
+      "subtitle": "",
+      "directors": [
+        "Cedric Nicolas",
+        "Cedric Nicolas-Troyan"
+      ],
+      "actors": [
+        "Chris Hemsworth",
+        "Charlize Theron",
+        "Emily Blunt",
+        "Jessica Chastain",
+        "Nick Frost",
+        "Sam Claflin"
+      ],
+      "matched_actors": [
+        "Jessica Chastain"
+      ],
+      "description": "Il y a fort longtemps, la reine Ravenna vivait avec sa sœur Freya, dotée du pouvoir de geler ses adversaires. Après une déception amoureuse, Freya a quitté le royaume pour se retirer dans un palais glacé. Au sein de son armée, Eric le chasseur et Sara vont faire face à son courroux pour être tombés amoureux... Freya retrouve sa sœur et ensemble, elles vont faire subir leur vengeance au royaume enchanté... Elle a ensuite enlevé des centaines d'enfants afin de former une armée. Eric et Sara faisaient partie du groupe. Après avoir développé des sentiments amoureux l'un pour l'autre, ils ont été séparés puis chassés du royaume. Quand Éric apprend que le miroir de Blanche-Neige a été volé, il se lance à sa poursuite avant que celui-ci ne tombe entre de mauvaises mains.",
+      "category": "Fantasy"
+    },
+    {
+      "start": "2027-01-09T23:14:00+00:00",
+      "stop": "2027-01-10T00:55:00+00:00",
+      "channel": "Action",
+      "title": "Une pierre dans la bouche",
+      "subtitle": "",
+      "directors": [
+        "Jean-Louis Leconte"
+      ],
+      "actors": [
+        "Michel Robin",
+        "Greta Rubens",
+        "Jeffrey Kime",
+        "Richard Anconina",
+        "Hugues Quester",
+        "Bruno Balp"
+      ],
+      "matched_actors": [
+        "Richard Anconina"
+      ],
+      "description": "Un gangster américain se réfugie dans une grande batisse bourgeoise du bord de mer et y découvre son unique locataire aveugle doué d'un \"instinct\" hors du commun. Un beau jour le neveu de ce fugitif débarque avec sa belle qui se rapproche du gangster. Jaloux de ce rival, le jeune neveu cherche à se venger.",
+      "category": "Comedy"
     }
   ]
 }
